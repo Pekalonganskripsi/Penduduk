@@ -1,0 +1,26 @@
+# Rilis data & analisis: hanya berkas yang di-whitelist di bawah ini
+/*
+!/.gitignore
+!/README.md
+!/hasilpenelitianv3_analisis_data.ipynb
+!/analisis_tambahan2.py
+!/hasil_analisis_komposit_papua.csv
+!/gambar/
+!/outputs_tahap2/
+!/outputs/
+!/Jumlah dan Persentase Penduduk Miskin Menurut Provinsi/
+
+# outputs/: hanya panel panjang yang dibaca notebook
+/outputs/*
+!/outputs/panel_miskin_long.csv
+
+# folder XLSX BPS: hanya 11 berkas .xlsx
+/Jumlah dan Persentase Penduduk Miskin Menurut Provinsi/analisis_tambahan.py
+/Jumlah dan Persentase Penduduk Miskin Menurut Provinsi/panduan_revisi_tahap1.md
+
+# sampah umum
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

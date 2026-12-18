@@ -1,0 +1,10 @@
+family,optimizer,mean,min,max,count
+bilstm,gwo_levy,766.4,522.2,1204.2,5
+bilstm,random,589.7,422.4,743.3,5
+bilstm,tpe,1147.74,688.5,1828.5,5
+patchtst,gwo_levy,882.36,410.9,1159.9,5
+patchtst,random,648.7,423.4,877.9,5
+patchtst,tpe,680.28,542.3,877.7,5
+tabpfn,gwo_levy,1389.4,1389.4,1389.4,1
+tabpfn,random,1034.8,1034.8,1034.8,1
+tabpfn,tpe,1148.1,1148.1,1148.1,1

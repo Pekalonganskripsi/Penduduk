@@ -1,0 +1,2449 @@
+config,family,treatment,provinsi,t,tahun,y,yhat
+bilstm|default,bilstm,default,Aceh,5,2020,14.99,15.1224365234375
+bilstm|default,bilstm,default,Bali,5,2020,3.78,3.807776927947998
+bilstm|default,bilstm,default,Banten,5,2020,5.92,5.0505571365356445
+bilstm|default,bilstm,default,Bengkulu,5,2020,15.03,14.819231986999512
+bilstm|default,bilstm,default,DI Yogyakarta,5,2020,12.28,11.20682430267334
+bilstm|default,bilstm,default,DKI Jakarta,5,2020,4.53,3.516660690307617
+bilstm|default,bilstm,default,Gorontalo,5,2020,15.22,15.287267684936523
+bilstm|default,bilstm,default,Jambi,5,2020,7.58,7.327092170715332
+bilstm|default,bilstm,default,Jawa Barat,5,2020,7.88,6.653789520263672
+bilstm|default,bilstm,default,Jawa Tengah,5,2020,11.41,10.218939781188965
+bilstm|default,bilstm,default,Jawa Timur,5,2020,11.09,9.889253616333008
+bilstm|default,bilstm,default,Kalimantan Barat,5,2020,7.17,7.315357208251953
+bilstm|default,bilstm,default,Kalimantan Selatan,5,2020,4.38,4.442432880401611
+bilstm|default,bilstm,default,Kalimantan Tengah,5,2020,4.82,4.912204265594482
+bilstm|default,bilstm,default,Kalimantan Timur,5,2020,6.1,5.866281986236572
+bilstm|default,bilstm,default,Kalimantan Utara,5,2020,6.8,6.522767066955566
+bilstm|default,bilstm,default,Kepulauan Bangka Belitung,5,2020,4.53,4.561758995056152
+bilstm|default,bilstm,default,Kepulauan Riau,5,2020,5.92,5.728936195373535
+bilstm|default,bilstm,default,Lampung,5,2020,12.34,12.327670097351074
+bilstm|default,bilstm,default,Maluku,5,2020,17.44,17.426084518432617
+bilstm|default,bilstm,default,Maluku Utara,5,2020,6.78,6.5455827713012695
+bilstm|default,bilstm,default,Nusa Tenggara Barat,5,2020,13.97,14.081184387207031
+bilstm|default,bilstm,default,Nusa Tenggara Timur,5,2020,20.9,20.938386917114258
+bilstm|default,bilstm,default,Papua,5,2020,26.640000000000004,27.57479476928711
+bilstm|default,bilstm,default,Papua Barat,5,2020,21.369999999999997,21.818912506103516
+bilstm|default,bilstm,default,Riau,5,2020,6.82,6.846987724304199
+bilstm|default,bilstm,default,Sulawesi Barat,5,2020,10.87,10.703132629394531
+bilstm|default,bilstm,default,Sulawesi Selatan,5,2020,8.72,8.47032356262207
+bilstm|default,bilstm,default,Sulawesi Tengah,5,2020,12.92,13.129071235656738
+bilstm|default,bilstm,default,Sulawesi Tenggara,5,2020,11.0,10.753561973571777
+bilstm|default,bilstm,default,Sulawesi Utara,5,2020,7.62,7.462143898010254
+bilstm|default,bilstm,default,Sumatera Barat,5,2020,6.28,6.2117600440979
+bilstm|default,bilstm,default,Sumatera Selatan,5,2020,12.66,12.327980995178223
+bilstm|default,bilstm,default,Sumatera Utara,5,2020,8.75,8.604964256286621
+bilstm|default,bilstm,default,Aceh,6,2021,15.33,14.967813491821289
+bilstm|default,bilstm,default,Bali,6,2021,4.53,4.050970077514648
+bilstm|default,bilstm,default,Banten,6,2021,6.66,5.8382673263549805
+bilstm|default,bilstm,default,Bengkulu,6,2021,15.22,14.806211471557617
+bilstm|default,bilstm,default,DI Yogyakarta,6,2021,12.8,12.009103775024414
+bilstm|default,bilstm,default,DKI Jakarta,6,2021,4.72,4.43656063079834
+bilstm|default,bilstm,default,Gorontalo,6,2021,15.61,14.899569511413574
+bilstm|default,bilstm,default,Jambi,6,2021,8.09,7.6375932693481445
+bilstm|default,bilstm,default,Jawa Barat,6,2021,8.4,7.700131416320801
+bilstm|default,bilstm,default,Jawa Tengah,6,2021,11.79,11.157697677612305
+bilstm|default,bilstm,default,Jawa Timur,6,2021,11.4,10.772653579711914
+bilstm|default,bilstm,default,Kalimantan Barat,6,2021,7.15,7.319546699523926
+bilstm|default,bilstm,default,Kalimantan Selatan,6,2021,4.83,4.619777679443359
+bilstm|default,bilstm,default,Kalimantan Tengah,6,2021,5.16,5.083373069763184
+bilstm|default,bilstm,default,Kalimantan Timur,6,2021,6.54,6.290410041809082
+bilstm|default,bilstm,default,Kalimantan Utara,6,2021,7.36,6.983319282531738
+bilstm|default,bilstm,default,Kepulauan Bangka Belitung,6,2021,4.9,4.856754302978516
+bilstm|default,bilstm,default,Kepulauan Riau,6,2021,6.12,6.169353485107422
+bilstm|default,bilstm,default,Lampung,6,2021,12.62,12.308449745178223
+bilstm|default,bilstm,default,Maluku,6,2021,17.87,17.345643997192383
+bilstm|default,bilstm,default,Maluku Utara,6,2021,6.89,7.03017520904541
+bilstm|default,bilstm,default,Nusa Tenggara Barat,6,2021,14.14,13.64360523223877
+bilstm|default,bilstm,default,Nusa Tenggara Timur,6,2021,20.99,20.894187927246094
+bilstm|default,bilstm,default,Papua,6,2021,26.86,26.762493133544922
+bilstm|default,bilstm,default,Papua Barat,6,2021,21.840000000000003,21.023256301879883
+bilstm|default,bilstm,default,Riau,6,2021,7.12,6.983397483825684
+bilstm|default,bilstm,default,Sulawesi Barat,6,2021,11.29,10.860589981079102
+bilstm|default,bilstm,default,Sulawesi Selatan,6,2021,8.78,8.790491104125977
+bilstm|default,bilstm,default,Sulawesi Tengah,6,2021,13.0,12.906611442565918
+bilstm|default,bilstm,default,Sulawesi Tenggara,6,2021,11.66,10.86911678314209
+bilstm|default,bilstm,default,Sulawesi Utara,6,2021,7.77,7.704459190368652
+bilstm|default,bilstm,default,Sumatera Barat,6,2021,6.63,6.3982343673706055
+bilstm|default,bilstm,default,Sumatera Selatan,6,2021,12.84,12.507917404174805
+bilstm|default,bilstm,default,Sumatera Utara,6,2021,9.01,8.745832443237305
+bilstm|default,bilstm,default,Aceh,7,2022,14.64,15.308477401733398
+bilstm|default,bilstm,default,Bali,7,2022,4.57,4.544151306152344
+bilstm|default,bilstm,default,Banten,7,2022,6.16,6.5758185386657715
+bilstm|default,bilstm,default,Bengkulu,7,2022,14.62,15.084086418151855
+bilstm|default,bilstm,default,DI Yogyakarta,7,2022,11.34,12.636636734008789
+bilstm|default,bilstm,default,DKI Jakarta,7,2022,4.69,4.750133037567139
+bilstm|default,bilstm,default,Gorontalo,7,2022,15.42,15.428004264831543
+bilstm|default,bilstm,default,Jambi,7,2022,7.62,8.19705867767334
+bilstm|default,bilstm,default,Jawa Barat,7,2022,8.06,8.535449981689453
+bilstm|default,bilstm,default,Jawa Tengah,7,2022,10.93,11.779634475708008
+bilstm|default,bilstm,default,Jawa Timur,7,2022,10.38,11.331245422363281
+bilstm|default,bilstm,default,Kalimantan Barat,7,2022,6.73,7.377528190612793
+bilstm|default,bilstm,default,Kalimantan Selatan,7,2022,4.49,4.9672441482543945
+bilstm|default,bilstm,default,Kalimantan Tengah,7,2022,5.28,5.442814826965332
+bilstm|default,bilstm,default,Kalimantan Timur,7,2022,6.31,6.754892826080322
+bilstm|default,bilstm,default,Kalimantan Utara,7,2022,6.77,7.469321250915527
+bilstm|default,bilstm,default,Kepulauan Bangka Belitung,7,2022,4.45,5.18764066696167
+bilstm|default,bilstm,default,Kepulauan Riau,7,2022,6.24,6.2676615715026855
+bilstm|default,bilstm,default,Lampung,7,2022,11.57,12.594223976135254
+bilstm|default,bilstm,default,Maluku,7,2022,15.97,17.73434829711914
+bilstm|default,bilstm,default,Maluku Utara,7,2022,6.23,7.129889488220215
+bilstm|default,bilstm,default,Nusa Tenggara Barat,7,2022,13.68,13.936418533325195
+bilstm|default,bilstm,default,Nusa Tenggara Timur,7,2022,20.05,20.92138671875
+bilstm|default,bilstm,default,Papua,7,2022,26.56,26.873371124267578
+bilstm|default,bilstm,default,Papua Barat,7,2022,21.33,21.519184112548828
+bilstm|default,bilstm,default,Riau,7,2022,6.78,7.226553440093994
+bilstm|default,bilstm,default,Sulawesi Barat,7,2022,11.75,11.437570571899414
+bilstm|default,bilstm,default,Sulawesi Selatan,7,2022,8.63,8.928318977355957
+bilstm|default,bilstm,default,Sulawesi Tengah,7,2022,12.33,13.008529663085938
+bilstm|default,bilstm,default,Sulawesi Tenggara,7,2022,11.17,11.606263160705566
+bilstm|default,bilstm,default,Sulawesi Utara,7,2022,7.28,7.908650875091553
+bilstm|default,bilstm,default,Sumatera Barat,7,2022,5.92,6.738844394683838
+bilstm|default,bilstm,default,Sumatera Selatan,7,2022,11.9,12.800088882446289
+bilstm|default,bilstm,default,Sumatera Utara,7,2022,8.42,9.025556564331055
+bilstm|default,bilstm,default,Aceh,8,2023,14.45,14.687764167785645
+bilstm|default,bilstm,default,Bali,8,2023,4.25,4.6558308601379395
+bilstm|default,bilstm,default,Banten,8,2023,6.17,6.307714462280273
+bilstm|default,bilstm,default,Bengkulu,8,2023,14.04,14.575116157531738
+bilstm|default,bilstm,default,DI Yogyakarta,8,2023,11.04,11.502900123596191
+bilstm|default,bilstm,default,DKI Jakarta,8,2023,4.44,4.828184604644775
+bilstm|default,bilstm,default,Gorontalo,8,2023,15.15,15.191732406616211
+bilstm|default,bilstm,default,Jambi,8,2023,7.58,7.836791038513184
+bilstm|default,bilstm,default,Jawa Barat,8,2023,7.62,8.217859268188477
+bilstm|default,bilstm,default,Jawa Tengah,8,2023,10.77,10.931329727172852
+bilstm|default,bilstm,default,Jawa Timur,8,2023,10.35,10.409493446350098
+bilstm|default,bilstm,default,Kalimantan Barat,8,2023,6.71,7.054268836975098
+bilstm|default,bilstm,default,Kalimantan Selatan,8,2023,4.29,4.731247901916504
+bilstm|default,bilstm,default,Kalimantan Tengah,8,2023,5.11,5.585444450378418
+bilstm|default,bilstm,default,Kalimantan Timur,8,2023,6.11,6.704407691955566
+bilstm|default,bilstm,default,Kalimantan Utara,8,2023,6.45,7.036362648010254
+bilstm|default,bilstm,default,Kepulauan Bangka Belitung,8,2023,4.52,4.937841892242432
+bilstm|default,bilstm,default,Kepulauan Riau,8,2023,5.69,6.42056941986084
+bilstm|default,bilstm,default,Lampung,8,2023,11.11,11.81591796875
+bilstm|default,bilstm,default,Maluku,8,2023,16.42,16.129648208618164
+bilstm|default,bilstm,default,Maluku Utara,8,2023,6.46,6.588218688964844
+bilstm|default,bilstm,default,Nusa Tenggara Barat,8,2023,13.85,13.560567855834961
+bilstm|default,bilstm,default,Nusa Tenggara Timur,8,2023,19.96,20.162357330322266
+bilstm|default,bilstm,default,Papua,8,2023,26.03,26.680667877197266
+bilstm|default,bilstm,default,Papua Barat,8,2023,20.49,21.222219467163086
+bilstm|default,bilstm,default,Riau,8,2023,6.68,7.034568786621094
+bilstm|default,bilstm,default,Sulawesi Barat,8,2023,11.49,11.787149429321289
+bilstm|default,bilstm,default,Sulawesi Selatan,8,2023,8.7,8.89970874786377
+bilstm|default,bilstm,default,Sulawesi Tengah,8,2023,12.41,12.41274642944336
+bilstm|default,bilstm,default,Sulawesi Tenggara,8,2023,11.43,11.185229301452637
+bilstm|default,bilstm,default,Sulawesi Utara,8,2023,7.38,7.690160274505615
+bilstm|default,bilstm,default,Sumatera Barat,8,2023,5.95,6.265860557556152
+bilstm|default,bilstm,default,Sumatera Selatan,8,2023,11.78,12.20231819152832
+bilstm|default,bilstm,default,Sumatera Utara,8,2023,8.15,8.65313720703125
+bilstm|default,bilstm,default,Aceh,9,2024,14.23,14.28575325012207
+bilstm|default,bilstm,default,Bali,9,2024,4.0,4.23435115814209
+bilstm|default,bilstm,default,Banten,9,2024,5.84,5.975231170654297
+bilstm|default,bilstm,default,Bengkulu,9,2024,13.56,13.729703903198242
+bilstm|default,bilstm,default,DI Yogyakarta,9,2024,10.83,10.782533645629883
+bilstm|default,bilstm,default,DKI Jakarta,9,2024,4.3,4.369783878326416
+bilstm|default,bilstm,default,Gorontalo,9,2024,14.57,14.759005546569824
+bilstm|default,bilstm,default,Jambi,9,2024,7.1,7.548327445983887
+bilstm|default,bilstm,default,Jawa Barat,9,2024,7.46,7.60321569442749
+bilstm|default,bilstm,default,Jawa Tengah,9,2024,10.47,10.406492233276367
+bilstm|default,bilstm,default,Jawa Timur,9,2024,9.79,10.02196216583252
+bilstm|default,bilstm,default,Kalimantan Barat,9,2024,6.32,6.674746513366699
+bilstm|default,bilstm,default,Kalimantan Selatan,9,2024,4.11,4.367733478546143
+bilstm|default,bilstm,default,Kalimantan Tengah,9,2024,5.17,5.136198043823242
+bilstm|default,bilstm,default,Kalimantan Timur,9,2024,5.78,6.16109561920166
+bilstm|default,bilstm,default,Kalimantan Utara,9,2024,6.32,6.543719291687012
+bilstm|default,bilstm,default,Kepulauan Bangka Belitung,9,2024,4.55,4.5680060386657715
+bilstm|default,bilstm,default,Kepulauan Riau,9,2024,5.37,5.743827819824219
+bilstm|default,bilstm,default,Lampung,9,2024,10.69,10.938694953918457
+bilstm|default,bilstm,default,Maluku,9,2024,16.05,16.18791961669922
+bilstm|default,bilstm,default,Maluku Utara,9,2024,6.32,6.516005039215088
+bilstm|default,bilstm,default,Nusa Tenggara Barat,9,2024,12.91,13.436342239379883
+bilstm|default,bilstm,default,Nusa Tenggara Timur,9,2024,19.48,19.58715057373047
+bilstm|default,bilstm,default,Papua,9,2024,25.818701094404943,25.9169979095459
+bilstm|default,bilstm,default,Papua Barat,9,2024,19.80367075961294,20.07754135131836
+bilstm|default,bilstm,default,Riau,9,2024,6.67,6.698278903961182
+bilstm|default,bilstm,default,Sulawesi Barat,9,2024,11.21,11.389450073242188
+bilstm|default,bilstm,default,Sulawesi Selatan,9,2024,8.06,8.611124992370605
+bilstm|default,bilstm,default,Sulawesi Tengah,9,2024,11.77,12.167750358581543
+bilstm|default,bilstm,default,Sulawesi Tenggara,9,2024,11.21,11.127654075622559
+bilstm|default,bilstm,default,Sulawesi Utara,9,2024,7.25,7.3041276931762695
+bilstm|default,bilstm,default,Sumatera Barat,9,2024,5.97,5.968358993530273
+bilstm|default,bilstm,default,Sumatera Selatan,9,2024,10.97,11.599813461303711
+bilstm|default,bilstm,default,Sumatera Utara,9,2024,7.99,8.04514217376709
+bilstm|default,bilstm,default,Aceh,10,2025,12.33,13.952807426452637
+bilstm|default,bilstm,default,Bali,10,2025,3.72,4.026519775390625
+bilstm|default,bilstm,default,Banten,10,2025,5.63,5.753609657287598
+bilstm|default,bilstm,default,Bengkulu,10,2025,12.08,13.072216987609863
+bilstm|default,bilstm,default,DI Yogyakarta,10,2025,10.23,10.512120246887207
+bilstm|default,bilstm,default,DKI Jakarta,10,2025,4.28,4.2794623374938965
+bilstm|default,bilstm,default,Gorontalo,10,2025,13.24,14.17737865447998
+bilstm|default,bilstm,default,Jambi,10,2025,7.19,7.138607025146484
+bilstm|default,bilstm,default,Jawa Barat,10,2025,7.02,7.380892753601074
+bilstm|default,bilstm,default,Jawa Tengah,10,2025,9.48,10.196100234985352
+bilstm|default,bilstm,default,Jawa Timur,10,2025,9.5,9.449423789978027
+bilstm|default,bilstm,default,Kalimantan Barat,10,2025,6.16,6.315351486206055
+bilstm|default,bilstm,default,Kalimantan Selatan,10,2025,3.84,4.206851959228516
+bilstm|default,bilstm,default,Kalimantan Tengah,10,2025,5.19,5.208586692810059
+bilstm|default,bilstm,default,Kalimantan Timur,10,2025,5.17,5.868285179138184
+bilstm|default,bilstm,default,Kalimantan Utara,10,2025,5.54,6.335710048675537
+bilstm|default,bilstm,default,Kepulauan Bangka Belitung,10,2025,5.0,4.5399489402771
+bilstm|default,bilstm,default,Kepulauan Riau,10,2025,4.44,5.5046491622924805
+bilstm|default,bilstm,default,Lampung,10,2025,10.0,10.457635879516602
+bilstm|default,bilstm,default,Maluku,10,2025,15.38,15.7069730758667
+bilstm|default,bilstm,default,Maluku Utara,10,2025,5.81,6.326630592346191
+bilstm|default,bilstm,default,Nusa Tenggara Barat,10,2025,11.78,12.483367919921875
+bilstm|default,bilstm,default,Nusa Tenggara Timur,10,2025,18.6,19.087886810302734
+bilstm|default,bilstm,default,Papua,10,2025,25.465009799668263,25.57376480102539
+bilstm|default,bilstm,default,Papua Barat,10,2025,19.23125035726507,19.262657165527344
+bilstm|default,bilstm,default,Riau,10,2025,6.16,6.590868949890137
+bilstm|default,bilstm,default,Sulawesi Barat,10,2025,10.41,11.081167221069336
+bilstm|default,bilstm,default,Sulawesi Selatan,10,2025,7.6,8.05268669128418
+bilstm|default,bilstm,default,Sulawesi Tengah,10,2025,10.92,11.545510292053223
+bilstm|default,bilstm,default,Sulawesi Tenggara,10,2025,10.54,10.834360122680664
+bilstm|default,bilstm,default,Sulawesi Utara,10,2025,6.71,7.280158996582031
+bilstm|default,bilstm,default,Sumatera Barat,10,2025,5.35,5.905043125152588
+bilstm|default,bilstm,default,Sumatera Selatan,10,2025,10.15,10.895608901977539
+bilstm|default,bilstm,default,Sumatera Utara,10,2025,7.36,7.835583686828613
+bilstm|tpe,bilstm,tpe,Aceh,5,2020,14.99,14.598642349243164
+bilstm|tpe,bilstm,tpe,Bali,5,2020,3.78,3.6798624992370605
+bilstm|tpe,bilstm,tpe,Banten,5,2020,5.92,4.931647300720215
+bilstm|tpe,bilstm,tpe,Bengkulu,5,2020,15.03,14.344541549682617
+bilstm|tpe,bilstm,tpe,DI Yogyakarta,5,2020,12.28,10.992093086242676
+bilstm|tpe,bilstm,tpe,DKI Jakarta,5,2020,4.53,3.3748886585235596
+bilstm|tpe,bilstm,tpe,Gorontalo,5,2020,15.22,14.614832878112793
+bilstm|tpe,bilstm,tpe,Jambi,5,2020,7.58,7.277834892272949
+bilstm|tpe,bilstm,tpe,Jawa Barat,5,2020,7.88,6.435328483581543
+bilstm|tpe,bilstm,tpe,Jawa Tengah,5,2020,11.41,10.20972728729248
+bilstm|tpe,bilstm,tpe,Jawa Timur,5,2020,11.09,9.748739242553711
+bilstm|tpe,bilstm,tpe,Kalimantan Barat,5,2020,7.17,7.249542236328125
+bilstm|tpe,bilstm,tpe,Kalimantan Selatan,5,2020,4.38,4.516111850738525
+bilstm|tpe,bilstm,tpe,Kalimantan Tengah,5,2020,4.82,4.800015449523926
+bilstm|tpe,bilstm,tpe,Kalimantan Timur,5,2020,6.1,5.813077449798584
+bilstm|tpe,bilstm,tpe,Kalimantan Utara,5,2020,6.8,6.614213466644287
+bilstm|tpe,bilstm,tpe,Kepulauan Bangka Belitung,5,2020,4.53,4.632494926452637
+bilstm|tpe,bilstm,tpe,Kepulauan Riau,5,2020,5.92,5.8454413414001465
+bilstm|tpe,bilstm,tpe,Lampung,5,2020,12.34,11.97059440612793
+bilstm|tpe,bilstm,tpe,Maluku,5,2020,17.44,17.079219818115234
+bilstm|tpe,bilstm,tpe,Maluku Utara,5,2020,6.78,6.6754584312438965
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Barat,5,2020,13.97,13.764416694641113
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Timur,5,2020,20.9,20.523426055908203
+bilstm|tpe,bilstm,tpe,Papua,5,2020,26.640000000000004,27.163318634033203
+bilstm|tpe,bilstm,tpe,Papua Barat,5,2020,21.369999999999997,21.387134552001953
+bilstm|tpe,bilstm,tpe,Riau,5,2020,6.82,6.713509559631348
+bilstm|tpe,bilstm,tpe,Sulawesi Barat,5,2020,10.87,10.654901504516602
+bilstm|tpe,bilstm,tpe,Sulawesi Selatan,5,2020,8.72,8.370325088500977
+bilstm|tpe,bilstm,tpe,Sulawesi Tengah,5,2020,12.92,13.002728462219238
+bilstm|tpe,bilstm,tpe,Sulawesi Tenggara,5,2020,11.0,10.703690528869629
+bilstm|tpe,bilstm,tpe,Sulawesi Utara,5,2020,7.62,7.4046196937561035
+bilstm|tpe,bilstm,tpe,Sumatera Barat,5,2020,6.28,6.156170845031738
+bilstm|tpe,bilstm,tpe,Sumatera Selatan,5,2020,12.66,12.199406623840332
+bilstm|tpe,bilstm,tpe,Sumatera Utara,5,2020,8.75,8.420587539672852
+bilstm|tpe,bilstm,tpe,Aceh,6,2021,15.33,14.58111572265625
+bilstm|tpe,bilstm,tpe,Bali,6,2021,4.53,3.769050121307373
+bilstm|tpe,bilstm,tpe,Banten,6,2021,6.66,5.696599960327148
+bilstm|tpe,bilstm,tpe,Bengkulu,6,2021,15.22,14.564840316772461
+bilstm|tpe,bilstm,tpe,DI Yogyakarta,6,2021,12.8,11.831270217895508
+bilstm|tpe,bilstm,tpe,DKI Jakarta,6,2021,4.72,4.121071815490723
+bilstm|tpe,bilstm,tpe,Gorontalo,6,2021,15.61,14.622581481933594
+bilstm|tpe,bilstm,tpe,Jambi,6,2021,8.09,7.476565361022949
+bilstm|tpe,bilstm,tpe,Jawa Barat,6,2021,8.4,7.542737007141113
+bilstm|tpe,bilstm,tpe,Jawa Tengah,6,2021,11.79,11.066442489624023
+bilstm|tpe,bilstm,tpe,Jawa Timur,6,2021,11.4,10.645559310913086
+bilstm|tpe,bilstm,tpe,Kalimantan Barat,6,2021,7.15,7.035696506500244
+bilstm|tpe,bilstm,tpe,Kalimantan Selatan,6,2021,4.83,4.400655269622803
+bilstm|tpe,bilstm,tpe,Kalimantan Tengah,6,2021,5.16,4.760256767272949
+bilstm|tpe,bilstm,tpe,Kalimantan Timur,6,2021,6.54,6.066372871398926
+bilstm|tpe,bilstm,tpe,Kalimantan Utara,6,2021,7.36,6.833817958831787
+bilstm|tpe,bilstm,tpe,Kepulauan Bangka Belitung,6,2021,4.9,4.588814735412598
+bilstm|tpe,bilstm,tpe,Kepulauan Riau,6,2021,6.12,5.920766353607178
+bilstm|tpe,bilstm,tpe,Lampung,6,2021,12.62,12.009489059448242
+bilstm|tpe,bilstm,tpe,Maluku,6,2021,17.87,17.092391967773438
+bilstm|tpe,bilstm,tpe,Maluku Utara,6,2021,6.89,6.81424617767334
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Barat,6,2021,14.14,13.461530685424805
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Timur,6,2021,20.99,20.64288330078125
+bilstm|tpe,bilstm,tpe,Papua,6,2021,26.86,26.425451278686523
+bilstm|tpe,bilstm,tpe,Papua Barat,6,2021,21.840000000000003,20.695714950561523
+bilstm|tpe,bilstm,tpe,Riau,6,2021,7.12,6.632174491882324
+bilstm|tpe,bilstm,tpe,Sulawesi Barat,6,2021,11.29,10.667163848876953
+bilstm|tpe,bilstm,tpe,Sulawesi Selatan,6,2021,8.78,8.606898307800293
+bilstm|tpe,bilstm,tpe,Sulawesi Tengah,6,2021,13.0,12.54131031036377
+bilstm|tpe,bilstm,tpe,Sulawesi Tenggara,6,2021,11.66,10.698959350585938
+bilstm|tpe,bilstm,tpe,Sulawesi Utara,6,2021,7.77,7.563589572906494
+bilstm|tpe,bilstm,tpe,Sumatera Barat,6,2021,6.63,6.195451736450195
+bilstm|tpe,bilstm,tpe,Sumatera Selatan,6,2021,12.84,12.439143180847168
+bilstm|tpe,bilstm,tpe,Sumatera Utara,6,2021,9.01,8.57487964630127
+bilstm|tpe,bilstm,tpe,Aceh,7,2022,14.64,15.27625846862793
+bilstm|tpe,bilstm,tpe,Bali,7,2022,4.57,4.648890018463135
+bilstm|tpe,bilstm,tpe,Banten,7,2022,6.16,6.896978855133057
+bilstm|tpe,bilstm,tpe,Bengkulu,7,2022,14.62,15.1945219039917
+bilstm|tpe,bilstm,tpe,DI Yogyakarta,7,2022,11.34,12.79503059387207
+bilstm|tpe,bilstm,tpe,DKI Jakarta,7,2022,4.69,4.824089050292969
+bilstm|tpe,bilstm,tpe,Gorontalo,7,2022,15.42,15.44011402130127
+bilstm|tpe,bilstm,tpe,Jambi,7,2022,7.62,8.198610305786133
+bilstm|tpe,bilstm,tpe,Jawa Barat,7,2022,8.06,8.642993927001953
+bilstm|tpe,bilstm,tpe,Jawa Tengah,7,2022,10.93,12.050180435180664
+bilstm|tpe,bilstm,tpe,Jawa Timur,7,2022,10.38,11.552267074584961
+bilstm|tpe,bilstm,tpe,Kalimantan Barat,7,2022,6.73,7.307579040527344
+bilstm|tpe,bilstm,tpe,Kalimantan Selatan,7,2022,4.49,5.157767295837402
+bilstm|tpe,bilstm,tpe,Kalimantan Tengah,7,2022,5.28,5.392256736755371
+bilstm|tpe,bilstm,tpe,Kalimantan Timur,7,2022,6.31,6.846388816833496
+bilstm|tpe,bilstm,tpe,Kalimantan Utara,7,2022,6.77,7.6619086265563965
+bilstm|tpe,bilstm,tpe,Kepulauan Bangka Belitung,7,2022,4.45,5.177565574645996
+bilstm|tpe,bilstm,tpe,Kepulauan Riau,7,2022,6.24,6.349918842315674
+bilstm|tpe,bilstm,tpe,Lampung,7,2022,11.57,12.59899616241455
+bilstm|tpe,bilstm,tpe,Maluku,7,2022,15.97,17.860437393188477
+bilstm|tpe,bilstm,tpe,Maluku Utara,7,2022,6.23,7.1487016677856445
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Barat,7,2022,13.68,14.044675827026367
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Timur,7,2022,20.05,20.9399356842041
+bilstm|tpe,bilstm,tpe,Papua,7,2022,26.56,26.8995361328125
+bilstm|tpe,bilstm,tpe,Papua Barat,7,2022,21.33,21.550960540771484
+bilstm|tpe,bilstm,tpe,Riau,7,2022,6.78,7.335869789123535
+bilstm|tpe,bilstm,tpe,Sulawesi Barat,7,2022,11.75,11.417854309082031
+bilstm|tpe,bilstm,tpe,Sulawesi Selatan,7,2022,8.63,8.908403396606445
+bilstm|tpe,bilstm,tpe,Sulawesi Tengah,7,2022,12.33,13.004255294799805
+bilstm|tpe,bilstm,tpe,Sulawesi Tenggara,7,2022,11.17,11.73445987701416
+bilstm|tpe,bilstm,tpe,Sulawesi Utara,7,2022,7.28,7.969820499420166
+bilstm|tpe,bilstm,tpe,Sumatera Barat,7,2022,5.92,6.851816654205322
+bilstm|tpe,bilstm,tpe,Sumatera Selatan,7,2022,11.9,12.943586349487305
+bilstm|tpe,bilstm,tpe,Sumatera Utara,7,2022,8.42,9.188871383666992
+bilstm|tpe,bilstm,tpe,Aceh,8,2023,14.45,14.298490524291992
+bilstm|tpe,bilstm,tpe,Bali,8,2023,4.25,4.617791652679443
+bilstm|tpe,bilstm,tpe,Banten,8,2023,6.17,6.117842197418213
+bilstm|tpe,bilstm,tpe,Bengkulu,8,2023,14.04,14.312260627746582
+bilstm|tpe,bilstm,tpe,DI Yogyakarta,8,2023,11.04,11.051101684570312
+bilstm|tpe,bilstm,tpe,DKI Jakarta,8,2023,4.44,4.684919834136963
+bilstm|tpe,bilstm,tpe,Gorontalo,8,2023,15.15,15.166844367980957
+bilstm|tpe,bilstm,tpe,Jambi,8,2023,7.58,7.601473808288574
+bilstm|tpe,bilstm,tpe,Jawa Barat,8,2023,7.62,8.017191886901855
+bilstm|tpe,bilstm,tpe,Jawa Tengah,8,2023,10.77,10.783927917480469
+bilstm|tpe,bilstm,tpe,Jawa Timur,8,2023,10.35,10.124810218811035
+bilstm|tpe,bilstm,tpe,Kalimantan Barat,8,2023,6.71,6.6918625831604
+bilstm|tpe,bilstm,tpe,Kalimantan Selatan,8,2023,4.29,4.671657562255859
+bilstm|tpe,bilstm,tpe,Kalimantan Tengah,8,2023,5.11,5.3395586013793945
+bilstm|tpe,bilstm,tpe,Kalimantan Timur,8,2023,6.11,6.375169277191162
+bilstm|tpe,bilstm,tpe,Kalimantan Utara,8,2023,6.45,6.953096866607666
+bilstm|tpe,bilstm,tpe,Kepulauan Bangka Belitung,8,2023,4.52,4.574566841125488
+bilstm|tpe,bilstm,tpe,Kepulauan Riau,8,2023,5.69,6.3161773681640625
+bilstm|tpe,bilstm,tpe,Lampung,8,2023,11.11,11.323040962219238
+bilstm|tpe,bilstm,tpe,Maluku,8,2023,16.42,15.683137893676758
+bilstm|tpe,bilstm,tpe,Maluku Utara,8,2023,6.46,6.447125434875488
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Barat,8,2023,13.85,13.315328598022461
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Timur,8,2023,19.96,19.75965118408203
+bilstm|tpe,bilstm,tpe,Papua,8,2023,26.03,26.443668365478516
+bilstm|tpe,bilstm,tpe,Papua Barat,8,2023,20.49,20.831262588500977
+bilstm|tpe,bilstm,tpe,Riau,8,2023,6.68,6.7606916427612305
+bilstm|tpe,bilstm,tpe,Sulawesi Barat,8,2023,11.49,11.754739761352539
+bilstm|tpe,bilstm,tpe,Sulawesi Selatan,8,2023,8.7,8.619645118713379
+bilstm|tpe,bilstm,tpe,Sulawesi Tengah,8,2023,12.41,12.020729064941406
+bilstm|tpe,bilstm,tpe,Sulawesi Tenggara,8,2023,11.43,10.927170753479004
+bilstm|tpe,bilstm,tpe,Sulawesi Utara,8,2023,7.38,7.312139987945557
+bilstm|tpe,bilstm,tpe,Sumatera Barat,8,2023,5.95,5.997917175292969
+bilstm|tpe,bilstm,tpe,Sumatera Selatan,8,2023,11.78,11.792655944824219
+bilstm|tpe,bilstm,tpe,Sumatera Utara,8,2023,8.15,8.422868728637695
+bilstm|tpe,bilstm,tpe,Aceh,9,2024,14.23,14.194872856140137
+bilstm|tpe,bilstm,tpe,Bali,9,2024,4.0,4.274216651916504
+bilstm|tpe,bilstm,tpe,Banten,9,2024,5.84,6.093537330627441
+bilstm|tpe,bilstm,tpe,Bengkulu,9,2024,13.56,13.705621719360352
+bilstm|tpe,bilstm,tpe,DI Yogyakarta,9,2024,10.83,10.77435302734375
+bilstm|tpe,bilstm,tpe,DKI Jakarta,9,2024,4.3,4.4379377365112305
+bilstm|tpe,bilstm,tpe,Gorontalo,9,2024,14.57,14.943560600280762
+bilstm|tpe,bilstm,tpe,Jambi,9,2024,7.1,7.512357234954834
+bilstm|tpe,bilstm,tpe,Jawa Barat,9,2024,7.46,7.557757377624512
+bilstm|tpe,bilstm,tpe,Jawa Tengah,9,2024,10.47,10.603225708007812
+bilstm|tpe,bilstm,tpe,Jawa Timur,9,2024,9.79,10.185988426208496
+bilstm|tpe,bilstm,tpe,Kalimantan Barat,9,2024,6.32,6.658372402191162
+bilstm|tpe,bilstm,tpe,Kalimantan Selatan,9,2024,4.11,4.37620210647583
+bilstm|tpe,bilstm,tpe,Kalimantan Tengah,9,2024,5.17,5.138861179351807
+bilstm|tpe,bilstm,tpe,Kalimantan Timur,9,2024,5.78,6.155661582946777
+bilstm|tpe,bilstm,tpe,Kalimantan Utara,9,2024,6.32,6.560971260070801
+bilstm|tpe,bilstm,tpe,Kepulauan Bangka Belitung,9,2024,4.55,4.604119300842285
+bilstm|tpe,bilstm,tpe,Kepulauan Riau,9,2024,5.37,5.88900089263916
+bilstm|tpe,bilstm,tpe,Lampung,9,2024,10.69,10.826597213745117
+bilstm|tpe,bilstm,tpe,Maluku,9,2024,16.05,16.26321792602539
+bilstm|tpe,bilstm,tpe,Maluku Utara,9,2024,6.32,6.625418186187744
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Barat,9,2024,12.91,13.60087776184082
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Timur,9,2024,19.48,19.815227508544922
+bilstm|tpe,bilstm,tpe,Papua,9,2024,25.818701094404943,26.018030166625977
+bilstm|tpe,bilstm,tpe,Papua Barat,9,2024,19.80367075961294,20.058124542236328
+bilstm|tpe,bilstm,tpe,Riau,9,2024,6.67,6.647055149078369
+bilstm|tpe,bilstm,tpe,Sulawesi Barat,9,2024,11.21,11.476276397705078
+bilstm|tpe,bilstm,tpe,Sulawesi Selatan,9,2024,8.06,8.735716819763184
+bilstm|tpe,bilstm,tpe,Sulawesi Tengah,9,2024,11.77,12.228437423706055
+bilstm|tpe,bilstm,tpe,Sulawesi Tenggara,9,2024,11.21,11.349163055419922
+bilstm|tpe,bilstm,tpe,Sulawesi Utara,9,2024,7.25,7.399570465087891
+bilstm|tpe,bilstm,tpe,Sumatera Barat,9,2024,5.97,5.994485378265381
+bilstm|tpe,bilstm,tpe,Sumatera Selatan,9,2024,10.97,11.63764762878418
+bilstm|tpe,bilstm,tpe,Sumatera Utara,9,2024,7.99,8.079201698303223
+bilstm|tpe,bilstm,tpe,Aceh,10,2025,12.33,13.995282173156738
+bilstm|tpe,bilstm,tpe,Bali,10,2025,3.72,4.0107421875
+bilstm|tpe,bilstm,tpe,Banten,10,2025,5.63,5.804894924163818
+bilstm|tpe,bilstm,tpe,Bengkulu,10,2025,12.08,13.132342338562012
+bilstm|tpe,bilstm,tpe,DI Yogyakarta,10,2025,10.23,10.524931907653809
+bilstm|tpe,bilstm,tpe,DKI Jakarta,10,2025,4.28,4.245328903198242
+bilstm|tpe,bilstm,tpe,Gorontalo,10,2025,13.24,14.254655838012695
+bilstm|tpe,bilstm,tpe,Jambi,10,2025,7.19,7.056851387023926
+bilstm|tpe,bilstm,tpe,Jawa Barat,10,2025,7.02,7.323653221130371
+bilstm|tpe,bilstm,tpe,Jawa Tengah,10,2025,9.48,10.284772872924805
+bilstm|tpe,bilstm,tpe,Jawa Timur,10,2025,9.5,9.490991592407227
+bilstm|tpe,bilstm,tpe,Kalimantan Barat,10,2025,6.16,6.220529079437256
+bilstm|tpe,bilstm,tpe,Kalimantan Selatan,10,2025,3.84,4.162524223327637
+bilstm|tpe,bilstm,tpe,Kalimantan Tengah,10,2025,5.19,5.191526889801025
+bilstm|tpe,bilstm,tpe,Kalimantan Timur,10,2025,5.17,5.714643955230713
+bilstm|tpe,bilstm,tpe,Kalimantan Utara,10,2025,5.54,6.2473015785217285
+bilstm|tpe,bilstm,tpe,Kepulauan Bangka Belitung,10,2025,5.0,4.540940284729004
+bilstm|tpe,bilstm,tpe,Kepulauan Riau,10,2025,4.44,5.423105239868164
+bilstm|tpe,bilstm,tpe,Lampung,10,2025,10.0,10.340325355529785
+bilstm|tpe,bilstm,tpe,Maluku,10,2025,15.38,15.779657363891602
+bilstm|tpe,bilstm,tpe,Maluku Utara,10,2025,5.81,6.324563503265381
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Barat,10,2025,11.78,12.56594181060791
+bilstm|tpe,bilstm,tpe,Nusa Tenggara Timur,10,2025,18.6,19.176422119140625
+bilstm|tpe,bilstm,tpe,Papua,10,2025,25.465009799668263,25.621875762939453
+bilstm|tpe,bilstm,tpe,Papua Barat,10,2025,19.23125035726507,19.218994140625
+bilstm|tpe,bilstm,tpe,Riau,10,2025,6.16,6.596118927001953
+bilstm|tpe,bilstm,tpe,Sulawesi Barat,10,2025,10.41,11.083732604980469
+bilstm|tpe,bilstm,tpe,Sulawesi Selatan,10,2025,7.6,8.021327018737793
+bilstm|tpe,bilstm,tpe,Sulawesi Tengah,10,2025,10.92,11.426351547241211
+bilstm|tpe,bilstm,tpe,Sulawesi Tenggara,10,2025,10.54,10.99162483215332
+bilstm|tpe,bilstm,tpe,Sulawesi Utara,10,2025,6.71,7.185644626617432
+bilstm|tpe,bilstm,tpe,Sumatera Barat,10,2025,5.35,6.0042219161987305
+bilstm|tpe,bilstm,tpe,Sumatera Selatan,10,2025,10.15,10.691935539245605
+bilstm|tpe,bilstm,tpe,Sumatera Utara,10,2025,7.36,7.850311279296875
+bilstm|gwo_levy,bilstm,gwo_levy,Aceh,5,2020,14.99,14.696592330932617
+bilstm|gwo_levy,bilstm,gwo_levy,Bali,5,2020,3.78,3.6624107360839844
+bilstm|gwo_levy,bilstm,gwo_levy,Banten,5,2020,5.92,4.969141960144043
+bilstm|gwo_levy,bilstm,gwo_levy,Bengkulu,5,2020,15.03,14.397256851196289
+bilstm|gwo_levy,bilstm,gwo_levy,DI Yogyakarta,5,2020,12.28,11.063618659973145
+bilstm|gwo_levy,bilstm,gwo_levy,DKI Jakarta,5,2020,4.53,3.4258875846862793
+bilstm|gwo_levy,bilstm,gwo_levy,Gorontalo,5,2020,15.22,14.494112014770508
+bilstm|gwo_levy,bilstm,gwo_levy,Jambi,5,2020,7.58,7.430453300476074
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Barat,5,2020,7.88,6.591994285583496
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Tengah,5,2020,11.41,10.175244331359863
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Timur,5,2020,11.09,9.747662544250488
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Barat,5,2020,7.17,7.282556056976318
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Selatan,5,2020,4.38,4.415247440338135
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Tengah,5,2020,4.82,4.8420209884643555
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Timur,5,2020,6.1,5.839133262634277
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Utara,5,2020,6.8,6.521451473236084
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Bangka Belitung,5,2020,4.53,4.474620819091797
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Riau,5,2020,5.92,5.734073638916016
+bilstm|gwo_levy,bilstm,gwo_levy,Lampung,5,2020,12.34,12.158296585083008
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku,5,2020,17.44,17.08501625061035
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku Utara,5,2020,6.78,6.567212104797363
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Barat,5,2020,13.97,13.924928665161133
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Timur,5,2020,20.9,20.591096878051758
+bilstm|gwo_levy,bilstm,gwo_levy,Papua,5,2020,26.640000000000004,27.155609130859375
+bilstm|gwo_levy,bilstm,gwo_levy,Papua Barat,5,2020,21.369999999999997,21.454837799072266
+bilstm|gwo_levy,bilstm,gwo_levy,Riau,5,2020,6.82,6.866430759429932
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Barat,5,2020,10.87,10.67825698852539
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Selatan,5,2020,8.72,8.406590461730957
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tengah,5,2020,12.92,13.00628662109375
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tenggara,5,2020,11.0,10.737217903137207
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Utara,5,2020,7.62,7.4702863693237305
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Barat,5,2020,6.28,6.226324558258057
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Selatan,5,2020,12.66,12.284795761108398
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Utara,5,2020,8.75,8.471368789672852
+bilstm|gwo_levy,bilstm,gwo_levy,Aceh,6,2021,15.33,14.625495910644531
+bilstm|gwo_levy,bilstm,gwo_levy,Bali,6,2021,4.53,3.748295307159424
+bilstm|gwo_levy,bilstm,gwo_levy,Banten,6,2021,6.66,5.559477806091309
+bilstm|gwo_levy,bilstm,gwo_levy,Bengkulu,6,2021,15.22,14.534090042114258
+bilstm|gwo_levy,bilstm,gwo_levy,DI Yogyakarta,6,2021,12.8,11.784698486328125
+bilstm|gwo_levy,bilstm,gwo_levy,DKI Jakarta,6,2021,4.72,4.059150695800781
+bilstm|gwo_levy,bilstm,gwo_levy,Gorontalo,6,2021,15.61,14.527364730834961
+bilstm|gwo_levy,bilstm,gwo_levy,Jambi,6,2021,8.09,7.423614501953125
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Barat,6,2021,8.4,7.551796913146973
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Tengah,6,2021,11.79,11.013127326965332
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Timur,6,2021,11.4,10.619866371154785
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Barat,6,2021,7.15,6.972289085388184
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Selatan,6,2021,4.83,4.30792236328125
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Tengah,6,2021,5.16,4.74480676651001
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Timur,6,2021,6.54,6.007126808166504
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Utara,6,2021,7.36,6.780379295349121
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Bangka Belitung,6,2021,4.9,4.537477970123291
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Riau,6,2021,6.12,5.8910322189331055
+bilstm|gwo_levy,bilstm,gwo_levy,Lampung,6,2021,12.62,12.08575439453125
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku,6,2021,17.87,16.92842674255371
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku Utara,6,2021,6.89,6.707808017730713
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Barat,6,2021,14.14,13.377032279968262
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Timur,6,2021,20.99,20.47150421142578
+bilstm|gwo_levy,bilstm,gwo_levy,Papua,6,2021,26.86,26.301462173461914
+bilstm|gwo_levy,bilstm,gwo_levy,Papua Barat,6,2021,21.840000000000003,20.7042179107666
+bilstm|gwo_levy,bilstm,gwo_levy,Riau,6,2021,7.12,6.580740928649902
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Barat,6,2021,11.29,10.605034828186035
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Selatan,6,2021,8.78,8.517790794372559
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tengah,6,2021,13.0,12.49105453491211
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tenggara,6,2021,11.66,10.640853881835938
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Utara,6,2021,7.77,7.47499942779541
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Barat,6,2021,6.63,6.092667579650879
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Selatan,6,2021,12.84,12.428389549255371
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Utara,6,2021,9.01,8.453466415405273
+bilstm|gwo_levy,bilstm,gwo_levy,Aceh,7,2022,14.64,15.305221557617188
+bilstm|gwo_levy,bilstm,gwo_levy,Bali,7,2022,4.57,4.462262153625488
+bilstm|gwo_levy,bilstm,gwo_levy,Banten,7,2022,6.16,6.788265228271484
+bilstm|gwo_levy,bilstm,gwo_levy,Bengkulu,7,2022,14.62,15.208355903625488
+bilstm|gwo_levy,bilstm,gwo_levy,DI Yogyakarta,7,2022,11.34,12.931317329406738
+bilstm|gwo_levy,bilstm,gwo_levy,DKI Jakarta,7,2022,4.69,4.87977409362793
+bilstm|gwo_levy,bilstm,gwo_levy,Gorontalo,7,2022,15.42,15.508249282836914
+bilstm|gwo_levy,bilstm,gwo_levy,Jambi,7,2022,7.62,8.204912185668945
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Barat,7,2022,8.06,8.680497169494629
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Tengah,7,2022,10.93,11.956109046936035
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Timur,7,2022,10.38,11.513101577758789
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Barat,7,2022,6.73,7.271066188812256
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Selatan,7,2022,4.49,4.941165447235107
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Tengah,7,2022,5.28,5.30136775970459
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Timur,7,2022,6.31,6.796319007873535
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Utara,7,2022,6.77,7.419537544250488
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Bangka Belitung,7,2022,4.45,5.156195640563965
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Riau,7,2022,6.24,6.313786506652832
+bilstm|gwo_levy,bilstm,gwo_levy,Lampung,7,2022,11.57,12.636863708496094
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku,7,2022,15.97,17.909425735473633
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku Utara,7,2022,6.23,6.961954593658447
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Barat,7,2022,13.68,13.989962577819824
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Timur,7,2022,20.05,20.976863861083984
+bilstm|gwo_levy,bilstm,gwo_levy,Papua,7,2022,26.56,26.991771697998047
+bilstm|gwo_levy,bilstm,gwo_levy,Papua Barat,7,2022,21.33,21.632661819458008
+bilstm|gwo_levy,bilstm,gwo_levy,Riau,7,2022,6.78,7.184697151184082
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Barat,7,2022,11.75,11.445716857910156
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Selatan,7,2022,8.63,8.91382122039795
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tengah,7,2022,12.33,13.056970596313477
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tenggara,7,2022,11.17,11.65529727935791
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Utara,7,2022,7.28,7.889977931976318
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Barat,7,2022,5.92,6.72333288192749
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Selatan,7,2022,11.9,12.927734375
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Utara,7,2022,8.42,9.158174514770508
+bilstm|gwo_levy,bilstm,gwo_levy,Aceh,8,2023,14.45,14.463005065917969
+bilstm|gwo_levy,bilstm,gwo_levy,Bali,8,2023,4.25,4.608016014099121
+bilstm|gwo_levy,bilstm,gwo_levy,Banten,8,2023,6.17,6.1007609367370605
+bilstm|gwo_levy,bilstm,gwo_levy,Bengkulu,8,2023,14.04,14.396080017089844
+bilstm|gwo_levy,bilstm,gwo_levy,DI Yogyakarta,8,2023,11.04,11.155916213989258
+bilstm|gwo_levy,bilstm,gwo_levy,DKI Jakarta,8,2023,4.44,4.694161891937256
+bilstm|gwo_levy,bilstm,gwo_levy,Gorontalo,8,2023,15.15,15.18493938446045
+bilstm|gwo_levy,bilstm,gwo_levy,Jambi,8,2023,7.58,7.645010471343994
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Barat,8,2023,7.62,8.003386497497559
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Tengah,8,2023,10.77,10.66077995300293
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Timur,8,2023,10.35,10.1853666305542
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Barat,8,2023,6.71,6.715928077697754
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Selatan,8,2023,4.29,4.635704040527344
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Tengah,8,2023,5.11,5.372234344482422
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Timur,8,2023,6.11,6.427809238433838
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Utara,8,2023,6.45,6.873359680175781
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Bangka Belitung,8,2023,4.52,4.694159030914307
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Riau,8,2023,5.69,6.329407691955566
+bilstm|gwo_levy,bilstm,gwo_levy,Lampung,8,2023,11.11,11.477583885192871
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku,8,2023,16.42,15.79346752166748
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku Utara,8,2023,6.46,6.440934181213379
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Barat,8,2023,13.85,13.359916687011719
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Timur,8,2023,19.96,19.768146514892578
+bilstm|gwo_levy,bilstm,gwo_levy,Papua,8,2023,26.03,26.305038452148438
+bilstm|gwo_levy,bilstm,gwo_levy,Papua Barat,8,2023,20.49,20.8640193939209
+bilstm|gwo_levy,bilstm,gwo_levy,Riau,8,2023,6.68,6.781740665435791
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Barat,8,2023,11.49,11.73140811920166
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Selatan,8,2023,8.7,8.714601516723633
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tengah,8,2023,12.41,12.073847770690918
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tenggara,8,2023,11.43,10.89492130279541
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Utara,8,2023,7.38,7.433829307556152
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Barat,8,2023,5.95,6.014569282531738
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Selatan,8,2023,11.78,11.84822940826416
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Utara,8,2023,8.15,8.42510986328125
+bilstm|gwo_levy,bilstm,gwo_levy,Aceh,9,2024,14.23,14.27491283416748
+bilstm|gwo_levy,bilstm,gwo_levy,Bali,9,2024,4.0,4.1474504470825195
+bilstm|gwo_levy,bilstm,gwo_levy,Banten,9,2024,5.84,6.122224807739258
+bilstm|gwo_levy,bilstm,gwo_levy,Bengkulu,9,2024,13.56,13.730374336242676
+bilstm|gwo_levy,bilstm,gwo_levy,DI Yogyakarta,9,2024,10.83,10.908170700073242
+bilstm|gwo_levy,bilstm,gwo_levy,DKI Jakarta,9,2024,4.3,4.379433631896973
+bilstm|gwo_levy,bilstm,gwo_levy,Gorontalo,9,2024,14.57,14.9442720413208
+bilstm|gwo_levy,bilstm,gwo_levy,Jambi,9,2024,7.1,7.4756011962890625
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Barat,9,2024,7.46,7.52561092376709
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Tengah,9,2024,10.47,10.606783866882324
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Timur,9,2024,9.79,10.176445960998535
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Barat,9,2024,6.32,6.601143836975098
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Selatan,9,2024,4.11,4.226174354553223
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Tengah,9,2024,5.17,5.030432224273682
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Timur,9,2024,5.78,6.0960516929626465
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Utara,9,2024,6.32,6.459101676940918
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Bangka Belitung,9,2024,4.55,4.4664106369018555
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Riau,9,2024,5.37,5.809462547302246
+bilstm|gwo_levy,bilstm,gwo_levy,Lampung,9,2024,10.69,10.861640930175781
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku,9,2024,16.05,16.292049407958984
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku Utara,9,2024,6.32,6.528670310974121
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Barat,9,2024,12.91,13.584986686706543
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Timur,9,2024,19.48,19.76493263244629
+bilstm|gwo_levy,bilstm,gwo_levy,Papua,9,2024,25.818701094404943,25.946762084960938
+bilstm|gwo_levy,bilstm,gwo_levy,Papua Barat,9,2024,19.80367075961294,20.12791633605957
+bilstm|gwo_levy,bilstm,gwo_levy,Riau,9,2024,6.67,6.60913610458374
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Barat,9,2024,11.21,11.514655113220215
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Selatan,9,2024,8.06,8.599061965942383
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tengah,9,2024,11.77,12.26347541809082
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tenggara,9,2024,11.21,11.201275825500488
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Utara,9,2024,7.25,7.306942939758301
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Barat,9,2024,5.97,5.906296730041504
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Selatan,9,2024,10.97,11.664094924926758
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Utara,9,2024,7.99,7.997824668884277
+bilstm|gwo_levy,bilstm,gwo_levy,Aceh,10,2025,12.33,13.861912727355957
+bilstm|gwo_levy,bilstm,gwo_levy,Bali,10,2025,3.72,3.9294190406799316
+bilstm|gwo_levy,bilstm,gwo_levy,Banten,10,2025,5.63,5.722709655761719
+bilstm|gwo_levy,bilstm,gwo_levy,Bengkulu,10,2025,12.08,13.026437759399414
+bilstm|gwo_levy,bilstm,gwo_levy,DI Yogyakarta,10,2025,10.23,10.416234970092773
+bilstm|gwo_levy,bilstm,gwo_levy,DKI Jakarta,10,2025,4.28,4.317331314086914
+bilstm|gwo_levy,bilstm,gwo_levy,Gorontalo,10,2025,13.24,14.086637496948242
+bilstm|gwo_levy,bilstm,gwo_levy,Jambi,10,2025,7.19,6.915043830871582
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Barat,10,2025,7.02,7.352200508117676
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Tengah,10,2025,9.48,10.146310806274414
+bilstm|gwo_levy,bilstm,gwo_levy,Jawa Timur,10,2025,9.5,9.369577407836914
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Barat,10,2025,6.16,6.151665687561035
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Selatan,10,2025,3.84,4.122215270996094
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Tengah,10,2025,5.19,5.064484596252441
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Timur,10,2025,5.17,5.724547386169434
+bilstm|gwo_levy,bilstm,gwo_levy,Kalimantan Utara,10,2025,5.54,6.170937538146973
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Bangka Belitung,10,2025,5.0,4.550070285797119
+bilstm|gwo_levy,bilstm,gwo_levy,Kepulauan Riau,10,2025,4.44,5.339768409729004
+bilstm|gwo_levy,bilstm,gwo_levy,Lampung,10,2025,10.0,10.333972930908203
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku,10,2025,15.38,15.636087417602539
+bilstm|gwo_levy,bilstm,gwo_levy,Maluku Utara,10,2025,5.81,6.257606506347656
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Barat,10,2025,11.78,12.357540130615234
+bilstm|gwo_levy,bilstm,gwo_levy,Nusa Tenggara Timur,10,2025,18.6,18.966169357299805
+bilstm|gwo_levy,bilstm,gwo_levy,Papua,10,2025,25.465009799668263,25.334651947021484
+bilstm|gwo_levy,bilstm,gwo_levy,Papua Barat,10,2025,19.23125035726507,18.99519920349121
+bilstm|gwo_levy,bilstm,gwo_levy,Riau,10,2025,6.16,6.501712799072266
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Barat,10,2025,10.41,10.989834785461426
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Selatan,10,2025,7.6,7.883814811706543
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tengah,10,2025,10.92,11.377163887023926
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Tenggara,10,2025,10.54,10.87167739868164
+bilstm|gwo_levy,bilstm,gwo_levy,Sulawesi Utara,10,2025,6.71,7.120457649230957
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Barat,10,2025,5.35,5.849165916442871
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Selatan,10,2025,10.15,10.614104270935059
+bilstm|gwo_levy,bilstm,gwo_levy,Sumatera Utara,10,2025,7.36,7.835325717926025
+bilstm|random,bilstm,random,Aceh,5,2020,14.99,14.752886772155762
+bilstm|random,bilstm,random,Bali,5,2020,3.78,3.891002655029297
+bilstm|random,bilstm,random,Banten,5,2020,5.92,5.065235137939453
+bilstm|random,bilstm,random,Bengkulu,5,2020,15.03,14.58483600616455
+bilstm|random,bilstm,random,DI Yogyakarta,5,2020,12.28,11.247169494628906
+bilstm|random,bilstm,random,DKI Jakarta,5,2020,4.53,3.657829999923706
+bilstm|random,bilstm,random,Gorontalo,5,2020,15.22,14.828974723815918
+bilstm|random,bilstm,random,Jambi,5,2020,7.58,7.577337741851807
+bilstm|random,bilstm,random,Jawa Barat,5,2020,7.88,6.7177581787109375
+bilstm|random,bilstm,random,Jawa Tengah,5,2020,11.41,10.303902626037598
+bilstm|random,bilstm,random,Jawa Timur,5,2020,11.09,10.052454948425293
+bilstm|random,bilstm,random,Kalimantan Barat,5,2020,7.17,7.506829738616943
+bilstm|random,bilstm,random,Kalimantan Selatan,5,2020,4.38,4.4531049728393555
+bilstm|random,bilstm,random,Kalimantan Tengah,5,2020,4.82,5.0659260749816895
+bilstm|random,bilstm,random,Kalimantan Timur,5,2020,6.1,6.134915828704834
+bilstm|random,bilstm,random,Kalimantan Utara,5,2020,6.8,6.707854270935059
+bilstm|random,bilstm,random,Kepulauan Bangka Belitung,5,2020,4.53,4.889082431793213
+bilstm|random,bilstm,random,Kepulauan Riau,5,2020,5.92,5.908316612243652
+bilstm|random,bilstm,random,Lampung,5,2020,12.34,12.069101333618164
+bilstm|random,bilstm,random,Maluku,5,2020,17.44,17.15257453918457
+bilstm|random,bilstm,random,Maluku Utara,5,2020,6.78,6.627716064453125
+bilstm|random,bilstm,random,Nusa Tenggara Barat,5,2020,13.97,13.828649520874023
+bilstm|random,bilstm,random,Nusa Tenggara Timur,5,2020,20.9,20.504695892333984
+bilstm|random,bilstm,random,Papua,5,2020,26.640000000000004,27.01824378967285
+bilstm|random,bilstm,random,Papua Barat,5,2020,21.369999999999997,21.339357376098633
+bilstm|random,bilstm,random,Riau,5,2020,6.82,6.9816789627075195
+bilstm|random,bilstm,random,Sulawesi Barat,5,2020,10.87,10.767763137817383
+bilstm|random,bilstm,random,Sulawesi Selatan,5,2020,8.72,8.701044082641602
+bilstm|random,bilstm,random,Sulawesi Tengah,5,2020,12.92,13.227259635925293
+bilstm|random,bilstm,random,Sulawesi Tenggara,5,2020,11.0,10.891921043395996
+bilstm|random,bilstm,random,Sulawesi Utara,5,2020,7.62,7.550066947937012
+bilstm|random,bilstm,random,Sumatera Barat,5,2020,6.28,6.393510341644287
+bilstm|random,bilstm,random,Sumatera Selatan,5,2020,12.66,12.345531463623047
+bilstm|random,bilstm,random,Sumatera Utara,5,2020,8.75,8.70457935333252
+bilstm|random,bilstm,random,Aceh,6,2021,15.33,14.617205619812012
+bilstm|random,bilstm,random,Bali,6,2021,4.53,3.822824001312256
+bilstm|random,bilstm,random,Banten,6,2021,6.66,5.605189323425293
+bilstm|random,bilstm,random,Bengkulu,6,2021,15.22,14.641487121582031
+bilstm|random,bilstm,random,DI Yogyakarta,6,2021,12.8,11.800833702087402
+bilstm|random,bilstm,random,DKI Jakarta,6,2021,4.72,4.055239677429199
+bilstm|random,bilstm,random,Gorontalo,6,2021,15.61,14.718134880065918
+bilstm|random,bilstm,random,Jambi,6,2021,8.09,7.451666355133057
+bilstm|random,bilstm,random,Jawa Barat,6,2021,8.4,7.565103054046631
+bilstm|random,bilstm,random,Jawa Tengah,6,2021,11.79,11.065740585327148
+bilstm|random,bilstm,random,Jawa Timur,6,2021,11.4,10.669483184814453
+bilstm|random,bilstm,random,Kalimantan Barat,6,2021,7.15,7.23299503326416
+bilstm|random,bilstm,random,Kalimantan Selatan,6,2021,4.83,4.4644455909729
+bilstm|random,bilstm,random,Kalimantan Tengah,6,2021,5.16,4.921395301818848
+bilstm|random,bilstm,random,Kalimantan Timur,6,2021,6.54,6.098071098327637
+bilstm|random,bilstm,random,Kalimantan Utara,6,2021,7.36,6.762685298919678
+bilstm|random,bilstm,random,Kepulauan Bangka Belitung,6,2021,4.9,4.602082252502441
+bilstm|random,bilstm,random,Kepulauan Riau,6,2021,6.12,5.864204406738281
+bilstm|random,bilstm,random,Lampung,6,2021,12.62,11.921440124511719
+bilstm|random,bilstm,random,Maluku,6,2021,17.87,17.179218292236328
+bilstm|random,bilstm,random,Maluku Utara,6,2021,6.89,6.7209367752075195
+bilstm|random,bilstm,random,Nusa Tenggara Barat,6,2021,14.14,13.364484786987305
+bilstm|random,bilstm,random,Nusa Tenggara Timur,6,2021,20.99,20.66689682006836
+bilstm|random,bilstm,random,Papua,6,2021,26.86,26.654348373413086
+bilstm|random,bilstm,random,Papua Barat,6,2021,21.840000000000003,20.729347229003906
+bilstm|random,bilstm,random,Riau,6,2021,7.12,6.684513092041016
+bilstm|random,bilstm,random,Sulawesi Barat,6,2021,11.29,10.738245964050293
+bilstm|random,bilstm,random,Sulawesi Selatan,6,2021,8.78,8.61863899230957
+bilstm|random,bilstm,random,Sulawesi Tengah,6,2021,13.0,12.709388732910156
+bilstm|random,bilstm,random,Sulawesi Tenggara,6,2021,11.66,10.677484512329102
+bilstm|random,bilstm,random,Sulawesi Utara,6,2021,7.77,7.595484733581543
+bilstm|random,bilstm,random,Sumatera Barat,6,2021,6.63,6.2731547355651855
+bilstm|random,bilstm,random,Sumatera Selatan,6,2021,12.84,12.392850875854492
+bilstm|random,bilstm,random,Sumatera Utara,6,2021,9.01,8.554757118225098
+bilstm|random,bilstm,random,Aceh,7,2022,14.64,15.351104736328125
+bilstm|random,bilstm,random,Bali,7,2022,4.57,4.546816349029541
+bilstm|random,bilstm,random,Banten,7,2022,6.16,6.431850433349609
+bilstm|random,bilstm,random,Bengkulu,7,2022,14.62,15.211091995239258
+bilstm|random,bilstm,random,DI Yogyakarta,7,2022,11.34,12.853070259094238
+bilstm|random,bilstm,random,DKI Jakarta,7,2022,4.69,4.792947292327881
+bilstm|random,bilstm,random,Gorontalo,7,2022,15.42,15.71686840057373
+bilstm|random,bilstm,random,Jambi,7,2022,7.62,8.145044326782227
+bilstm|random,bilstm,random,Jawa Barat,7,2022,8.06,8.506900787353516
+bilstm|random,bilstm,random,Jawa Tengah,7,2022,10.93,11.89564037322998
+bilstm|random,bilstm,random,Jawa Timur,7,2022,10.38,11.62482738494873
+bilstm|random,bilstm,random,Kalimantan Barat,7,2022,6.73,7.460402011871338
+bilstm|random,bilstm,random,Kalimantan Selatan,7,2022,4.49,4.933472633361816
+bilstm|random,bilstm,random,Kalimantan Tengah,7,2022,5.28,5.3097028732299805
+bilstm|random,bilstm,random,Kalimantan Timur,7,2022,6.31,6.7352423667907715
+bilstm|random,bilstm,random,Kalimantan Utara,7,2022,6.77,7.543920993804932
+bilstm|random,bilstm,random,Kepulauan Bangka Belitung,7,2022,4.45,5.071295261383057
+bilstm|random,bilstm,random,Kepulauan Riau,7,2022,6.24,6.287349224090576
+bilstm|random,bilstm,random,Lampung,7,2022,11.57,12.580270767211914
+bilstm|random,bilstm,random,Maluku,7,2022,15.97,18.0196475982666
+bilstm|random,bilstm,random,Maluku Utara,7,2022,6.23,7.0476531982421875
+bilstm|random,bilstm,random,Nusa Tenggara Barat,7,2022,13.68,13.960227966308594
+bilstm|random,bilstm,random,Nusa Tenggara Timur,7,2022,20.05,21.10852813720703
+bilstm|random,bilstm,random,Papua,7,2022,26.56,27.234004974365234
+bilstm|random,bilstm,random,Papua Barat,7,2022,21.33,21.790193557739258
+bilstm|random,bilstm,random,Riau,7,2022,6.78,7.291450500488281
+bilstm|random,bilstm,random,Sulawesi Barat,7,2022,11.75,11.485383033752441
+bilstm|random,bilstm,random,Sulawesi Selatan,7,2022,8.63,9.061262130737305
+bilstm|random,bilstm,random,Sulawesi Tengah,7,2022,12.33,13.21337604522705
+bilstm|random,bilstm,random,Sulawesi Tenggara,7,2022,11.17,11.726828575134277
+bilstm|random,bilstm,random,Sulawesi Utara,7,2022,7.28,7.920130729675293
+bilstm|random,bilstm,random,Sumatera Barat,7,2022,5.92,6.755744934082031
+bilstm|random,bilstm,random,Sumatera Selatan,7,2022,11.9,12.992213249206543
+bilstm|random,bilstm,random,Sumatera Utara,7,2022,8.42,9.159151077270508
+bilstm|random,bilstm,random,Aceh,8,2023,14.45,14.441629409790039
+bilstm|random,bilstm,random,Bali,8,2023,4.25,4.495640754699707
+bilstm|random,bilstm,random,Banten,8,2023,6.17,6.056507110595703
+bilstm|random,bilstm,random,Bengkulu,8,2023,14.04,14.40527057647705
+bilstm|random,bilstm,random,DI Yogyakarta,8,2023,11.04,11.175932884216309
+bilstm|random,bilstm,random,DKI Jakarta,8,2023,4.44,4.545015811920166
+bilstm|random,bilstm,random,Gorontalo,8,2023,15.15,15.369290351867676
+bilstm|random,bilstm,random,Jambi,8,2023,7.58,7.692671298980713
+bilstm|random,bilstm,random,Jawa Barat,8,2023,7.62,8.074308395385742
+bilstm|random,bilstm,random,Jawa Tengah,8,2023,10.77,10.8417329788208
+bilstm|random,bilstm,random,Jawa Timur,8,2023,10.35,10.466766357421875
+bilstm|random,bilstm,random,Kalimantan Barat,8,2023,6.71,6.938656806945801
+bilstm|random,bilstm,random,Kalimantan Selatan,8,2023,4.29,4.610817909240723
+bilstm|random,bilstm,random,Kalimantan Tengah,8,2023,5.11,5.268393516540527
+bilstm|random,bilstm,random,Kalimantan Timur,8,2023,6.11,6.478209018707275
+bilstm|random,bilstm,random,Kalimantan Utara,8,2023,6.45,6.935927391052246
+bilstm|random,bilstm,random,Kepulauan Bangka Belitung,8,2023,4.52,4.70943546295166
+bilstm|random,bilstm,random,Kepulauan Riau,8,2023,5.69,6.161759376525879
+bilstm|random,bilstm,random,Lampung,8,2023,11.11,11.487759590148926
+bilstm|random,bilstm,random,Maluku,8,2023,16.42,16.06772804260254
+bilstm|random,bilstm,random,Maluku Utara,8,2023,6.46,6.459817409515381
+bilstm|random,bilstm,random,Nusa Tenggara Barat,8,2023,13.85,13.409782409667969
+bilstm|random,bilstm,random,Nusa Tenggara Timur,8,2023,19.96,20.153392791748047
+bilstm|random,bilstm,random,Papua,8,2023,26.03,26.85426902770996
+bilstm|random,bilstm,random,Papua Barat,8,2023,20.49,21.271190643310547
+bilstm|random,bilstm,random,Riau,8,2023,6.68,6.884590148925781
+bilstm|random,bilstm,random,Sulawesi Barat,8,2023,11.49,11.741262435913086
+bilstm|random,bilstm,random,Sulawesi Selatan,8,2023,8.7,8.680289268493652
+bilstm|random,bilstm,random,Sulawesi Tengah,8,2023,12.41,12.196476936340332
+bilstm|random,bilstm,random,Sulawesi Tenggara,8,2023,11.43,11.167595863342285
+bilstm|random,bilstm,random,Sulawesi Utara,8,2023,7.38,7.433030128479004
+bilstm|random,bilstm,random,Sumatera Barat,8,2023,5.95,6.210750579833984
+bilstm|random,bilstm,random,Sumatera Selatan,8,2023,11.78,11.938017845153809
+bilstm|random,bilstm,random,Sumatera Utara,8,2023,8.15,8.740568161010742
+bilstm|random,bilstm,random,Aceh,9,2024,14.23,14.17030143737793
+bilstm|random,bilstm,random,Bali,9,2024,4.0,4.3523664474487305
+bilstm|random,bilstm,random,Banten,9,2024,5.84,6.143607139587402
+bilstm|random,bilstm,random,Bengkulu,9,2024,13.56,13.825116157531738
+bilstm|random,bilstm,random,DI Yogyakarta,9,2024,10.83,10.77436637878418
+bilstm|random,bilstm,random,DKI Jakarta,9,2024,4.3,4.574182987213135
+bilstm|random,bilstm,random,Gorontalo,9,2024,14.57,14.982470512390137
+bilstm|random,bilstm,random,Jambi,9,2024,7.1,7.667240142822266
+bilstm|random,bilstm,random,Jawa Barat,9,2024,7.46,7.768515586853027
+bilstm|random,bilstm,random,Jawa Tengah,9,2024,10.47,10.77949047088623
+bilstm|random,bilstm,random,Jawa Timur,9,2024,9.79,10.251943588256836
+bilstm|random,bilstm,random,Kalimantan Barat,9,2024,6.32,6.888868808746338
+bilstm|random,bilstm,random,Kalimantan Selatan,9,2024,4.11,4.421798229217529
+bilstm|random,bilstm,random,Kalimantan Tengah,9,2024,5.17,5.208906173706055
+bilstm|random,bilstm,random,Kalimantan Timur,9,2024,5.78,6.299937725067139
+bilstm|random,bilstm,random,Kalimantan Utara,9,2024,6.32,6.603267669677734
+bilstm|random,bilstm,random,Kepulauan Bangka Belitung,9,2024,4.55,4.747618198394775
+bilstm|random,bilstm,random,Kepulauan Riau,9,2024,5.37,5.886796951293945
+bilstm|random,bilstm,random,Lampung,9,2024,10.69,10.856111526489258
+bilstm|random,bilstm,random,Maluku,9,2024,16.05,16.12640380859375
+bilstm|random,bilstm,random,Maluku Utara,9,2024,6.32,6.569830894470215
+bilstm|random,bilstm,random,Nusa Tenggara Barat,9,2024,12.91,13.682780265808105
+bilstm|random,bilstm,random,Nusa Tenggara Timur,9,2024,19.48,19.751361846923828
+bilstm|random,bilstm,random,Papua,9,2024,25.818701094404943,25.981868743896484
+bilstm|random,bilstm,random,Papua Barat,9,2024,19.80367075961294,20.27426528930664
+bilstm|random,bilstm,random,Riau,9,2024,6.67,6.771651268005371
+bilstm|random,bilstm,random,Sulawesi Barat,9,2024,11.21,11.55972671508789
+bilstm|random,bilstm,random,Sulawesi Selatan,9,2024,8.06,8.863326072692871
+bilstm|random,bilstm,random,Sulawesi Tengah,9,2024,11.77,12.320642471313477
+bilstm|random,bilstm,random,Sulawesi Tenggara,9,2024,11.21,11.46251106262207
+bilstm|random,bilstm,random,Sulawesi Utara,9,2024,7.25,7.532857418060303
+bilstm|random,bilstm,random,Sumatera Barat,9,2024,5.97,6.143645286560059
+bilstm|random,bilstm,random,Sumatera Selatan,9,2024,10.97,11.660112380981445
+bilstm|random,bilstm,random,Sumatera Utara,9,2024,7.99,8.272616386413574
+bilstm|random,bilstm,random,Aceh,10,2025,12.33,14.133478164672852
+bilstm|random,bilstm,random,Bali,10,2025,3.72,4.021063804626465
+bilstm|random,bilstm,random,Banten,10,2025,5.63,5.7361273765563965
+bilstm|random,bilstm,random,Bengkulu,10,2025,12.08,13.203783988952637
+bilstm|random,bilstm,random,DI Yogyakarta,10,2025,10.23,10.526925086975098
+bilstm|random,bilstm,random,DKI Jakarta,10,2025,4.28,4.221808433532715
+bilstm|random,bilstm,random,Gorontalo,10,2025,13.24,14.439740180969238
+bilstm|random,bilstm,random,Jambi,10,2025,7.19,7.16357946395874
+bilstm|random,bilstm,random,Jawa Barat,10,2025,7.02,7.50943660736084
+bilstm|random,bilstm,random,Jawa Tengah,10,2025,9.48,10.270071029663086
+bilstm|random,bilstm,random,Jawa Timur,10,2025,9.5,9.579063415527344
+bilstm|random,bilstm,random,Kalimantan Barat,10,2025,6.16,6.331530570983887
+bilstm|random,bilstm,random,Kalimantan Selatan,10,2025,3.84,4.112133026123047
+bilstm|random,bilstm,random,Kalimantan Tengah,10,2025,5.19,5.158291816711426
+bilstm|random,bilstm,random,Kalimantan Timur,10,2025,5.17,5.873210430145264
+bilstm|random,bilstm,random,Kalimantan Utara,10,2025,5.54,6.221468448638916
+bilstm|random,bilstm,random,Kepulauan Bangka Belitung,10,2025,5.0,4.52863883972168
+bilstm|random,bilstm,random,Kepulauan Riau,10,2025,4.44,5.531416893005371
+bilstm|random,bilstm,random,Lampung,10,2025,10.0,10.368254661560059
+bilstm|random,bilstm,random,Maluku,10,2025,15.38,15.90190601348877
+bilstm|random,bilstm,random,Maluku Utara,10,2025,5.81,6.288640022277832
+bilstm|random,bilstm,random,Nusa Tenggara Barat,10,2025,11.78,12.520791053771973
+bilstm|random,bilstm,random,Nusa Tenggara Timur,10,2025,18.6,19.19316291809082
+bilstm|random,bilstm,random,Papua,10,2025,25.465009799668263,25.72610092163086
+bilstm|random,bilstm,random,Papua Barat,10,2025,19.23125035726507,19.44540023803711
+bilstm|random,bilstm,random,Riau,10,2025,6.16,6.558419704437256
+bilstm|random,bilstm,random,Sulawesi Barat,10,2025,10.41,11.166257858276367
+bilstm|random,bilstm,random,Sulawesi Selatan,10,2025,7.6,8.11195182800293
+bilstm|random,bilstm,random,Sulawesi Tengah,10,2025,10.92,11.48255729675293
+bilstm|random,bilstm,random,Sulawesi Tenggara,10,2025,10.54,11.068582534790039
+bilstm|random,bilstm,random,Sulawesi Utara,10,2025,6.71,7.187510013580322
+bilstm|random,bilstm,random,Sumatera Barat,10,2025,5.35,5.954224586486816
+bilstm|random,bilstm,random,Sumatera Selatan,10,2025,10.15,10.76707649230957
+bilstm|random,bilstm,random,Sumatera Utara,10,2025,7.36,8.012989044189453
+patchtst|default,patchtst,default,Aceh,5,2020,14.99,15.166974067687988
+patchtst|default,patchtst,default,Bali,5,2020,3.78,4.1089582443237305
+patchtst|default,patchtst,default,Banten,5,2020,5.92,5.284933567047119
+patchtst|default,patchtst,default,Bengkulu,5,2020,15.03,14.506301879882812
+patchtst|default,patchtst,default,DI Yogyakarta,5,2020,12.28,10.992380142211914
+patchtst|default,patchtst,default,DKI Jakarta,5,2020,4.53,3.8003077507019043
+patchtst|default,patchtst,default,Gorontalo,5,2020,15.22,15.687307357788086
+patchtst|default,patchtst,default,Jambi,5,2020,7.58,7.138539791107178
+patchtst|default,patchtst,default,Jawa Barat,5,2020,7.88,7.221407890319824
+patchtst|default,patchtst,default,Jawa Tengah,5,2020,11.41,10.548578262329102
+patchtst|default,patchtst,default,Jawa Timur,5,2020,11.09,10.235300064086914
+patchtst|default,patchtst,default,Kalimantan Barat,5,2020,7.17,7.573489189147949
+patchtst|default,patchtst,default,Kalimantan Selatan,5,2020,4.38,4.72245979309082
+patchtst|default,patchtst,default,Kalimantan Tengah,5,2020,4.82,5.0279974937438965
+patchtst|default,patchtst,default,Kalimantan Timur,5,2020,6.1,5.90480899810791
+patchtst|default,patchtst,default,Kalimantan Utara,5,2020,6.8,7.01639461517334
+patchtst|default,patchtst,default,Kepulauan Bangka Belitung,5,2020,4.53,4.994479179382324
+patchtst|default,patchtst,default,Kepulauan Riau,5,2020,5.92,6.005681991577148
+patchtst|default,patchtst,default,Lampung,5,2020,12.34,12.562470436096191
+patchtst|default,patchtst,default,Maluku,5,2020,17.44,17.328311920166016
+patchtst|default,patchtst,default,Maluku Utara,5,2020,6.78,6.387384414672852
+patchtst|default,patchtst,default,Nusa Tenggara Barat,5,2020,13.97,14.04774284362793
+patchtst|default,patchtst,default,Nusa Tenggara Timur,5,2020,20.9,20.80376625061035
+patchtst|default,patchtst,default,Papua,5,2020,26.640000000000004,27.23830223083496
+patchtst|default,patchtst,default,Papua Barat,5,2020,21.369999999999997,22.524486541748047
+patchtst|default,patchtst,default,Riau,5,2020,6.82,7.211419105529785
+patchtst|default,patchtst,default,Sulawesi Barat,5,2020,10.87,10.39254379272461
+patchtst|default,patchtst,default,Sulawesi Selatan,5,2020,8.72,8.676969528198242
+patchtst|default,patchtst,default,Sulawesi Tengah,5,2020,12.92,12.865686416625977
+patchtst|default,patchtst,default,Sulawesi Tenggara,5,2020,11.0,11.075870513916016
+patchtst|default,patchtst,default,Sulawesi Utara,5,2020,7.62,7.505476474761963
+patchtst|default,patchtst,default,Sumatera Barat,5,2020,6.28,6.3842854499816895
+patchtst|default,patchtst,default,Sumatera Selatan,5,2020,12.66,12.12067985534668
+patchtst|default,patchtst,default,Sumatera Utara,5,2020,8.75,8.753660202026367
+patchtst|default,patchtst,default,Aceh,6,2021,15.33,14.80743408203125
+patchtst|default,patchtst,default,Bali,6,2021,4.53,4.1380205154418945
+patchtst|default,patchtst,default,Banten,6,2021,6.66,5.677699565887451
+patchtst|default,patchtst,default,Bengkulu,6,2021,15.22,14.622360229492188
+patchtst|default,patchtst,default,DI Yogyakarta,6,2021,12.8,11.3950834274292
+patchtst|default,patchtst,default,DKI Jakarta,6,2021,4.72,4.352846622467041
+patchtst|default,patchtst,default,Gorontalo,6,2021,15.61,15.212936401367188
+patchtst|default,patchtst,default,Jambi,6,2021,8.09,7.403559684753418
+patchtst|default,patchtst,default,Jawa Barat,6,2021,8.4,7.399713039398193
+patchtst|default,patchtst,default,Jawa Tengah,6,2021,11.79,10.825265884399414
+patchtst|default,patchtst,default,Jawa Timur,6,2021,11.4,10.572117805480957
+patchtst|default,patchtst,default,Kalimantan Barat,6,2021,7.15,7.572190761566162
+patchtst|default,patchtst,default,Kalimantan Selatan,6,2021,4.83,4.691007614135742
+patchtst|default,patchtst,default,Kalimantan Tengah,6,2021,5.16,5.1392107009887695
+patchtst|default,patchtst,default,Kalimantan Timur,6,2021,6.54,6.097813606262207
+patchtst|default,patchtst,default,Kalimantan Utara,6,2021,7.36,7.207935333251953
+patchtst|default,patchtst,default,Kepulauan Bangka Belitung,6,2021,4.9,4.939193248748779
+patchtst|default,patchtst,default,Kepulauan Riau,6,2021,6.12,6.213438987731934
+patchtst|default,patchtst,default,Lampung,6,2021,12.62,12.508378982543945
+patchtst|default,patchtst,default,Maluku,6,2021,17.87,17.39996337890625
+patchtst|default,patchtst,default,Maluku Utara,6,2021,6.89,6.822226047515869
+patchtst|default,patchtst,default,Nusa Tenggara Barat,6,2021,14.14,13.93977165222168
+patchtst|default,patchtst,default,Nusa Tenggara Timur,6,2021,20.99,20.82233428955078
+patchtst|default,patchtst,default,Papua,6,2021,26.86,26.9237117767334
+patchtst|default,patchtst,default,Papua Barat,6,2021,21.840000000000003,21.71826171875
+patchtst|default,patchtst,default,Riau,6,2021,7.12,7.013339042663574
+patchtst|default,patchtst,default,Sulawesi Barat,6,2021,11.29,10.834207534790039
+patchtst|default,patchtst,default,Sulawesi Selatan,6,2021,8.78,8.812028884887695
+patchtst|default,patchtst,default,Sulawesi Tengah,6,2021,13.0,13.021203994750977
+patchtst|default,patchtst,default,Sulawesi Tenggara,6,2021,11.66,10.972722053527832
+patchtst|default,patchtst,default,Sulawesi Utara,6,2021,7.77,7.630331516265869
+patchtst|default,patchtst,default,Sumatera Barat,6,2021,6.63,6.4957780838012695
+patchtst|default,patchtst,default,Sumatera Selatan,6,2021,12.84,12.293439865112305
+patchtst|default,patchtst,default,Sumatera Utara,6,2021,9.01,8.692121505737305
+patchtst|default,patchtst,default,Aceh,7,2022,14.64,14.997584342956543
+patchtst|default,patchtst,default,Bali,7,2022,4.57,4.451714515686035
+patchtst|default,patchtst,default,Banten,7,2022,6.16,5.896146297454834
+patchtst|default,patchtst,default,Bengkulu,7,2022,14.62,14.565884590148926
+patchtst|default,patchtst,default,DI Yogyakarta,7,2022,11.34,11.89642333984375
+patchtst|default,patchtst,default,DKI Jakarta,7,2022,4.69,4.448966026306152
+patchtst|default,patchtst,default,Gorontalo,7,2022,15.42,14.938283920288086
+patchtst|default,patchtst,default,Jambi,7,2022,7.62,7.637232303619385
+patchtst|default,patchtst,default,Jawa Barat,7,2022,8.06,7.543601036071777
+patchtst|default,patchtst,default,Jawa Tengah,7,2022,10.93,10.741351127624512
+patchtst|default,patchtst,default,Jawa Timur,7,2022,10.38,10.635225296020508
+patchtst|default,patchtst,default,Kalimantan Barat,7,2022,6.73,7.268221378326416
+patchtst|default,patchtst,default,Kalimantan Selatan,7,2022,4.49,4.876254081726074
+patchtst|default,patchtst,default,Kalimantan Tengah,7,2022,5.28,5.182740688323975
+patchtst|default,patchtst,default,Kalimantan Timur,7,2022,6.31,6.361937522888184
+patchtst|default,patchtst,default,Kalimantan Utara,7,2022,6.77,7.246377468109131
+patchtst|default,patchtst,default,Kepulauan Bangka Belitung,7,2022,4.45,5.089909553527832
+patchtst|default,patchtst,default,Kepulauan Riau,7,2022,6.24,6.127840995788574
+patchtst|default,patchtst,default,Lampung,7,2022,11.57,12.31623363494873
+patchtst|default,patchtst,default,Maluku,7,2022,15.97,17.397335052490234
+patchtst|default,patchtst,default,Maluku Utara,7,2022,6.23,6.872786521911621
+patchtst|default,patchtst,default,Nusa Tenggara Barat,7,2022,13.68,13.600120544433594
+patchtst|default,patchtst,default,Nusa Tenggara Timur,7,2022,20.05,20.76840591430664
+patchtst|default,patchtst,default,Papua,7,2022,26.56,27.187597274780273
+patchtst|default,patchtst,default,Papua Barat,7,2022,21.33,21.407968521118164
+patchtst|default,patchtst,default,Riau,7,2022,6.78,6.943615913391113
+patchtst|default,patchtst,default,Sulawesi Barat,7,2022,11.75,10.850175857543945
+patchtst|default,patchtst,default,Sulawesi Selatan,7,2022,8.63,8.647797584533691
+patchtst|default,patchtst,default,Sulawesi Tengah,7,2022,12.33,12.752273559570312
+patchtst|default,patchtst,default,Sulawesi Tenggara,7,2022,11.17,10.934968948364258
+patchtst|default,patchtst,default,Sulawesi Utara,7,2022,7.28,7.686893463134766
+patchtst|default,patchtst,default,Sumatera Barat,7,2022,5.92,6.477812767028809
+patchtst|default,patchtst,default,Sumatera Selatan,7,2022,11.9,12.598554611206055
+patchtst|default,patchtst,default,Sumatera Utara,7,2022,8.42,8.646564483642578
+patchtst|default,patchtst,default,Aceh,8,2023,14.45,14.616912841796875
+patchtst|default,patchtst,default,Bali,8,2023,4.25,4.6096038818359375
+patchtst|default,patchtst,default,Banten,8,2023,6.17,6.372061729431152
+patchtst|default,patchtst,default,Bengkulu,8,2023,14.04,14.434671401977539
+patchtst|default,patchtst,default,DI Yogyakarta,8,2023,11.04,11.402542114257812
+patchtst|default,patchtst,default,DKI Jakarta,8,2023,4.44,4.741149425506592
+patchtst|default,patchtst,default,Gorontalo,8,2023,15.15,15.036079406738281
+patchtst|default,patchtst,default,Jambi,8,2023,7.58,7.627586364746094
+patchtst|default,patchtst,default,Jawa Barat,8,2023,7.62,7.870853424072266
+patchtst|default,patchtst,default,Jawa Tengah,8,2023,10.77,10.768081665039062
+patchtst|default,patchtst,default,Jawa Timur,8,2023,10.35,10.481989860534668
+patchtst|default,patchtst,default,Kalimantan Barat,8,2023,6.71,7.161894798278809
+patchtst|default,patchtst,default,Kalimantan Selatan,8,2023,4.29,4.720101833343506
+patchtst|default,patchtst,default,Kalimantan Tengah,8,2023,5.11,5.329102516174316
+patchtst|default,patchtst,default,Kalimantan Timur,8,2023,6.11,6.4011549949646
+patchtst|default,patchtst,default,Kalimantan Utara,8,2023,6.45,7.2084832191467285
+patchtst|default,patchtst,default,Kepulauan Bangka Belitung,8,2023,4.52,4.864729404449463
+patchtst|default,patchtst,default,Kepulauan Riau,8,2023,5.69,6.411134243011475
+patchtst|default,patchtst,default,Lampung,8,2023,11.11,11.883871078491211
+patchtst|default,patchtst,default,Maluku,8,2023,16.42,16.75078773498535
+patchtst|default,patchtst,default,Maluku Utara,8,2023,6.46,6.890185356140137
+patchtst|default,patchtst,default,Nusa Tenggara Barat,8,2023,13.85,13.33471965789795
+patchtst|default,patchtst,default,Nusa Tenggara Timur,8,2023,19.96,20.606918334960938
+patchtst|default,patchtst,default,Papua,8,2023,26.03,27.428287506103516
+patchtst|default,patchtst,default,Papua Barat,8,2023,20.49,21.273834228515625
+patchtst|default,patchtst,default,Riau,8,2023,6.68,6.932740688323975
+patchtst|default,patchtst,default,Sulawesi Barat,8,2023,11.49,11.25891399383545
+patchtst|default,patchtst,default,Sulawesi Selatan,8,2023,8.7,8.647207260131836
+patchtst|default,patchtst,default,Sulawesi Tengah,8,2023,12.41,12.462812423706055
+patchtst|default,patchtst,default,Sulawesi Tenggara,8,2023,11.43,10.845035552978516
+patchtst|default,patchtst,default,Sulawesi Utara,8,2023,7.38,7.718442440032959
+patchtst|default,patchtst,default,Sumatera Barat,8,2023,5.95,6.279330253601074
+patchtst|default,patchtst,default,Sumatera Selatan,8,2023,11.78,12.135981559753418
+patchtst|default,patchtst,default,Sumatera Utara,8,2023,8.15,8.392263412475586
+patchtst|default,patchtst,default,Aceh,9,2024,14.23,14.631643295288086
+patchtst|default,patchtst,default,Bali,9,2024,4.0,4.511203765869141
+patchtst|default,patchtst,default,Banten,9,2024,5.84,6.419999599456787
+patchtst|default,patchtst,default,Bengkulu,9,2024,13.56,14.28076171875
+patchtst|default,patchtst,default,DI Yogyakarta,9,2024,10.83,11.404373168945312
+patchtst|default,patchtst,default,DKI Jakarta,9,2024,4.3,4.88529109954834
+patchtst|default,patchtst,default,Gorontalo,9,2024,14.57,15.004348754882812
+patchtst|default,patchtst,default,Jambi,9,2024,7.1,7.789463996887207
+patchtst|default,patchtst,default,Jawa Barat,9,2024,7.46,7.9669294357299805
+patchtst|default,patchtst,default,Jawa Tengah,9,2024,10.47,10.841092109680176
+patchtst|default,patchtst,default,Jawa Timur,9,2024,9.79,10.579139709472656
+patchtst|default,patchtst,default,Kalimantan Barat,9,2024,6.32,6.987704277038574
+patchtst|default,patchtst,default,Kalimantan Selatan,9,2024,4.11,4.768649101257324
+patchtst|default,patchtst,default,Kalimantan Tengah,9,2024,5.17,5.270507335662842
+patchtst|default,patchtst,default,Kalimantan Timur,9,2024,5.78,6.4449896812438965
+patchtst|default,patchtst,default,Kalimantan Utara,9,2024,6.32,7.0979719161987305
+patchtst|default,patchtst,default,Kepulauan Bangka Belitung,9,2024,4.55,4.771767616271973
+patchtst|default,patchtst,default,Kepulauan Riau,9,2024,5.37,6.239003658294678
+patchtst|default,patchtst,default,Lampung,9,2024,10.69,11.597519874572754
+patchtst|default,patchtst,default,Maluku,9,2024,16.05,16.716670989990234
+patchtst|default,patchtst,default,Maluku Utara,9,2024,6.32,6.755212306976318
+patchtst|default,patchtst,default,Nusa Tenggara Barat,9,2024,12.91,13.49260425567627
+patchtst|default,patchtst,default,Nusa Tenggara Timur,9,2024,19.48,20.115842819213867
+patchtst|default,patchtst,default,Papua,9,2024,25.818701094404943,26.801183700561523
+patchtst|default,patchtst,default,Papua Barat,9,2024,19.80367075961294,20.71672821044922
+patchtst|default,patchtst,default,Riau,9,2024,6.67,6.950601100921631
+patchtst|default,patchtst,default,Sulawesi Barat,9,2024,11.21,11.420635223388672
+patchtst|default,patchtst,default,Sulawesi Selatan,9,2024,8.06,8.755064964294434
+patchtst|default,patchtst,default,Sulawesi Tengah,9,2024,11.77,12.371757507324219
+patchtst|default,patchtst,default,Sulawesi Tenggara,9,2024,11.21,11.232197761535645
+patchtst|default,patchtst,default,Sulawesi Utara,9,2024,7.25,7.58575963973999
+patchtst|default,patchtst,default,Sumatera Barat,9,2024,5.97,6.310633659362793
+patchtst|default,patchtst,default,Sumatera Selatan,9,2024,10.97,12.075239181518555
+patchtst|default,patchtst,default,Sumatera Utara,9,2024,7.99,8.513273239135742
+patchtst|default,patchtst,default,Aceh,10,2025,12.33,13.93474006652832
+patchtst|default,patchtst,default,Bali,10,2025,3.72,4.201139450073242
+patchtst|default,patchtst,default,Banten,10,2025,5.63,6.107442378997803
+patchtst|default,patchtst,default,Bengkulu,10,2025,12.08,13.43193531036377
+patchtst|default,patchtst,default,DI Yogyakarta,10,2025,10.23,10.512876510620117
+patchtst|default,patchtst,default,DKI Jakarta,10,2025,4.28,4.358728408813477
+patchtst|default,patchtst,default,Gorontalo,10,2025,13.24,14.52977180480957
+patchtst|default,patchtst,default,Jambi,10,2025,7.19,7.175724029541016
+patchtst|default,patchtst,default,Jawa Barat,10,2025,7.02,7.418817043304443
+patchtst|default,patchtst,default,Jawa Tengah,10,2025,9.48,10.304102897644043
+patchtst|default,patchtst,default,Jawa Timur,10,2025,9.5,9.842741966247559
+patchtst|default,patchtst,default,Kalimantan Barat,10,2025,6.16,6.492868900299072
+patchtst|default,patchtst,default,Kalimantan Selatan,10,2025,3.84,4.217161178588867
+patchtst|default,patchtst,default,Kalimantan Tengah,10,2025,5.19,4.987369060516357
+patchtst|default,patchtst,default,Kalimantan Timur,10,2025,5.17,6.107086181640625
+patchtst|default,patchtst,default,Kalimantan Utara,10,2025,5.54,6.649872779846191
+patchtst|default,patchtst,default,Kepulauan Bangka Belitung,10,2025,5.0,4.384244918823242
+patchtst|default,patchtst,default,Kepulauan Riau,10,2025,4.44,5.8353424072265625
+patchtst|default,patchtst,default,Lampung,10,2025,10.0,10.638625144958496
+patchtst|default,patchtst,default,Maluku,10,2025,15.38,15.490608215332031
+patchtst|default,patchtst,default,Maluku Utara,10,2025,5.81,6.23650598526001
+patchtst|default,patchtst,default,Nusa Tenggara Barat,10,2025,11.78,12.85517406463623
+patchtst|default,patchtst,default,Nusa Tenggara Timur,10,2025,18.6,19.532201766967773
+patchtst|default,patchtst,default,Papua,10,2025,25.465009799668263,26.45534896850586
+patchtst|default,patchtst,default,Papua Barat,10,2025,19.23125035726507,20.16164779663086
+patchtst|default,patchtst,default,Riau,10,2025,6.16,6.522714138031006
+patchtst|default,patchtst,default,Sulawesi Barat,10,2025,10.41,11.165788650512695
+patchtst|default,patchtst,default,Sulawesi Selatan,10,2025,7.6,8.1058349609375
+patchtst|default,patchtst,default,Sulawesi Tengah,10,2025,10.92,11.675458908081055
+patchtst|default,patchtst,default,Sulawesi Tenggara,10,2025,10.54,10.88386344909668
+patchtst|default,patchtst,default,Sulawesi Utara,10,2025,6.71,7.105382442474365
+patchtst|default,patchtst,default,Sumatera Barat,10,2025,5.35,5.820502758026123
+patchtst|default,patchtst,default,Sumatera Selatan,10,2025,10.15,11.235574722290039
+patchtst|default,patchtst,default,Sumatera Utara,10,2025,7.36,7.796522617340088
+patchtst|tpe,patchtst,tpe,Aceh,5,2020,14.99,14.68769359588623
+patchtst|tpe,patchtst,tpe,Bali,5,2020,3.78,3.793536424636841
+patchtst|tpe,patchtst,tpe,Banten,5,2020,5.92,4.924526691436768
+patchtst|tpe,patchtst,tpe,Bengkulu,5,2020,15.03,14.185824394226074
+patchtst|tpe,patchtst,tpe,DI Yogyakarta,5,2020,12.28,11.011841773986816
+patchtst|tpe,patchtst,tpe,DKI Jakarta,5,2020,4.53,3.369077205657959
+patchtst|tpe,patchtst,tpe,Gorontalo,5,2020,15.22,15.19133186340332
+patchtst|tpe,patchtst,tpe,Jambi,5,2020,7.58,7.233468055725098
+patchtst|tpe,patchtst,tpe,Jawa Barat,5,2020,7.88,6.50390625
+patchtst|tpe,patchtst,tpe,Jawa Tengah,5,2020,11.41,10.123390197753906
+patchtst|tpe,patchtst,tpe,Jawa Timur,5,2020,11.09,10.050329208374023
+patchtst|tpe,patchtst,tpe,Kalimantan Barat,5,2020,7.17,7.157687187194824
+patchtst|tpe,patchtst,tpe,Kalimantan Selatan,5,2020,4.38,4.377627372741699
+patchtst|tpe,patchtst,tpe,Kalimantan Tengah,5,2020,4.82,4.747204780578613
+patchtst|tpe,patchtst,tpe,Kalimantan Timur,5,2020,6.1,5.679455280303955
+patchtst|tpe,patchtst,tpe,Kalimantan Utara,5,2020,6.8,6.595935821533203
+patchtst|tpe,patchtst,tpe,Kepulauan Bangka Belitung,5,2020,4.53,4.756213188171387
+patchtst|tpe,patchtst,tpe,Kepulauan Riau,5,2020,5.92,5.713133335113525
+patchtst|tpe,patchtst,tpe,Lampung,5,2020,12.34,12.00438117980957
+patchtst|tpe,patchtst,tpe,Maluku,5,2020,17.44,16.908613204956055
+patchtst|tpe,patchtst,tpe,Maluku Utara,5,2020,6.78,6.460751533508301
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Barat,5,2020,13.97,13.655065536499023
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Timur,5,2020,20.9,20.457849502563477
+patchtst|tpe,patchtst,tpe,Papua,5,2020,26.640000000000004,27.038955688476562
+patchtst|tpe,patchtst,tpe,Papua Barat,5,2020,21.369999999999997,21.447189331054688
+patchtst|tpe,patchtst,tpe,Riau,5,2020,6.82,6.826901435852051
+patchtst|tpe,patchtst,tpe,Sulawesi Barat,5,2020,10.87,10.468454360961914
+patchtst|tpe,patchtst,tpe,Sulawesi Selatan,5,2020,8.72,8.33189868927002
+patchtst|tpe,patchtst,tpe,Sulawesi Tengah,5,2020,12.92,12.860394477844238
+patchtst|tpe,patchtst,tpe,Sulawesi Tenggara,5,2020,11.0,10.611688613891602
+patchtst|tpe,patchtst,tpe,Sulawesi Utara,5,2020,7.62,7.229398250579834
+patchtst|tpe,patchtst,tpe,Sumatera Barat,5,2020,6.28,6.170559883117676
+patchtst|tpe,patchtst,tpe,Sumatera Selatan,5,2020,12.66,11.944540023803711
+patchtst|tpe,patchtst,tpe,Sumatera Utara,5,2020,8.75,8.370222091674805
+patchtst|tpe,patchtst,tpe,Aceh,6,2021,15.33,14.57536506652832
+patchtst|tpe,patchtst,tpe,Bali,6,2021,4.53,3.8016934394836426
+patchtst|tpe,patchtst,tpe,Banten,6,2021,6.66,5.451595306396484
+patchtst|tpe,patchtst,tpe,Bengkulu,6,2021,15.22,14.458999633789062
+patchtst|tpe,patchtst,tpe,DI Yogyakarta,6,2021,12.8,11.407186508178711
+patchtst|tpe,patchtst,tpe,DKI Jakarta,6,2021,4.72,3.920092821121216
+patchtst|tpe,patchtst,tpe,Gorontalo,6,2021,15.61,14.787643432617188
+patchtst|tpe,patchtst,tpe,Jambi,6,2021,8.09,7.298161506652832
+patchtst|tpe,patchtst,tpe,Jawa Barat,6,2021,8.4,7.066378593444824
+patchtst|tpe,patchtst,tpe,Jawa Tengah,6,2021,11.79,10.578390121459961
+patchtst|tpe,patchtst,tpe,Jawa Timur,6,2021,11.4,10.305280685424805
+patchtst|tpe,patchtst,tpe,Kalimantan Barat,6,2021,7.15,7.157961845397949
+patchtst|tpe,patchtst,tpe,Kalimantan Selatan,6,2021,4.83,4.495717525482178
+patchtst|tpe,patchtst,tpe,Kalimantan Tengah,6,2021,5.16,4.71182107925415
+patchtst|tpe,patchtst,tpe,Kalimantan Timur,6,2021,6.54,5.946285724639893
+patchtst|tpe,patchtst,tpe,Kalimantan Utara,6,2021,7.36,6.625795841217041
+patchtst|tpe,patchtst,tpe,Kepulauan Bangka Belitung,6,2021,4.9,4.5695390701293945
+patchtst|tpe,patchtst,tpe,Kepulauan Riau,6,2021,6.12,5.852581977844238
+patchtst|tpe,patchtst,tpe,Lampung,6,2021,12.62,11.917511940002441
+patchtst|tpe,patchtst,tpe,Maluku,6,2021,17.87,16.992544174194336
+patchtst|tpe,patchtst,tpe,Maluku Utara,6,2021,6.89,6.716986656188965
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Barat,6,2021,14.14,13.723759651184082
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Timur,6,2021,20.99,20.697507858276367
+patchtst|tpe,patchtst,tpe,Papua,6,2021,26.86,27.025959014892578
+patchtst|tpe,patchtst,tpe,Papua Barat,6,2021,21.840000000000003,20.940828323364258
+patchtst|tpe,patchtst,tpe,Riau,6,2021,7.12,6.716516017913818
+patchtst|tpe,patchtst,tpe,Sulawesi Barat,6,2021,11.29,10.679941177368164
+patchtst|tpe,patchtst,tpe,Sulawesi Selatan,6,2021,8.78,8.491697311401367
+patchtst|tpe,patchtst,tpe,Sulawesi Tengah,6,2021,13.0,12.730451583862305
+patchtst|tpe,patchtst,tpe,Sulawesi Tenggara,6,2021,11.66,10.6581449508667
+patchtst|tpe,patchtst,tpe,Sulawesi Utara,6,2021,7.77,7.437838554382324
+patchtst|tpe,patchtst,tpe,Sumatera Barat,6,2021,6.63,6.193299293518066
+patchtst|tpe,patchtst,tpe,Sumatera Selatan,6,2021,12.84,12.290716171264648
+patchtst|tpe,patchtst,tpe,Sumatera Utara,6,2021,9.01,8.367822647094727
+patchtst|tpe,patchtst,tpe,Aceh,7,2022,14.64,14.703306198120117
+patchtst|tpe,patchtst,tpe,Bali,7,2022,4.57,4.226733684539795
+patchtst|tpe,patchtst,tpe,Banten,7,2022,6.16,6.337562561035156
+patchtst|tpe,patchtst,tpe,Bengkulu,7,2022,14.62,14.631742477416992
+patchtst|tpe,patchtst,tpe,DI Yogyakarta,7,2022,11.34,12.138545036315918
+patchtst|tpe,patchtst,tpe,DKI Jakarta,7,2022,4.69,4.787116050720215
+patchtst|tpe,patchtst,tpe,Gorontalo,7,2022,15.42,14.971700668334961
+patchtst|tpe,patchtst,tpe,Jambi,7,2022,7.62,7.680177211761475
+patchtst|tpe,patchtst,tpe,Jawa Barat,7,2022,8.06,7.930004119873047
+patchtst|tpe,patchtst,tpe,Jawa Tengah,7,2022,10.93,11.294862747192383
+patchtst|tpe,patchtst,tpe,Jawa Timur,7,2022,10.38,10.997493743896484
+patchtst|tpe,patchtst,tpe,Kalimantan Barat,7,2022,6.73,7.046469211578369
+patchtst|tpe,patchtst,tpe,Kalimantan Selatan,7,2022,4.49,4.791291236877441
+patchtst|tpe,patchtst,tpe,Kalimantan Tengah,7,2022,5.28,4.985105037689209
+patchtst|tpe,patchtst,tpe,Kalimantan Timur,7,2022,6.31,6.376882553100586
+patchtst|tpe,patchtst,tpe,Kalimantan Utara,7,2022,6.77,7.0895256996154785
+patchtst|tpe,patchtst,tpe,Kepulauan Bangka Belitung,7,2022,4.45,4.7721171379089355
+patchtst|tpe,patchtst,tpe,Kepulauan Riau,7,2022,6.24,6.028548240661621
+patchtst|tpe,patchtst,tpe,Lampung,7,2022,11.57,12.200142860412598
+patchtst|tpe,patchtst,tpe,Maluku,7,2022,15.97,17.189693450927734
+patchtst|tpe,patchtst,tpe,Maluku Utara,7,2022,6.23,6.818812370300293
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Barat,7,2022,13.68,13.576723098754883
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Timur,7,2022,20.05,20.622211456298828
+patchtst|tpe,patchtst,tpe,Papua,7,2022,26.56,26.652645111083984
+patchtst|tpe,patchtst,tpe,Papua Barat,7,2022,21.33,20.929418563842773
+patchtst|tpe,patchtst,tpe,Riau,7,2022,6.78,6.876706600189209
+patchtst|tpe,patchtst,tpe,Sulawesi Barat,7,2022,11.75,10.896598815917969
+patchtst|tpe,patchtst,tpe,Sulawesi Selatan,7,2022,8.63,8.579948425292969
+patchtst|tpe,patchtst,tpe,Sulawesi Tengah,7,2022,12.33,12.573761940002441
+patchtst|tpe,patchtst,tpe,Sulawesi Tenggara,7,2022,11.17,11.04119873046875
+patchtst|tpe,patchtst,tpe,Sulawesi Utara,7,2022,7.28,7.5915727615356445
+patchtst|tpe,patchtst,tpe,Sumatera Barat,7,2022,5.92,6.350222110748291
+patchtst|tpe,patchtst,tpe,Sumatera Selatan,7,2022,11.9,12.412958145141602
+patchtst|tpe,patchtst,tpe,Sumatera Utara,7,2022,8.42,8.732976913452148
+patchtst|tpe,patchtst,tpe,Aceh,8,2023,14.45,14.791160583496094
+patchtst|tpe,patchtst,tpe,Bali,8,2023,4.25,4.763252258300781
+patchtst|tpe,patchtst,tpe,Banten,8,2023,6.17,6.550663948059082
+patchtst|tpe,patchtst,tpe,Bengkulu,8,2023,14.04,14.61365795135498
+patchtst|tpe,patchtst,tpe,DI Yogyakarta,8,2023,11.04,11.847787857055664
+patchtst|tpe,patchtst,tpe,DKI Jakarta,8,2023,4.44,4.923195838928223
+patchtst|tpe,patchtst,tpe,Gorontalo,8,2023,15.15,15.275588989257812
+patchtst|tpe,patchtst,tpe,Jambi,8,2023,7.58,7.900634765625
+patchtst|tpe,patchtst,tpe,Jawa Barat,8,2023,7.62,8.242683410644531
+patchtst|tpe,patchtst,tpe,Jawa Tengah,8,2023,10.77,11.246479034423828
+patchtst|tpe,patchtst,tpe,Jawa Timur,8,2023,10.35,10.754698753356934
+patchtst|tpe,patchtst,tpe,Kalimantan Barat,8,2023,6.71,7.005438804626465
+patchtst|tpe,patchtst,tpe,Kalimantan Selatan,8,2023,4.29,4.916711807250977
+patchtst|tpe,patchtst,tpe,Kalimantan Tengah,8,2023,5.11,5.358098983764648
+patchtst|tpe,patchtst,tpe,Kalimantan Timur,8,2023,6.11,6.578941345214844
+patchtst|tpe,patchtst,tpe,Kalimantan Utara,8,2023,6.45,7.237277030944824
+patchtst|tpe,patchtst,tpe,Kepulauan Bangka Belitung,8,2023,4.52,4.851179599761963
+patchtst|tpe,patchtst,tpe,Kepulauan Riau,8,2023,5.69,6.353316783905029
+patchtst|tpe,patchtst,tpe,Lampung,8,2023,11.11,11.916545867919922
+patchtst|tpe,patchtst,tpe,Maluku,8,2023,16.42,16.606645584106445
+patchtst|tpe,patchtst,tpe,Maluku Utara,8,2023,6.46,6.711187839508057
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Barat,8,2023,13.85,13.618459701538086
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Timur,8,2023,19.96,20.345661163330078
+patchtst|tpe,patchtst,tpe,Papua,8,2023,26.03,26.97420883178711
+patchtst|tpe,patchtst,tpe,Papua Barat,8,2023,20.49,21.182863235473633
+patchtst|tpe,patchtst,tpe,Riau,8,2023,6.68,6.987602233886719
+patchtst|tpe,patchtst,tpe,Sulawesi Barat,8,2023,11.49,11.456777572631836
+patchtst|tpe,patchtst,tpe,Sulawesi Selatan,8,2023,8.7,8.746465682983398
+patchtst|tpe,patchtst,tpe,Sulawesi Tengah,8,2023,12.41,12.498554229736328
+patchtst|tpe,patchtst,tpe,Sulawesi Tenggara,8,2023,11.43,11.26733684539795
+patchtst|tpe,patchtst,tpe,Sulawesi Utara,8,2023,7.38,7.623963356018066
+patchtst|tpe,patchtst,tpe,Sumatera Barat,8,2023,5.95,6.365538597106934
+patchtst|tpe,patchtst,tpe,Sumatera Selatan,8,2023,11.78,12.178342819213867
+patchtst|tpe,patchtst,tpe,Sumatera Utara,8,2023,8.15,8.685805320739746
+patchtst|tpe,patchtst,tpe,Aceh,9,2024,14.23,14.209173202514648
+patchtst|tpe,patchtst,tpe,Bali,9,2024,4.0,4.510206699371338
+patchtst|tpe,patchtst,tpe,Banten,9,2024,5.84,6.126847743988037
+patchtst|tpe,patchtst,tpe,Bengkulu,9,2024,13.56,13.9590425491333
+patchtst|tpe,patchtst,tpe,DI Yogyakarta,9,2024,10.83,10.797306060791016
+patchtst|tpe,patchtst,tpe,DKI Jakarta,9,2024,4.3,4.622221946716309
+patchtst|tpe,patchtst,tpe,Gorontalo,9,2024,14.57,14.983983039855957
+patchtst|tpe,patchtst,tpe,Jambi,9,2024,7.1,7.42340087890625
+patchtst|tpe,patchtst,tpe,Jawa Barat,9,2024,7.46,7.624808311462402
+patchtst|tpe,patchtst,tpe,Jawa Tengah,9,2024,10.47,10.59751033782959
+patchtst|tpe,patchtst,tpe,Jawa Timur,9,2024,9.79,10.08721923828125
+patchtst|tpe,patchtst,tpe,Kalimantan Barat,9,2024,6.32,6.646958827972412
+patchtst|tpe,patchtst,tpe,Kalimantan Selatan,9,2024,4.11,4.538641452789307
+patchtst|tpe,patchtst,tpe,Kalimantan Tengah,9,2024,5.17,5.192058563232422
+patchtst|tpe,patchtst,tpe,Kalimantan Timur,9,2024,5.78,6.2691426277160645
+patchtst|tpe,patchtst,tpe,Kalimantan Utara,9,2024,6.32,6.591597080230713
+patchtst|tpe,patchtst,tpe,Kepulauan Bangka Belitung,9,2024,4.55,4.607857704162598
+patchtst|tpe,patchtst,tpe,Kepulauan Riau,9,2024,5.37,6.007370948791504
+patchtst|tpe,patchtst,tpe,Lampung,9,2024,10.69,11.012804985046387
+patchtst|tpe,patchtst,tpe,Maluku,9,2024,16.05,15.79011344909668
+patchtst|tpe,patchtst,tpe,Maluku Utara,9,2024,6.32,6.339005470275879
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Barat,9,2024,12.91,13.444854736328125
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Timur,9,2024,19.48,19.701576232910156
+patchtst|tpe,patchtst,tpe,Papua,9,2024,25.818701094404943,26.586877822875977
+patchtst|tpe,patchtst,tpe,Papua Barat,9,2024,19.80367075961294,20.383554458618164
+patchtst|tpe,patchtst,tpe,Riau,9,2024,6.67,6.6528472900390625
+patchtst|tpe,patchtst,tpe,Sulawesi Barat,9,2024,11.21,11.510814666748047
+patchtst|tpe,patchtst,tpe,Sulawesi Selatan,9,2024,8.06,8.642924308776855
+patchtst|tpe,patchtst,tpe,Sulawesi Tengah,9,2024,11.77,12.108660697937012
+patchtst|tpe,patchtst,tpe,Sulawesi Tenggara,9,2024,11.21,11.086256980895996
+patchtst|tpe,patchtst,tpe,Sulawesi Utara,9,2024,7.25,7.222872257232666
+patchtst|tpe,patchtst,tpe,Sumatera Barat,9,2024,5.97,5.894416809082031
+patchtst|tpe,patchtst,tpe,Sumatera Selatan,9,2024,10.97,11.569587707519531
+patchtst|tpe,patchtst,tpe,Sumatera Utara,9,2024,7.99,8.044551849365234
+patchtst|tpe,patchtst,tpe,Aceh,10,2025,12.33,14.009631156921387
+patchtst|tpe,patchtst,tpe,Bali,10,2025,3.72,4.170219421386719
+patchtst|tpe,patchtst,tpe,Banten,10,2025,5.63,5.967179775238037
+patchtst|tpe,patchtst,tpe,Bengkulu,10,2025,12.08,13.44206428527832
+patchtst|tpe,patchtst,tpe,DI Yogyakarta,10,2025,10.23,10.58434772491455
+patchtst|tpe,patchtst,tpe,DKI Jakarta,10,2025,4.28,4.476299285888672
+patchtst|tpe,patchtst,tpe,Gorontalo,10,2025,13.24,14.5704984664917
+patchtst|tpe,patchtst,tpe,Jambi,10,2025,7.19,7.273134708404541
+patchtst|tpe,patchtst,tpe,Jawa Barat,10,2025,7.02,7.392916679382324
+patchtst|tpe,patchtst,tpe,Jawa Tengah,10,2025,9.48,10.366477966308594
+patchtst|tpe,patchtst,tpe,Jawa Timur,10,2025,9.5,9.840871810913086
+patchtst|tpe,patchtst,tpe,Kalimantan Barat,10,2025,6.16,6.482213020324707
+patchtst|tpe,patchtst,tpe,Kalimantan Selatan,10,2025,3.84,4.314473628997803
+patchtst|tpe,patchtst,tpe,Kalimantan Tengah,10,2025,5.19,5.149285793304443
+patchtst|tpe,patchtst,tpe,Kalimantan Timur,10,2025,5.17,6.022644996643066
+patchtst|tpe,patchtst,tpe,Kalimantan Utara,10,2025,5.54,6.448144435882568
+patchtst|tpe,patchtst,tpe,Kepulauan Bangka Belitung,10,2025,5.0,4.637326717376709
+patchtst|tpe,patchtst,tpe,Kepulauan Riau,10,2025,4.44,5.5500383377075195
+patchtst|tpe,patchtst,tpe,Lampung,10,2025,10.0,10.527366638183594
+patchtst|tpe,patchtst,tpe,Maluku,10,2025,15.38,15.897859573364258
+patchtst|tpe,patchtst,tpe,Maluku Utara,10,2025,5.81,6.385396480560303
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Barat,10,2025,11.78,13.066324234008789
+patchtst|tpe,patchtst,tpe,Nusa Tenggara Timur,10,2025,18.6,19.430002212524414
+patchtst|tpe,patchtst,tpe,Papua,10,2025,25.465009799668263,26.15688705444336
+patchtst|tpe,patchtst,tpe,Papua Barat,10,2025,19.23125035726507,19.574790954589844
+patchtst|tpe,patchtst,tpe,Riau,10,2025,6.16,6.635699272155762
+patchtst|tpe,patchtst,tpe,Sulawesi Barat,10,2025,10.41,11.243988990783691
+patchtst|tpe,patchtst,tpe,Sulawesi Selatan,10,2025,7.6,8.384679794311523
+patchtst|tpe,patchtst,tpe,Sulawesi Tengah,10,2025,10.92,11.844855308532715
+patchtst|tpe,patchtst,tpe,Sulawesi Tenggara,10,2025,10.54,11.167923927307129
+patchtst|tpe,patchtst,tpe,Sulawesi Utara,10,2025,6.71,7.3119797706604
+patchtst|tpe,patchtst,tpe,Sumatera Barat,10,2025,5.35,5.943375587463379
+patchtst|tpe,patchtst,tpe,Sumatera Selatan,10,2025,10.15,11.125809669494629
+patchtst|tpe,patchtst,tpe,Sumatera Utara,10,2025,7.36,7.891092777252197
+patchtst|gwo_levy,patchtst,gwo_levy,Aceh,5,2020,14.99,15.11913776397705
+patchtst|gwo_levy,patchtst,gwo_levy,Bali,5,2020,3.78,4.010809421539307
+patchtst|gwo_levy,patchtst,gwo_levy,Banten,5,2020,5.92,5.078525543212891
+patchtst|gwo_levy,patchtst,gwo_levy,Bengkulu,5,2020,15.03,14.763557434082031
+patchtst|gwo_levy,patchtst,gwo_levy,DI Yogyakarta,5,2020,12.28,11.33177661895752
+patchtst|gwo_levy,patchtst,gwo_levy,DKI Jakarta,5,2020,4.53,3.788081407546997
+patchtst|gwo_levy,patchtst,gwo_levy,Gorontalo,5,2020,15.22,15.4144868850708
+patchtst|gwo_levy,patchtst,gwo_levy,Jambi,5,2020,7.58,7.502305507659912
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Barat,5,2020,7.88,6.6830596923828125
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Tengah,5,2020,11.41,10.40229606628418
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Timur,5,2020,11.09,10.185574531555176
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Barat,5,2020,7.17,7.601487159729004
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Selatan,5,2020,4.38,4.620743751525879
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Tengah,5,2020,4.82,5.113842964172363
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Timur,5,2020,6.1,5.895623207092285
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Utara,5,2020,6.8,6.983705043792725
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Bangka Belitung,5,2020,4.53,4.781001567840576
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Riau,5,2020,5.92,5.997012138366699
+patchtst|gwo_levy,patchtst,gwo_levy,Lampung,5,2020,12.34,12.474675178527832
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku,5,2020,17.44,17.4960880279541
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku Utara,5,2020,6.78,6.717146873474121
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Barat,5,2020,13.97,14.143234252929688
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Timur,5,2020,20.9,20.956838607788086
+patchtst|gwo_levy,patchtst,gwo_levy,Papua,5,2020,26.640000000000004,27.72098731994629
+patchtst|gwo_levy,patchtst,gwo_levy,Papua Barat,5,2020,21.369999999999997,21.995426177978516
+patchtst|gwo_levy,patchtst,gwo_levy,Riau,5,2020,6.82,7.0582098960876465
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Barat,5,2020,10.87,10.897750854492188
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Selatan,5,2020,8.72,8.670186042785645
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tengah,5,2020,12.92,13.431164741516113
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tenggara,5,2020,11.0,10.904207229614258
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Utara,5,2020,7.62,7.398882865905762
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Barat,5,2020,6.28,6.356240272521973
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Selatan,5,2020,12.66,12.339808464050293
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Utara,5,2020,8.75,8.57465934753418
+patchtst|gwo_levy,patchtst,gwo_levy,Aceh,6,2021,15.33,14.252378463745117
+patchtst|gwo_levy,patchtst,gwo_levy,Bali,6,2021,4.53,3.644324779510498
+patchtst|gwo_levy,patchtst,gwo_levy,Banten,6,2021,6.66,5.350752353668213
+patchtst|gwo_levy,patchtst,gwo_levy,Bengkulu,6,2021,15.22,14.181506156921387
+patchtst|gwo_levy,patchtst,gwo_levy,DI Yogyakarta,6,2021,12.8,11.13932991027832
+patchtst|gwo_levy,patchtst,gwo_levy,DKI Jakarta,6,2021,4.72,4.069191932678223
+patchtst|gwo_levy,patchtst,gwo_levy,Gorontalo,6,2021,15.61,14.392931938171387
+patchtst|gwo_levy,patchtst,gwo_levy,Jambi,6,2021,8.09,7.173783779144287
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Barat,6,2021,8.4,6.96014928817749
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Tengah,6,2021,11.79,10.306400299072266
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Timur,6,2021,11.4,10.08216667175293
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Barat,6,2021,7.15,6.795220851898193
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Selatan,6,2021,4.83,4.077815055847168
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Tengah,6,2021,5.16,4.548649787902832
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Timur,6,2021,6.54,5.695418834686279
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Utara,6,2021,7.36,6.4943952560424805
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Bangka Belitung,6,2021,4.9,4.3409271240234375
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Riau,6,2021,6.12,5.717206954956055
+patchtst|gwo_levy,patchtst,gwo_levy,Lampung,6,2021,12.62,11.604214668273926
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku,6,2021,17.87,16.691543579101562
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku Utara,6,2021,6.89,6.383842468261719
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Barat,6,2021,14.14,13.231839179992676
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Timur,6,2021,20.99,20.155498504638672
+patchtst|gwo_levy,patchtst,gwo_levy,Papua,6,2021,26.86,26.50631332397461
+patchtst|gwo_levy,patchtst,gwo_levy,Papua Barat,6,2021,21.840000000000003,20.576251983642578
+patchtst|gwo_levy,patchtst,gwo_levy,Riau,6,2021,7.12,6.282771110534668
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Barat,6,2021,11.29,10.141743659973145
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Selatan,6,2021,8.78,8.179299354553223
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tengah,6,2021,13.0,12.336305618286133
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tenggara,6,2021,11.66,10.300573348999023
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Utara,6,2021,7.77,7.093679904937744
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Barat,6,2021,6.63,5.940971374511719
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Selatan,6,2021,12.84,11.897136688232422
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Utara,6,2021,9.01,8.086374282836914
+patchtst|gwo_levy,patchtst,gwo_levy,Aceh,7,2022,14.64,15.106599807739258
+patchtst|gwo_levy,patchtst,gwo_levy,Bali,7,2022,4.57,4.676870822906494
+patchtst|gwo_levy,patchtst,gwo_levy,Banten,7,2022,6.16,6.676419734954834
+patchtst|gwo_levy,patchtst,gwo_levy,Bengkulu,7,2022,14.62,14.952707290649414
+patchtst|gwo_levy,patchtst,gwo_levy,DI Yogyakarta,7,2022,11.34,12.498201370239258
+patchtst|gwo_levy,patchtst,gwo_levy,DKI Jakarta,7,2022,4.69,4.955191612243652
+patchtst|gwo_levy,patchtst,gwo_levy,Gorontalo,7,2022,15.42,15.305628776550293
+patchtst|gwo_levy,patchtst,gwo_levy,Jambi,7,2022,7.62,8.097660064697266
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Barat,7,2022,8.06,8.331110954284668
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Tengah,7,2022,10.93,11.535188674926758
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Timur,7,2022,10.38,11.300379753112793
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Barat,7,2022,6.73,7.427934169769287
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Selatan,7,2022,4.49,4.972222328186035
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Tengah,7,2022,5.28,5.210518836975098
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Timur,7,2022,6.31,6.719368934631348
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Utara,7,2022,6.77,7.5048980712890625
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Bangka Belitung,7,2022,4.45,5.131890296936035
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Riau,7,2022,6.24,6.379620552062988
+patchtst|gwo_levy,patchtst,gwo_levy,Lampung,7,2022,11.57,12.484675407409668
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku,7,2022,15.97,17.638275146484375
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku Utara,7,2022,6.23,7.118383884429932
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Barat,7,2022,13.68,13.852015495300293
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Timur,7,2022,20.05,21.03308868408203
+patchtst|gwo_levy,patchtst,gwo_levy,Papua,7,2022,26.56,26.837921142578125
+patchtst|gwo_levy,patchtst,gwo_levy,Papua Barat,7,2022,21.33,21.366283416748047
+patchtst|gwo_levy,patchtst,gwo_levy,Riau,7,2022,6.78,7.151796817779541
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Barat,7,2022,11.75,11.239282608032227
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Selatan,7,2022,8.63,9.018230438232422
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tengah,7,2022,12.33,12.98530387878418
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tenggara,7,2022,11.17,11.455144882202148
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Utara,7,2022,7.28,7.849339485168457
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Barat,7,2022,5.92,6.7483015060424805
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Selatan,7,2022,11.9,12.8395357131958
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Utara,7,2022,8.42,8.977678298950195
+patchtst|gwo_levy,patchtst,gwo_levy,Aceh,8,2023,14.45,14.588862419128418
+patchtst|gwo_levy,patchtst,gwo_levy,Bali,8,2023,4.25,4.529144287109375
+patchtst|gwo_levy,patchtst,gwo_levy,Banten,8,2023,6.17,6.2471208572387695
+patchtst|gwo_levy,patchtst,gwo_levy,Bengkulu,8,2023,14.04,14.37035083770752
+patchtst|gwo_levy,patchtst,gwo_levy,DI Yogyakarta,8,2023,11.04,11.473930358886719
+patchtst|gwo_levy,patchtst,gwo_levy,DKI Jakarta,8,2023,4.44,4.882288932800293
+patchtst|gwo_levy,patchtst,gwo_levy,Gorontalo,8,2023,15.15,15.147184371948242
+patchtst|gwo_levy,patchtst,gwo_levy,Jambi,8,2023,7.58,7.688321590423584
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Barat,8,2023,7.62,8.027688980102539
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Tengah,8,2023,10.77,10.98423957824707
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Timur,8,2023,10.35,10.483423233032227
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Barat,8,2023,6.71,6.832248687744141
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Selatan,8,2023,4.29,4.646758556365967
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Tengah,8,2023,5.11,5.179385662078857
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Timur,8,2023,6.11,6.328330993652344
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Utara,8,2023,6.45,6.981010437011719
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Bangka Belitung,8,2023,4.52,4.699204444885254
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Riau,8,2023,5.69,6.171299457550049
+patchtst|gwo_levy,patchtst,gwo_levy,Lampung,8,2023,11.11,11.552172660827637
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku,8,2023,16.42,16.170738220214844
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku Utara,8,2023,6.46,6.459641456604004
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Barat,8,2023,13.85,13.383341789245605
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Timur,8,2023,19.96,20.2351131439209
+patchtst|gwo_levy,patchtst,gwo_levy,Papua,8,2023,26.03,26.928394317626953
+patchtst|gwo_levy,patchtst,gwo_levy,Papua Barat,8,2023,20.49,21.284915924072266
+patchtst|gwo_levy,patchtst,gwo_levy,Riau,8,2023,6.68,6.798664093017578
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Barat,8,2023,11.49,11.473150253295898
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Selatan,8,2023,8.7,8.659669876098633
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tengah,8,2023,12.41,12.273843765258789
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tenggara,8,2023,11.43,11.127799987792969
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Utara,8,2023,7.38,7.331079959869385
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Barat,8,2023,5.95,6.043639183044434
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Selatan,8,2023,11.78,11.887462615966797
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Utara,8,2023,8.15,8.271093368530273
+patchtst|gwo_levy,patchtst,gwo_levy,Aceh,9,2024,14.23,14.062474250793457
+patchtst|gwo_levy,patchtst,gwo_levy,Bali,9,2024,4.0,4.52931547164917
+patchtst|gwo_levy,patchtst,gwo_levy,Banten,9,2024,5.84,6.359057426452637
+patchtst|gwo_levy,patchtst,gwo_levy,Bengkulu,9,2024,13.56,13.694859504699707
+patchtst|gwo_levy,patchtst,gwo_levy,DI Yogyakarta,9,2024,10.83,10.791427612304688
+patchtst|gwo_levy,patchtst,gwo_levy,DKI Jakarta,9,2024,4.3,4.746516227722168
+patchtst|gwo_levy,patchtst,gwo_levy,Gorontalo,9,2024,14.57,14.811277389526367
+patchtst|gwo_levy,patchtst,gwo_levy,Jambi,9,2024,7.1,7.574965000152588
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Barat,9,2024,7.46,7.67627477645874
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Tengah,9,2024,10.47,10.49523639678955
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Timur,9,2024,9.79,10.07796859741211
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Barat,9,2024,6.32,6.705998420715332
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Selatan,9,2024,4.11,4.623339653015137
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Tengah,9,2024,5.17,5.31914758682251
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Timur,9,2024,5.78,6.252891540527344
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Utara,9,2024,6.32,6.637513637542725
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Bangka Belitung,9,2024,4.55,4.636706352233887
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Riau,9,2024,5.37,6.016520023345947
+patchtst|gwo_levy,patchtst,gwo_levy,Lampung,9,2024,10.69,10.977027893066406
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku,9,2024,16.05,15.788736343383789
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku Utara,9,2024,6.32,6.388827323913574
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Barat,9,2024,12.91,13.411555290222168
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Timur,9,2024,19.48,19.606191635131836
+patchtst|gwo_levy,patchtst,gwo_levy,Papua,9,2024,25.818701094404943,25.928455352783203
+patchtst|gwo_levy,patchtst,gwo_levy,Papua Barat,9,2024,19.80367075961294,20.097164154052734
+patchtst|gwo_levy,patchtst,gwo_levy,Riau,9,2024,6.67,6.73171329498291
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Barat,9,2024,11.21,11.420631408691406
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Selatan,9,2024,8.06,8.68050479888916
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tengah,9,2024,11.77,12.03901481628418
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tenggara,9,2024,11.21,11.122337341308594
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Utara,9,2024,7.25,7.341851711273193
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Barat,9,2024,5.97,6.0508880615234375
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Selatan,9,2024,10.97,11.517849922180176
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Utara,9,2024,7.99,8.071393013000488
+patchtst|gwo_levy,patchtst,gwo_levy,Aceh,10,2025,12.33,13.580205917358398
+patchtst|gwo_levy,patchtst,gwo_levy,Bali,10,2025,3.72,4.013627529144287
+patchtst|gwo_levy,patchtst,gwo_levy,Banten,10,2025,5.63,5.777497291564941
+patchtst|gwo_levy,patchtst,gwo_levy,Bengkulu,10,2025,12.08,13.048028945922852
+patchtst|gwo_levy,patchtst,gwo_levy,DI Yogyakarta,10,2025,10.23,10.250890731811523
+patchtst|gwo_levy,patchtst,gwo_levy,DKI Jakarta,10,2025,4.28,4.2374587059021
+patchtst|gwo_levy,patchtst,gwo_levy,Gorontalo,10,2025,13.24,14.038312911987305
+patchtst|gwo_levy,patchtst,gwo_levy,Jambi,10,2025,7.19,6.901608467102051
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Barat,10,2025,7.02,7.22011661529541
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Tengah,10,2025,9.48,10.02917194366455
+patchtst|gwo_levy,patchtst,gwo_levy,Jawa Timur,10,2025,9.5,9.408079147338867
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Barat,10,2025,6.16,6.2254204750061035
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Selatan,10,2025,3.84,4.14373779296875
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Tengah,10,2025,5.19,4.98343563079834
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Timur,10,2025,5.17,5.683172702789307
+patchtst|gwo_levy,patchtst,gwo_levy,Kalimantan Utara,10,2025,5.54,6.187680244445801
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Bangka Belitung,10,2025,5.0,4.33330774307251
+patchtst|gwo_levy,patchtst,gwo_levy,Kepulauan Riau,10,2025,4.44,5.318711757659912
+patchtst|gwo_levy,patchtst,gwo_levy,Lampung,10,2025,10.0,10.248150825500488
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku,10,2025,15.38,15.514996528625488
+patchtst|gwo_levy,patchtst,gwo_levy,Maluku Utara,10,2025,5.81,6.092987537384033
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Barat,10,2025,11.78,12.580903053283691
+patchtst|gwo_levy,patchtst,gwo_levy,Nusa Tenggara Timur,10,2025,18.6,18.77481460571289
+patchtst|gwo_levy,patchtst,gwo_levy,Papua,10,2025,25.465009799668263,25.656442642211914
+patchtst|gwo_levy,patchtst,gwo_levy,Papua Barat,10,2025,19.23125035726507,19.179298400878906
+patchtst|gwo_levy,patchtst,gwo_levy,Riau,10,2025,6.16,6.413573265075684
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Barat,10,2025,10.41,10.751405715942383
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Selatan,10,2025,7.6,8.006919860839844
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tengah,10,2025,10.92,11.431282043457031
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Tenggara,10,2025,10.54,10.732256889343262
+patchtst|gwo_levy,patchtst,gwo_levy,Sulawesi Utara,10,2025,6.71,7.094449043273926
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Barat,10,2025,5.35,5.743926048278809
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Selatan,10,2025,10.15,10.620431900024414
+patchtst|gwo_levy,patchtst,gwo_levy,Sumatera Utara,10,2025,7.36,7.6071906089782715
+patchtst|random,patchtst,random,Aceh,5,2020,14.99,14.881197929382324
+patchtst|random,patchtst,random,Bali,5,2020,3.78,3.8130600452423096
+patchtst|random,patchtst,random,Banten,5,2020,5.92,5.0929765701293945
+patchtst|random,patchtst,random,Bengkulu,5,2020,15.03,14.176322937011719
+patchtst|random,patchtst,random,DI Yogyakarta,5,2020,12.28,10.958803176879883
+patchtst|random,patchtst,random,DKI Jakarta,5,2020,4.53,3.3972129821777344
+patchtst|random,patchtst,random,Gorontalo,5,2020,15.22,15.24390983581543
+patchtst|random,patchtst,random,Jambi,5,2020,7.58,7.334139347076416
+patchtst|random,patchtst,random,Jawa Barat,5,2020,7.88,6.4410223960876465
+patchtst|random,patchtst,random,Jawa Tengah,5,2020,11.41,9.991716384887695
+patchtst|random,patchtst,random,Jawa Timur,5,2020,11.09,9.957267761230469
+patchtst|random,patchtst,random,Kalimantan Barat,5,2020,7.17,7.31545352935791
+patchtst|random,patchtst,random,Kalimantan Selatan,5,2020,4.38,4.490053176879883
+patchtst|random,patchtst,random,Kalimantan Tengah,5,2020,4.82,4.854923248291016
+patchtst|random,patchtst,random,Kalimantan Timur,5,2020,6.1,5.828362464904785
+patchtst|random,patchtst,random,Kalimantan Utara,5,2020,6.8,6.934961795806885
+patchtst|random,patchtst,random,Kepulauan Bangka Belitung,5,2020,4.53,4.849906921386719
+patchtst|random,patchtst,random,Kepulauan Riau,5,2020,5.92,5.940007209777832
+patchtst|random,patchtst,random,Lampung,5,2020,12.34,12.160611152648926
+patchtst|random,patchtst,random,Maluku,5,2020,17.44,17.07501220703125
+patchtst|random,patchtst,random,Maluku Utara,5,2020,6.78,6.579762935638428
+patchtst|random,patchtst,random,Nusa Tenggara Barat,5,2020,13.97,13.649554252624512
+patchtst|random,patchtst,random,Nusa Tenggara Timur,5,2020,20.9,20.493289947509766
+patchtst|random,patchtst,random,Papua,5,2020,26.640000000000004,27.394851684570312
+patchtst|random,patchtst,random,Papua Barat,5,2020,21.369999999999997,21.419857025146484
+patchtst|random,patchtst,random,Riau,5,2020,6.82,6.908172607421875
+patchtst|random,patchtst,random,Sulawesi Barat,5,2020,10.87,10.597378730773926
+patchtst|random,patchtst,random,Sulawesi Selatan,5,2020,8.72,8.49427318572998
+patchtst|random,patchtst,random,Sulawesi Tengah,5,2020,12.92,13.183906555175781
+patchtst|random,patchtst,random,Sulawesi Tenggara,5,2020,11.0,10.68071174621582
+patchtst|random,patchtst,random,Sulawesi Utara,5,2020,7.62,7.410288333892822
+patchtst|random,patchtst,random,Sumatera Barat,5,2020,6.28,6.180428504943848
+patchtst|random,patchtst,random,Sumatera Selatan,5,2020,12.66,12.14222526550293
+patchtst|random,patchtst,random,Sumatera Utara,5,2020,8.75,8.278478622436523
+patchtst|random,patchtst,random,Aceh,6,2021,15.33,14.565930366516113
+patchtst|random,patchtst,random,Bali,6,2021,4.53,3.6752562522888184
+patchtst|random,patchtst,random,Banten,6,2021,6.66,5.552913665771484
+patchtst|random,patchtst,random,Bengkulu,6,2021,15.22,14.24433422088623
+patchtst|random,patchtst,random,DI Yogyakarta,6,2021,12.8,11.319379806518555
+patchtst|random,patchtst,random,DKI Jakarta,6,2021,4.72,4.069794654846191
+patchtst|random,patchtst,random,Gorontalo,6,2021,15.61,14.61711597442627
+patchtst|random,patchtst,random,Jambi,6,2021,8.09,7.404416084289551
+patchtst|random,patchtst,random,Jawa Barat,6,2021,8.4,7.116013526916504
+patchtst|random,patchtst,random,Jawa Tengah,6,2021,11.79,10.503726959228516
+patchtst|random,patchtst,random,Jawa Timur,6,2021,11.4,10.352706909179688
+patchtst|random,patchtst,random,Kalimantan Barat,6,2021,7.15,7.2495927810668945
+patchtst|random,patchtst,random,Kalimantan Selatan,6,2021,4.83,4.394904613494873
+patchtst|random,patchtst,random,Kalimantan Tengah,6,2021,5.16,4.889942169189453
+patchtst|random,patchtst,random,Kalimantan Timur,6,2021,6.54,6.021072864532471
+patchtst|random,patchtst,random,Kalimantan Utara,6,2021,7.36,6.830142021179199
+patchtst|random,patchtst,random,Kepulauan Bangka Belitung,6,2021,4.9,4.54708194732666
+patchtst|random,patchtst,random,Kepulauan Riau,6,2021,6.12,5.839435577392578
+patchtst|random,patchtst,random,Lampung,6,2021,12.62,11.929863929748535
+patchtst|random,patchtst,random,Maluku,6,2021,17.87,16.95889663696289
+patchtst|random,patchtst,random,Maluku Utara,6,2021,6.89,6.709190368652344
+patchtst|random,patchtst,random,Nusa Tenggara Barat,6,2021,14.14,13.472241401672363
+patchtst|random,patchtst,random,Nusa Tenggara Timur,6,2021,20.99,20.446754455566406
+patchtst|random,patchtst,random,Papua,6,2021,26.86,26.923364639282227
+patchtst|random,patchtst,random,Papua Barat,6,2021,21.840000000000003,20.653156280517578
+patchtst|random,patchtst,random,Riau,6,2021,7.12,6.725482940673828
+patchtst|random,patchtst,random,Sulawesi Barat,6,2021,11.29,10.597795486450195
+patchtst|random,patchtst,random,Sulawesi Selatan,6,2021,8.78,8.566508293151855
+patchtst|random,patchtst,random,Sulawesi Tengah,6,2021,13.0,12.800725936889648
+patchtst|random,patchtst,random,Sulawesi Tenggara,6,2021,11.66,10.678008079528809
+patchtst|random,patchtst,random,Sulawesi Utara,6,2021,7.77,7.501982688903809
+patchtst|random,patchtst,random,Sumatera Barat,6,2021,6.63,6.209069728851318
+patchtst|random,patchtst,random,Sumatera Selatan,6,2021,12.84,12.320405960083008
+patchtst|random,patchtst,random,Sumatera Utara,6,2021,9.01,8.326322555541992
+patchtst|random,patchtst,random,Aceh,7,2022,14.64,14.995527267456055
+patchtst|random,patchtst,random,Bali,7,2022,4.57,4.369315147399902
+patchtst|random,patchtst,random,Banten,7,2022,6.16,6.553723335266113
+patchtst|random,patchtst,random,Bengkulu,7,2022,14.62,14.716188430786133
+patchtst|random,patchtst,random,DI Yogyakarta,7,2022,11.34,12.305464744567871
+patchtst|random,patchtst,random,DKI Jakarta,7,2022,4.69,4.911873817443848
+patchtst|random,patchtst,random,Gorontalo,7,2022,15.42,15.127906799316406
+patchtst|random,patchtst,random,Jambi,7,2022,7.62,8.030229568481445
+patchtst|random,patchtst,random,Jawa Barat,7,2022,8.06,8.091261863708496
+patchtst|random,patchtst,random,Jawa Tengah,7,2022,10.93,11.562694549560547
+patchtst|random,patchtst,random,Jawa Timur,7,2022,10.38,11.34903335571289
+patchtst|random,patchtst,random,Kalimantan Barat,7,2022,6.73,7.382166862487793
+patchtst|random,patchtst,random,Kalimantan Selatan,7,2022,4.49,4.928521633148193
+patchtst|random,patchtst,random,Kalimantan Tengah,7,2022,5.28,5.212028503417969
+patchtst|random,patchtst,random,Kalimantan Timur,7,2022,6.31,6.625974178314209
+patchtst|random,patchtst,random,Kalimantan Utara,7,2022,6.77,7.450742244720459
+patchtst|random,patchtst,random,Kepulauan Bangka Belitung,7,2022,4.45,4.983263969421387
+patchtst|random,patchtst,random,Kepulauan Riau,7,2022,6.24,6.34805965423584
+patchtst|random,patchtst,random,Lampung,7,2022,11.57,12.44489860534668
+patchtst|random,patchtst,random,Maluku,7,2022,15.97,17.4820556640625
+patchtst|random,patchtst,random,Maluku Utara,7,2022,6.23,7.095317840576172
+patchtst|random,patchtst,random,Nusa Tenggara Barat,7,2022,13.68,13.713984489440918
+patchtst|random,patchtst,random,Nusa Tenggara Timur,7,2022,20.05,20.741355895996094
+patchtst|random,patchtst,random,Papua,7,2022,26.56,26.809627532958984
+patchtst|random,patchtst,random,Papua Barat,7,2022,21.33,21.005210876464844
+patchtst|random,patchtst,random,Riau,7,2022,6.78,7.059815406799316
+patchtst|random,patchtst,random,Sulawesi Barat,7,2022,11.75,11.137447357177734
+patchtst|random,patchtst,random,Sulawesi Selatan,7,2022,8.63,8.951407432556152
+patchtst|random,patchtst,random,Sulawesi Tengah,7,2022,12.33,13.004124641418457
+patchtst|random,patchtst,random,Sulawesi Tenggara,7,2022,11.17,11.363733291625977
+patchtst|random,patchtst,random,Sulawesi Utara,7,2022,7.28,7.83850622177124
+patchtst|random,patchtst,random,Sumatera Barat,7,2022,5.92,6.6579461097717285
+patchtst|random,patchtst,random,Sumatera Selatan,7,2022,11.9,12.851295471191406
+patchtst|random,patchtst,random,Sumatera Utara,7,2022,8.42,8.8833589553833
+patchtst|random,patchtst,random,Aceh,8,2023,14.45,14.644708633422852
+patchtst|random,patchtst,random,Bali,8,2023,4.25,4.502115726470947
+patchtst|random,patchtst,random,Banten,8,2023,6.17,6.387092113494873
+patchtst|random,patchtst,random,Bengkulu,8,2023,14.04,14.327249526977539
+patchtst|random,patchtst,random,DI Yogyakarta,8,2023,11.04,11.454381942749023
+patchtst|random,patchtst,random,DKI Jakarta,8,2023,4.44,4.7838544845581055
+patchtst|random,patchtst,random,Gorontalo,8,2023,15.15,15.117959976196289
+patchtst|random,patchtst,random,Jambi,8,2023,7.58,7.720878601074219
+patchtst|random,patchtst,random,Jawa Barat,8,2023,7.62,7.980323791503906
+patchtst|random,patchtst,random,Jawa Tengah,8,2023,10.77,11.010376930236816
+patchtst|random,patchtst,random,Jawa Timur,8,2023,10.35,10.520833015441895
+patchtst|random,patchtst,random,Kalimantan Barat,8,2023,6.71,6.841983795166016
+patchtst|random,patchtst,random,Kalimantan Selatan,8,2023,4.29,4.780014514923096
+patchtst|random,patchtst,random,Kalimantan Tengah,8,2023,5.11,5.3172712326049805
+patchtst|random,patchtst,random,Kalimantan Timur,8,2023,6.11,6.502803802490234
+patchtst|random,patchtst,random,Kalimantan Utara,8,2023,6.45,7.158943176269531
+patchtst|random,patchtst,random,Kepulauan Bangka Belitung,8,2023,4.52,4.753378391265869
+patchtst|random,patchtst,random,Kepulauan Riau,8,2023,5.69,6.257265567779541
+patchtst|random,patchtst,random,Lampung,8,2023,11.11,11.646890640258789
+patchtst|random,patchtst,random,Maluku,8,2023,16.42,16.338157653808594
+patchtst|random,patchtst,random,Maluku Utara,8,2023,6.46,6.577816009521484
+patchtst|random,patchtst,random,Nusa Tenggara Barat,8,2023,13.85,13.34924602508545
+patchtst|random,patchtst,random,Nusa Tenggara Timur,8,2023,19.96,20.214563369750977
+patchtst|random,patchtst,random,Papua,8,2023,26.03,26.839855194091797
+patchtst|random,patchtst,random,Papua Barat,8,2023,20.49,21.015216827392578
+patchtst|random,patchtst,random,Riau,8,2023,6.68,6.8570404052734375
+patchtst|random,patchtst,random,Sulawesi Barat,8,2023,11.49,11.348882675170898
+patchtst|random,patchtst,random,Sulawesi Selatan,8,2023,8.7,8.618002891540527
+patchtst|random,patchtst,random,Sulawesi Tengah,8,2023,12.41,12.29422378540039
+patchtst|random,patchtst,random,Sulawesi Tenggara,8,2023,11.43,11.18638801574707
+patchtst|random,patchtst,random,Sulawesi Utara,8,2023,7.38,7.4997968673706055
+patchtst|random,patchtst,random,Sumatera Barat,8,2023,5.95,6.235169410705566
+patchtst|random,patchtst,random,Sumatera Selatan,8,2023,11.78,12.0706205368042
+patchtst|random,patchtst,random,Sumatera Utara,8,2023,8.15,8.451373100280762
+patchtst|random,patchtst,random,Aceh,9,2024,14.23,14.140487670898438
+patchtst|random,patchtst,random,Bali,9,2024,4.0,4.263298034667969
+patchtst|random,patchtst,random,Banten,9,2024,5.84,6.1064252853393555
+patchtst|random,patchtst,random,Bengkulu,9,2024,13.56,13.688237190246582
+patchtst|random,patchtst,random,DI Yogyakarta,9,2024,10.83,10.549962043762207
+patchtst|random,patchtst,random,DKI Jakarta,9,2024,4.3,4.487361907958984
+patchtst|random,patchtst,random,Gorontalo,9,2024,14.57,15.021110534667969
+patchtst|random,patchtst,random,Jambi,9,2024,7.1,7.4248809814453125
+patchtst|random,patchtst,random,Jawa Barat,9,2024,7.46,7.532543182373047
+patchtst|random,patchtst,random,Jawa Tengah,9,2024,10.47,10.4094820022583
+patchtst|random,patchtst,random,Jawa Timur,9,2024,9.79,9.947821617126465
+patchtst|random,patchtst,random,Kalimantan Barat,9,2024,6.32,6.662451267242432
+patchtst|random,patchtst,random,Kalimantan Selatan,9,2024,4.11,4.4262542724609375
+patchtst|random,patchtst,random,Kalimantan Tengah,9,2024,5.17,5.217380046844482
+patchtst|random,patchtst,random,Kalimantan Timur,9,2024,5.78,6.228795528411865
+patchtst|random,patchtst,random,Kalimantan Utara,9,2024,6.32,6.592347621917725
+patchtst|random,patchtst,random,Kepulauan Bangka Belitung,9,2024,4.55,4.531590461730957
+patchtst|random,patchtst,random,Kepulauan Riau,9,2024,5.37,5.966953277587891
+patchtst|random,patchtst,random,Lampung,9,2024,10.69,10.739093780517578
+patchtst|random,patchtst,random,Maluku,9,2024,16.05,15.636090278625488
+patchtst|random,patchtst,random,Maluku Utara,9,2024,6.32,6.359372615814209
+patchtst|random,patchtst,random,Nusa Tenggara Barat,9,2024,12.91,13.328317642211914
+patchtst|random,patchtst,random,Nusa Tenggara Timur,9,2024,19.48,19.67400360107422
+patchtst|random,patchtst,random,Papua,9,2024,25.818701094404943,26.2631893157959
+patchtst|random,patchtst,random,Papua Barat,9,2024,19.80367075961294,20.38833999633789
+patchtst|random,patchtst,random,Riau,9,2024,6.67,6.522833824157715
+patchtst|random,patchtst,random,Sulawesi Barat,9,2024,11.21,11.437259674072266
+patchtst|random,patchtst,random,Sulawesi Selatan,9,2024,8.06,8.597099304199219
+patchtst|random,patchtst,random,Sulawesi Tengah,9,2024,11.77,12.046344757080078
+patchtst|random,patchtst,random,Sulawesi Tenggara,9,2024,11.21,11.106873512268066
+patchtst|random,patchtst,random,Sulawesi Utara,9,2024,7.25,7.238111972808838
+patchtst|random,patchtst,random,Sumatera Barat,9,2024,5.97,5.783362865447998
+patchtst|random,patchtst,random,Sumatera Selatan,9,2024,10.97,11.4962739944458
+patchtst|random,patchtst,random,Sumatera Utara,9,2024,7.99,8.00929069519043
+patchtst|random,patchtst,random,Aceh,10,2025,12.33,13.974889755249023
+patchtst|random,patchtst,random,Bali,10,2025,3.72,4.070965766906738
+patchtst|random,patchtst,random,Banten,10,2025,5.63,5.984561920166016
+patchtst|random,patchtst,random,Bengkulu,10,2025,12.08,13.22401237487793
+patchtst|random,patchtst,random,DI Yogyakarta,10,2025,10.23,10.465385437011719
+patchtst|random,patchtst,random,DKI Jakarta,10,2025,4.28,4.447751045227051
+patchtst|random,patchtst,random,Gorontalo,10,2025,13.24,14.590444564819336
+patchtst|random,patchtst,random,Jambi,10,2025,7.19,7.176643371582031
+patchtst|random,patchtst,random,Jawa Barat,10,2025,7.02,7.321241855621338
+patchtst|random,patchtst,random,Jawa Tengah,10,2025,9.48,10.231508255004883
+patchtst|random,patchtst,random,Jawa Timur,10,2025,9.5,9.667169570922852
+patchtst|random,patchtst,random,Kalimantan Barat,10,2025,6.16,6.393669605255127
+patchtst|random,patchtst,random,Kalimantan Selatan,10,2025,3.84,4.2906670570373535
+patchtst|random,patchtst,random,Kalimantan Tengah,10,2025,5.19,5.134393692016602
+patchtst|random,patchtst,random,Kalimantan Timur,10,2025,5.17,5.984996318817139
+patchtst|random,patchtst,random,Kalimantan Utara,10,2025,5.54,6.434622287750244
+patchtst|random,patchtst,random,Kepulauan Bangka Belitung,10,2025,5.0,4.586493492126465
+patchtst|random,patchtst,random,Kepulauan Riau,10,2025,4.44,5.565911293029785
+patchtst|random,patchtst,random,Lampung,10,2025,10.0,10.39777946472168
+patchtst|random,patchtst,random,Maluku,10,2025,15.38,15.917424201965332
+patchtst|random,patchtst,random,Maluku Utara,10,2025,5.81,6.402642250061035
+patchtst|random,patchtst,random,Nusa Tenggara Barat,10,2025,11.78,12.969884872436523
+patchtst|random,patchtst,random,Nusa Tenggara Timur,10,2025,18.6,19.272212982177734
+patchtst|random,patchtst,random,Papua,10,2025,25.465009799668263,25.915578842163086
+patchtst|random,patchtst,random,Papua Barat,10,2025,19.23125035726507,19.48857879638672
+patchtst|random,patchtst,random,Riau,10,2025,6.16,6.551999092102051
+patchtst|random,patchtst,random,Sulawesi Barat,10,2025,10.41,11.146936416625977
+patchtst|random,patchtst,random,Sulawesi Selatan,10,2025,7.6,8.283584594726562
+patchtst|random,patchtst,random,Sulawesi Tengah,10,2025,10.92,11.757863998413086
+patchtst|random,patchtst,random,Sulawesi Tenggara,10,2025,10.54,11.185356140136719
+patchtst|random,patchtst,random,Sulawesi Utara,10,2025,6.71,7.20599365234375
+patchtst|random,patchtst,random,Sumatera Barat,10,2025,5.35,5.900649547576904
+patchtst|random,patchtst,random,Sumatera Selatan,10,2025,10.15,11.044331550598145
+patchtst|random,patchtst,random,Sumatera Utara,10,2025,7.36,7.803084373474121
+baseline|naive,baseline,naive,Aceh,5,2020,14.99,15.32
+baseline|trend_LR,baseline,trend_LR,Aceh,5,2020,14.99,15.32
+baseline|ETS,baseline,ETS,Aceh,5,2020,14.99,15.122745335857386
+baseline|ARIMA_011,baseline,ARIMA_011,Aceh,5,2020,14.99,15.218929859637218
+baseline|naive,baseline,naive,Bali,5,2020,3.78,3.79
+baseline|trend_LR,baseline,trend_LR,Bali,5,2020,3.78,3.79
+baseline|ETS,baseline,ETS,Bali,5,2020,3.78,3.7056090321813966
+baseline|ARIMA_011,baseline,ARIMA_011,Bali,5,2020,3.78,3.761170855988901
+baseline|naive,baseline,naive,Banten,5,2020,5.92,5.09
+baseline|trend_LR,baseline,trend_LR,Banten,5,2020,5.92,5.09
+baseline|ETS,baseline,ETS,Banten,5,2020,5.92,4.9930253283325445
+baseline|ARIMA_011,baseline,ARIMA_011,Banten,5,2020,5.92,5.084956402871277
+baseline|naive,baseline,naive,Bengkulu,5,2020,15.03,15.23
+baseline|trend_LR,baseline,trend_LR,Bengkulu,5,2020,15.03,15.23
+baseline|ETS,baseline,ETS,Bengkulu,5,2020,15.03,14.528329091875264
+baseline|ARIMA_011,baseline,ARIMA_011,Bengkulu,5,2020,15.03,15.445999766833996
+baseline|naive,baseline,naive,DI Yogyakarta,5,2020,12.28,11.7
+baseline|trend_LR,baseline,trend_LR,DI Yogyakarta,5,2020,12.28,11.7
+baseline|ETS,baseline,ETS,DI Yogyakarta,5,2020,12.28,11.214471343384819
+baseline|ARIMA_011,baseline,ARIMA_011,DI Yogyakarta,5,2020,12.28,11.652555679592098
+baseline|naive,baseline,naive,DKI Jakarta,5,2020,4.53,3.47
+baseline|trend_LR,baseline,trend_LR,DKI Jakarta,5,2020,4.53,3.47
+baseline|ETS,baseline,ETS,DKI Jakarta,5,2020,4.53,3.3699694947460617
+baseline|ARIMA_011,baseline,ARIMA_011,DKI Jakarta,5,2020,4.53,3.4620745532917607
+baseline|naive,baseline,naive,Gorontalo,5,2020,15.22,15.52
+baseline|trend_LR,baseline,trend_LR,Gorontalo,5,2020,15.22,15.52
+baseline|ETS,baseline,ETS,Gorontalo,5,2020,15.22,14.830504205884164
+baseline|ARIMA_011,baseline,ARIMA_011,Gorontalo,5,2020,15.22,15.08399956656997
+baseline|naive,baseline,naive,Jambi,5,2020,7.58,7.6
+baseline|trend_LR,baseline,trend_LR,Jambi,5,2020,7.58,7.6
+baseline|ETS,baseline,ETS,Jambi,5,2020,7.58,7.400765487050132
+baseline|ARIMA_011,baseline,ARIMA_011,Jambi,5,2020,7.58,7.507993577976541
+baseline|naive,baseline,naive,Jawa Barat,5,2020,7.88,6.91
+baseline|trend_LR,baseline,trend_LR,Jawa Barat,5,2020,7.88,6.91
+baseline|ETS,baseline,ETS,Jawa Barat,5,2020,7.88,6.30049782079768
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Barat,5,2020,7.88,6.870582259802049
+baseline|naive,baseline,naive,Jawa Tengah,5,2020,11.41,10.8
+baseline|trend_LR,baseline,trend_LR,Jawa Tengah,5,2020,11.41,10.8
+baseline|ETS,baseline,ETS,Jawa Tengah,5,2020,11.41,10.157526893088978
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Tengah,5,2020,11.41,10.798614010996284
+baseline|naive,baseline,naive,Jawa Timur,5,2020,11.09,10.37
+baseline|trend_LR,baseline,trend_LR,Jawa Timur,5,2020,11.09,10.37
+baseline|ETS,baseline,ETS,Jawa Timur,5,2020,11.09,9.702682750276063
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Timur,5,2020,11.09,10.301993330815339
+baseline|naive,baseline,naive,Kalimantan Barat,5,2020,7.17,7.49
+baseline|trend_LR,baseline,trend_LR,Kalimantan Barat,5,2020,7.17,7.49
+baseline|ETS,baseline,ETS,Kalimantan Barat,5,2020,7.17,7.456333502766085
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Barat,5,2020,7.17,7.368002325643419
+baseline|naive,baseline,naive,Kalimantan Selatan,5,2020,4.38,4.55
+baseline|trend_LR,baseline,trend_LR,Kalimantan Selatan,5,2020,4.38,4.54
+baseline|ETS,baseline,ETS,Kalimantan Selatan,5,2020,4.38,4.4520278138383675
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Selatan,5,2020,4.38,4.58133693485819
+baseline|naive,baseline,naive,Kalimantan Tengah,5,2020,4.82,4.98
+baseline|trend_LR,baseline,trend_LR,Kalimantan Tengah,5,2020,4.82,4.98
+baseline|ETS,baseline,ETS,Kalimantan Tengah,5,2020,4.82,4.818539376626819
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Tengah,5,2020,4.82,4.888008549131345
+baseline|naive,baseline,naive,Kalimantan Timur,5,2020,6.1,5.94
+baseline|trend_LR,baseline,trend_LR,Kalimantan Timur,5,2020,6.1,5.94
+baseline|ETS,baseline,ETS,Kalimantan Timur,5,2020,6.1,5.903289235007756
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Timur,5,2020,6.1,5.952521189486579
+baseline|naive,baseline,naive,Kalimantan Utara,5,2020,6.8,6.63
+baseline|trend_LR,baseline,trend_LR,Kalimantan Utara,5,2020,6.8,7.173999999999998
+baseline|ETS,baseline,ETS,Kalimantan Utara,5,2020,6.8,7.108680000440571
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Utara,5,2020,6.8,6.737462248354102
+baseline|naive,baseline,naive,Kepulauan Bangka Belitung,5,2020,4.53,4.62
+baseline|trend_LR,baseline,trend_LR,Kepulauan Bangka Belitung,5,2020,4.53,4.678999999999997
+baseline|ETS,baseline,ETS,Kepulauan Bangka Belitung,5,2020,4.53,4.682296558085902
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Bangka Belitung,5,2020,4.53,4.724177344237836
+baseline|naive,baseline,naive,Kepulauan Riau,5,2020,5.92,5.9
+baseline|trend_LR,baseline,trend_LR,Kepulauan Riau,5,2020,5.92,5.937999999999998
+baseline|ETS,baseline,ETS,Kepulauan Riau,5,2020,5.92,5.968642869136092
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Riau,5,2020,5.92,6.075960028242611
+baseline|naive,baseline,naive,Lampung,5,2020,12.34,12.62
+baseline|trend_LR,baseline,trend_LR,Lampung,5,2020,12.34,12.62
+baseline|ETS,baseline,ETS,Lampung,5,2020,12.34,12.243718560753413
+baseline|ARIMA_011,baseline,ARIMA_011,Lampung,5,2020,12.34,12.306176163172468
+baseline|naive,baseline,naive,Maluku,5,2020,17.44,17.69
+baseline|trend_LR,baseline,trend_LR,Maluku,5,2020,17.44,17.69
+baseline|ETS,baseline,ETS,Maluku,5,2020,17.44,17.26885421838237
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku,5,2020,17.44,17.4490941929809
+baseline|naive,baseline,naive,Maluku Utara,5,2020,6.78,6.77
+baseline|trend_LR,baseline,trend_LR,Maluku Utara,5,2020,6.78,6.636999999999996
+baseline|ETS,baseline,ETS,Maluku Utara,5,2020,6.78,6.874000007218122
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku Utara,5,2020,6.78,6.809975736606137
+baseline|naive,baseline,naive,Nusa Tenggara Barat,5,2020,13.97,14.56
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Barat,5,2020,13.97,14.56
+baseline|ETS,baseline,ETS,Nusa Tenggara Barat,5,2020,13.97,13.76095594163621
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Barat,5,2020,13.97,14.606126673711335
+baseline|naive,baseline,naive,Nusa Tenggara Timur,5,2020,20.9,21.09
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Timur,5,2020,20.9,21.09
+baseline|ETS,baseline,ETS,Nusa Tenggara Timur,5,2020,20.9,20.727079828058237
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Timur,5,2020,20.9,21.12987670704151
+baseline|naive,baseline,naive,Papua,5,2020,26.640000000000004,27.529999999999998
+baseline|trend_LR,baseline,trend_LR,Papua,5,2020,26.640000000000004,27.529999999999998
+baseline|ETS,baseline,ETS,Papua,5,2020,26.640000000000004,27.29973053882603
+baseline|ARIMA_011,baseline,ARIMA_011,Papua,5,2020,26.640000000000004,27.62121692690543
+baseline|naive,baseline,naive,Papua Barat,5,2020,21.369999999999997,22.17
+baseline|trend_LR,baseline,trend_LR,Papua Barat,5,2020,21.369999999999997,22.17
+baseline|ETS,baseline,ETS,Papua Barat,5,2020,21.369999999999997,21.408999943885316
+baseline|ARIMA_011,baseline,ARIMA_011,Papua Barat,5,2020,21.369999999999997,22.145287124320223
+baseline|naive,baseline,naive,Riau,5,2020,6.82,7.08
+baseline|trend_LR,baseline,trend_LR,Riau,5,2020,6.82,7.08
+baseline|ETS,baseline,ETS,Riau,5,2020,6.82,6.785169398616934
+baseline|ARIMA_011,baseline,ARIMA_011,Riau,5,2020,6.82,7.0513756862776455
+baseline|naive,baseline,naive,Sulawesi Barat,5,2020,10.87,11.02
+baseline|trend_LR,baseline,trend_LR,Sulawesi Barat,5,2020,10.87,11.02
+baseline|ETS,baseline,ETS,Sulawesi Barat,5,2020,10.87,10.759566802580396
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Barat,5,2020,10.87,10.822002459388125
+baseline|naive,baseline,naive,Sulawesi Selatan,5,2020,8.72,8.69
+baseline|trend_LR,baseline,trend_LR,Sulawesi Selatan,5,2020,8.72,8.69
+baseline|ETS,baseline,ETS,Sulawesi Selatan,5,2020,8.72,8.321849997849528
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Selatan,5,2020,8.72,8.575996708662965
+baseline|naive,baseline,naive,Sulawesi Tengah,5,2020,12.92,13.48
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tengah,5,2020,12.92,13.48
+baseline|ETS,baseline,ETS,Sulawesi Tengah,5,2020,12.92,13.31324330336858
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tengah,5,2020,12.92,13.27555709638247
+baseline|naive,baseline,naive,Sulawesi Tenggara,5,2020,11.0,11.24
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tenggara,5,2020,11.0,11.24
+baseline|ETS,baseline,ETS,Sulawesi Tenggara,5,2020,11.0,10.930381495843397
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tenggara,5,2020,11.0,11.229855650987712
+baseline|naive,baseline,naive,Sulawesi Utara,5,2020,7.62,7.66
+baseline|trend_LR,baseline,trend_LR,Sulawesi Utara,5,2020,7.62,7.66
+baseline|ETS,baseline,ETS,Sulawesi Utara,5,2020,7.62,7.473131117715843
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Utara,5,2020,7.62,7.693833229922042
+baseline|naive,baseline,naive,Sumatera Barat,5,2020,6.28,6.42
+baseline|trend_LR,baseline,trend_LR,Sumatera Barat,5,2020,6.28,6.42
+baseline|ETS,baseline,ETS,Sumatera Barat,5,2020,6.28,6.2003472920302904
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Barat,5,2020,6.28,6.324002307692634
+baseline|naive,baseline,naive,Sumatera Selatan,5,2020,12.66,12.71
+baseline|trend_LR,baseline,trend_LR,Sumatera Selatan,5,2020,12.66,12.71
+baseline|ETS,baseline,ETS,Sumatera Selatan,5,2020,12.66,12.386071472878163
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Selatan,5,2020,12.66,12.774398123561229
+baseline|naive,baseline,naive,Sumatera Utara,5,2020,8.75,8.83
+baseline|trend_LR,baseline,trend_LR,Sumatera Utara,5,2020,8.75,8.83
+baseline|ETS,baseline,ETS,Sumatera Utara,5,2020,8.75,8.479892450647782
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Utara,5,2020,8.75,8.813898139875505
+baseline|naive,baseline,naive,Aceh,6,2021,15.33,14.99
+baseline|trend_LR,baseline,trend_LR,Aceh,6,2021,15.33,14.99
+baseline|ETS,baseline,ETS,Aceh,6,2021,15.33,14.614777015610548
+baseline|ARIMA_011,baseline,ARIMA_011,Aceh,6,2021,15.33,14.928346274958816
+baseline|naive,baseline,naive,Bali,6,2021,4.53,3.78
+baseline|trend_LR,baseline,trend_LR,Bali,6,2021,4.53,3.78
+baseline|ETS,baseline,ETS,Bali,6,2021,4.53,3.646141093043044
+baseline|ARIMA_011,baseline,ARIMA_011,Bali,6,2021,4.53,3.783054856019224
+baseline|naive,baseline,naive,Banten,6,2021,6.66,5.92
+baseline|trend_LR,baseline,trend_LR,Banten,6,2021,6.66,5.393333333333332
+baseline|ETS,baseline,ETS,Banten,6,2021,6.66,5.361240139682486
+baseline|ARIMA_011,baseline,ARIMA_011,Banten,6,2021,6.66,5.503336054875353
+baseline|naive,baseline,naive,Bengkulu,6,2021,15.22,15.03
+baseline|trend_LR,baseline,trend_LR,Bengkulu,6,2021,15.22,15.03
+baseline|ETS,baseline,ETS,Bengkulu,6,2021,15.22,14.58734404573232
+baseline|ARIMA_011,baseline,ARIMA_011,Bengkulu,6,2021,15.22,14.759788339851431
+baseline|naive,baseline,naive,DI Yogyakarta,6,2021,12.8,12.28
+baseline|trend_LR,baseline,trend_LR,DI Yogyakarta,6,2021,12.8,11.7
+baseline|ETS,baseline,ETS,DI Yogyakarta,6,2021,12.8,11.38771710670127
+baseline|ARIMA_011,baseline,ARIMA_011,DI Yogyakarta,6,2021,12.8,12.50258031591465
+baseline|naive,baseline,naive,DKI Jakarta,6,2021,4.72,4.53
+baseline|trend_LR,baseline,trend_LR,DKI Jakarta,6,2021,4.72,4.032666666666667
+baseline|ETS,baseline,ETS,DKI Jakarta,6,2021,4.72,4.02946444833106
+baseline|ARIMA_011,baseline,ARIMA_011,DKI Jakarta,6,2021,4.72,3.836723954914044
+baseline|naive,baseline,naive,Gorontalo,6,2021,15.61,15.22
+baseline|trend_LR,baseline,trend_LR,Gorontalo,6,2021,15.61,15.22
+baseline|ETS,baseline,ETS,Gorontalo,6,2021,15.61,14.595750011586654
+baseline|ARIMA_011,baseline,ARIMA_011,Gorontalo,6,2021,15.61,15.333332461174678
+baseline|naive,baseline,naive,Jambi,6,2021,8.09,7.58
+baseline|trend_LR,baseline,trend_LR,Jambi,6,2021,8.09,7.58
+baseline|ETS,baseline,ETS,Jambi,6,2021,8.09,7.40338099647072
+baseline|ARIMA_011,baseline,ARIMA_011,Jambi,6,2021,8.09,7.639999633557316
+baseline|naive,baseline,naive,Jawa Barat,6,2021,8.4,7.88
+baseline|trend_LR,baseline,trend_LR,Jawa Barat,6,2021,8.4,6.91
+baseline|ETS,baseline,ETS,Jawa Barat,6,2021,8.4,7.022318068075638
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Barat,6,2021,8.4,8.401666025876537
+baseline|naive,baseline,naive,Jawa Tengah,6,2021,11.79,11.41
+baseline|trend_LR,baseline,trend_LR,Jawa Tengah,6,2021,11.79,10.8
+baseline|ETS,baseline,ETS,Jawa Tengah,6,2021,11.79,10.579285911444387
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Tengah,6,2021,11.79,11.644184662287241
+baseline|naive,baseline,naive,Jawa Timur,6,2021,11.4,11.09
+baseline|trend_LR,baseline,trend_LR,Jawa Timur,6,2021,11.4,10.37
+baseline|ETS,baseline,ETS,Jawa Timur,6,2021,11.4,10.508013238606344
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Timur,6,2021,11.4,11.746649493184503
+baseline|naive,baseline,naive,Kalimantan Barat,6,2021,7.15,7.17
+baseline|trend_LR,baseline,trend_LR,Kalimantan Barat,6,2021,7.15,7.17
+baseline|ETS,baseline,ETS,Kalimantan Barat,6,2021,7.15,7.001181050016765
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Barat,6,2021,7.15,7.005021542927013
+baseline|naive,baseline,naive,Kalimantan Selatan,6,2021,4.83,4.38
+baseline|trend_LR,baseline,trend_LR,Kalimantan Selatan,6,2021,4.83,4.38
+baseline|ETS,baseline,ETS,Kalimantan Selatan,6,2021,4.83,4.316483359728084
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Selatan,6,2021,4.83,4.34099486308643
+baseline|naive,baseline,naive,Kalimantan Tengah,6,2021,5.16,4.82
+baseline|trend_LR,baseline,trend_LR,Kalimantan Tengah,6,2021,5.16,4.82
+baseline|ETS,baseline,ETS,Kalimantan Tengah,6,2021,5.16,4.6835596652208995
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Tengah,6,2021,5.16,4.763333975729769
+baseline|naive,baseline,naive,Kalimantan Timur,6,2021,6.54,6.1
+baseline|trend_LR,baseline,trend_LR,Kalimantan Timur,6,2021,6.54,5.967999999999998
+baseline|ETS,baseline,ETS,Kalimantan Timur,6,2021,6.54,5.995623422244129
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Timur,6,2021,6.54,6.059262074993326
+baseline|naive,baseline,naive,Kalimantan Utara,6,2021,7.36,6.8
+baseline|trend_LR,baseline,trend_LR,Kalimantan Utara,6,2021,7.36,7.088666666666665
+baseline|ETS,baseline,ETS,Kalimantan Utara,6,2021,7.36,7.040164711203672
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Utara,6,2021,7.36,6.788027159351679
+baseline|naive,baseline,naive,Kepulauan Bangka Belitung,6,2021,4.9,4.53
+baseline|trend_LR,baseline,trend_LR,Kepulauan Bangka Belitung,6,2021,4.9,4.53
+baseline|ETS,baseline,ETS,Kepulauan Bangka Belitung,6,2021,4.9,4.431393551854843
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Bangka Belitung,6,2021,4.9,4.526894722917022
+baseline|naive,baseline,naive,Kepulauan Riau,6,2021,6.12,5.92
+baseline|trend_LR,baseline,trend_LR,Kepulauan Riau,6,2021,6.12,5.9
+baseline|ETS,baseline,ETS,Kepulauan Riau,6,2021,6.12,5.881172282142385
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Riau,6,2021,6.12,5.993995530973741
+baseline|naive,baseline,naive,Lampung,6,2021,12.62,12.34
+baseline|trend_LR,baseline,trend_LR,Lampung,6,2021,12.62,12.34
+baseline|ETS,baseline,ETS,Lampung,6,2021,12.62,12.10152916810094
+baseline|ARIMA_011,baseline,ARIMA_011,Lampung,6,2021,12.62,12.368315950598596
+baseline|naive,baseline,naive,Maluku,6,2021,17.87,17.44
+baseline|trend_LR,baseline,trend_LR,Maluku,6,2021,17.87,17.44
+baseline|ETS,baseline,ETS,Maluku,6,2021,17.87,17.104987400417116
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku,6,2021,17.87,17.4468461828893
+baseline|naive,baseline,naive,Maluku Utara,6,2021,6.89,6.78
+baseline|trend_LR,baseline,trend_LR,Maluku Utara,6,2021,6.89,6.749333333333332
+baseline|ETS,baseline,ETS,Maluku Utara,6,2021,6.89,6.788000002425911
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku Utara,6,2021,6.89,6.755026068437681
+baseline|naive,baseline,naive,Nusa Tenggara Barat,6,2021,14.14,13.97
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Barat,6,2021,14.14,13.97
+baseline|ETS,baseline,ETS,Nusa Tenggara Barat,6,2021,14.14,13.3638573464627
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Barat,6,2021,14.14,13.836471603871699
+baseline|naive,baseline,naive,Nusa Tenggara Timur,6,2021,20.99,20.9
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Timur,6,2021,20.99,20.9
+baseline|ETS,baseline,ETS,Nusa Tenggara Timur,6,2021,20.99,20.631282925130233
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Timur,6,2021,20.99,20.773121514117154
+baseline|naive,baseline,naive,Papua,6,2021,26.86,26.640000000000004
+baseline|trend_LR,baseline,trend_LR,Papua,6,2021,26.86,26.65066666666665
+baseline|ETS,baseline,ETS,Papua,6,2021,26.86,26.65885376069251
+baseline|ARIMA_011,baseline,ARIMA_011,Papua,6,2021,26.86,26.787740014644335
+baseline|naive,baseline,naive,Papua Barat,6,2021,21.840000000000003,21.369999999999997
+baseline|trend_LR,baseline,trend_LR,Papua Barat,6,2021,21.840000000000003,21.369999999999997
+baseline|ETS,baseline,ETS,Papua Barat,6,2021,21.840000000000003,20.42877512434527
+baseline|ARIMA_011,baseline,ARIMA_011,Papua Barat,6,2021,21.840000000000003,21.125030290545006
+baseline|naive,baseline,naive,Riau,6,2021,7.12,6.82
+baseline|trend_LR,baseline,trend_LR,Riau,6,2021,7.12,6.82
+baseline|ETS,baseline,ETS,Riau,6,2021,7.12,6.5432619421114255
+baseline|ARIMA_011,baseline,ARIMA_011,Riau,6,2021,7.12,6.699603012317951
+baseline|naive,baseline,naive,Sulawesi Barat,6,2021,11.29,10.87
+baseline|trend_LR,baseline,trend_LR,Sulawesi Barat,6,2021,11.29,10.87
+baseline|ETS,baseline,ETS,Sulawesi Barat,6,2021,11.29,10.66432006540284
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Barat,6,2021,11.29,10.90999690721584
+baseline|naive,baseline,naive,Sulawesi Selatan,6,2021,8.78,8.72
+baseline|trend_LR,baseline,trend_LR,Sulawesi Selatan,6,2021,8.78,8.69
+baseline|ETS,baseline,ETS,Sulawesi Selatan,6,2021,8.78,8.588319367989545
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Selatan,6,2021,8.78,8.839945025348719
+baseline|naive,baseline,naive,Sulawesi Tengah,6,2021,13.0,12.92
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tengah,6,2021,13.0,12.92
+baseline|ETS,baseline,ETS,Sulawesi Tengah,6,2021,13.0,12.390931358334992
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tengah,6,2021,13.0,12.809917616219856
+baseline|naive,baseline,naive,Sulawesi Tenggara,6,2021,11.66,11.0
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tenggara,6,2021,11.66,11.0
+baseline|ETS,baseline,ETS,Sulawesi Tenggara,6,2021,11.66,10.527859881679374
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tenggara,6,2021,11.66,10.936861544853391
+baseline|naive,baseline,naive,Sulawesi Utara,6,2021,7.77,7.62
+baseline|trend_LR,baseline,trend_LR,Sulawesi Utara,6,2021,7.77,7.62
+baseline|ETS,baseline,ETS,Sulawesi Utara,6,2021,7.77,7.457523410860636
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Utara,6,2021,7.77,7.563693482776871
+baseline|naive,baseline,naive,Sumatera Barat,6,2021,6.63,6.28
+baseline|trend_LR,baseline,trend_LR,Sumatera Barat,6,2021,6.63,6.28
+baseline|ETS,baseline,ETS,Sumatera Barat,6,2021,6.63,6.086574165095822
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Barat,6,2021,6.63,6.24333391047626
+baseline|naive,baseline,naive,Sumatera Selatan,6,2021,12.84,12.66
+baseline|trend_LR,baseline,trend_LR,Sumatera Selatan,6,2021,12.84,12.66
+baseline|ETS,baseline,ETS,Sumatera Selatan,6,2021,12.84,12.601171537478612
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Selatan,6,2021,12.84,12.604859048403613
+baseline|naive,baseline,naive,Sumatera Utara,6,2021,9.01,8.75
+baseline|trend_LR,baseline,trend_LR,Sumatera Utara,6,2021,9.01,8.75
+baseline|ETS,baseline,ETS,Sumatera Utara,6,2021,9.01,8.213822323535886
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Utara,6,2021,9.01,8.727274562376609
+baseline|naive,baseline,naive,Aceh,7,2022,14.64,15.33
+baseline|trend_LR,baseline,trend_LR,Aceh,7,2022,14.64,14.99
+baseline|ETS,baseline,ETS,Aceh,7,2022,14.64,14.718240771990718
+baseline|ARIMA_011,baseline,ARIMA_011,Aceh,7,2022,14.64,15.423684511221294
+baseline|naive,baseline,naive,Bali,7,2022,4.57,4.53
+baseline|trend_LR,baseline,trend_LR,Bali,7,2022,4.57,3.902857142857144
+baseline|ETS,baseline,ETS,Bali,7,2022,4.57,3.9225326392022835
+baseline|ARIMA_011,baseline,ARIMA_011,Bali,7,2022,4.57,4.696631753841152
+baseline|naive,baseline,naive,Banten,7,2022,6.16,6.66
+baseline|trend_LR,baseline,trend_LR,Banten,7,2022,6.16,6.085714285714287
+baseline|ETS,baseline,ETS,Banten,7,2022,6.16,7.249957364204307
+baseline|ARIMA_011,baseline,ARIMA_011,Banten,7,2022,6.16,6.782859494818989
+baseline|naive,baseline,naive,Bengkulu,7,2022,14.62,15.22
+baseline|trend_LR,baseline,trend_LR,Bengkulu,7,2022,14.62,15.03
+baseline|ETS,baseline,ETS,Bengkulu,7,2022,14.62,15.014201334229252
+baseline|ARIMA_011,baseline,ARIMA_011,Bengkulu,7,2022,14.62,15.428254796794572
+baseline|naive,baseline,naive,DI Yogyakarta,7,2022,11.34,12.8
+baseline|trend_LR,baseline,trend_LR,DI Yogyakarta,7,2022,11.34,11.7
+baseline|ETS,baseline,ETS,DI Yogyakarta,7,2022,11.34,13.142560947717472
+baseline|ARIMA_011,baseline,ARIMA_011,DI Yogyakarta,7,2022,11.34,12.922386810429893
+baseline|naive,baseline,naive,DKI Jakarta,7,2022,4.69,4.72
+baseline|trend_LR,baseline,trend_LR,DKI Jakarta,7,2022,4.69,4.481428571428573
+baseline|ETS,baseline,ETS,DKI Jakarta,7,2022,4.69,4.846778669499955
+baseline|ARIMA_011,baseline,ARIMA_011,DKI Jakarta,7,2022,4.69,4.728059152720986
+baseline|naive,baseline,naive,Gorontalo,7,2022,15.42,15.61
+baseline|trend_LR,baseline,trend_LR,Gorontalo,7,2022,15.42,15.22
+baseline|ETS,baseline,ETS,Gorontalo,7,2022,15.42,14.794008692029207
+baseline|ARIMA_011,baseline,ARIMA_011,Gorontalo,7,2022,15.42,15.847135196233543
+baseline|naive,baseline,naive,Jambi,7,2022,7.62,8.09
+baseline|trend_LR,baseline,trend_LR,Jambi,7,2022,7.62,7.58
+baseline|ETS,baseline,ETS,Jambi,7,2022,7.62,8.49799998243451
+baseline|ARIMA_011,baseline,ARIMA_011,Jambi,7,2022,7.62,8.473872843267788
+baseline|naive,baseline,naive,Jawa Barat,7,2022,8.06,8.4
+baseline|trend_LR,baseline,trend_LR,Jawa Barat,7,2022,8.06,7.214285714285719
+baseline|ETS,baseline,ETS,Jawa Barat,7,2022,8.06,8.269563496047637
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Barat,7,2022,8.06,8.398571466687375
+baseline|naive,baseline,naive,Jawa Tengah,7,2022,10.93,11.79
+baseline|trend_LR,baseline,trend_LR,Jawa Tengah,7,2022,10.93,10.8
+baseline|ETS,baseline,ETS,Jawa Tengah,7,2022,10.93,10.9264596711212
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Tengah,7,2022,10.93,11.862620477030394
+baseline|naive,baseline,naive,Jawa Timur,7,2022,10.38,11.4
+baseline|trend_LR,baseline,trend_LR,Jawa Timur,7,2022,10.38,10.551428571428575
+baseline|ETS,baseline,ETS,Jawa Timur,7,2022,10.38,11.305207906707157
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Timur,7,2022,10.38,11.21196697483619
+baseline|naive,baseline,naive,Kalimantan Barat,7,2022,6.73,7.15
+baseline|trend_LR,baseline,trend_LR,Kalimantan Barat,7,2022,6.73,7.15
+baseline|ETS,baseline,ETS,Kalimantan Barat,7,2022,6.73,7.006089609121787
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Barat,7,2022,6.73,7.2280979884825385
+baseline|naive,baseline,naive,Kalimantan Selatan,7,2022,4.49,4.83
+baseline|trend_LR,baseline,trend_LR,Kalimantan Selatan,7,2022,4.49,4.467142857142861
+baseline|ETS,baseline,ETS,Kalimantan Selatan,7,2022,4.49,4.50208659379929
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Selatan,7,2022,4.49,4.756352857885743
+baseline|naive,baseline,naive,Kalimantan Tengah,7,2022,5.28,5.16
+baseline|trend_LR,baseline,trend_LR,Kalimantan Tengah,7,2022,5.28,4.82
+baseline|ETS,baseline,ETS,Kalimantan Tengah,7,2022,5.28,4.814935975424454
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Tengah,7,2022,5.28,5.43949980952216
+baseline|naive,baseline,naive,Kalimantan Timur,7,2022,6.31,6.54
+baseline|trend_LR,baseline,trend_LR,Kalimantan Timur,7,2022,6.31,6.25714285714286
+baseline|ETS,baseline,ETS,Kalimantan Timur,7,2022,6.31,6.891999990677833
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Timur,7,2022,6.31,6.714147970627082
+baseline|naive,baseline,naive,Kalimantan Utara,7,2022,6.77,7.36
+baseline|trend_LR,baseline,trend_LR,Kalimantan Utara,7,2022,6.77,7.354285714285718
+baseline|ETS,baseline,ETS,Kalimantan Utara,7,2022,6.77,7.216875996165544
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Utara,7,2022,6.77,7.14103277862212
+baseline|naive,baseline,naive,Kepulauan Bangka Belitung,7,2022,4.45,4.9
+baseline|trend_LR,baseline,trend_LR,Kepulauan Bangka Belitung,7,2022,4.45,4.53
+baseline|ETS,baseline,ETS,Kepulauan Bangka Belitung,7,2022,4.45,4.605276378587893
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Bangka Belitung,7,2022,4.45,4.873734203912348
+baseline|naive,baseline,naive,Kepulauan Riau,7,2022,6.24,6.12
+baseline|trend_LR,baseline,trend_LR,Kepulauan Riau,7,2022,6.24,5.96857142857143
+baseline|ETS,baseline,ETS,Kepulauan Riau,7,2022,6.24,5.98321627949142
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Riau,7,2022,6.24,6.059971861602272
+baseline|naive,baseline,naive,Lampung,7,2022,11.57,12.62
+baseline|trend_LR,baseline,trend_LR,Lampung,7,2022,11.57,12.34
+baseline|ETS,baseline,ETS,Lampung,7,2022,11.57,12.843999982094761
+baseline|ARIMA_011,baseline,ARIMA_011,Lampung,7,2022,11.57,12.835714035724434
+baseline|naive,baseline,naive,Maluku,7,2022,15.97,17.87
+baseline|trend_LR,baseline,trend_LR,Maluku,7,2022,15.97,17.44
+baseline|ETS,baseline,ETS,Maluku,7,2022,15.97,17.335388434757867
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku,7,2022,15.97,18.151432997729533
+baseline|naive,baseline,naive,Maluku Utara,7,2022,6.23,6.89
+baseline|trend_LR,baseline,trend_LR,Maluku Utara,7,2022,6.23,6.867142857142859
+baseline|ETS,baseline,ETS,Maluku Utara,7,2022,6.23,6.977999994927644
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku Utara,7,2022,6.23,7.005680051892601
+baseline|naive,baseline,naive,Nusa Tenggara Barat,7,2022,13.68,14.14
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Barat,7,2022,13.68,13.97
+baseline|ETS,baseline,ETS,Nusa Tenggara Barat,7,2022,13.68,13.612581657083354
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Barat,7,2022,13.68,14.192140856478051
+baseline|naive,baseline,naive,Nusa Tenggara Timur,7,2022,20.05,20.99
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Timur,7,2022,20.05,20.9
+baseline|ETS,baseline,ETS,Nusa Tenggara Timur,7,2022,20.05,20.86424318547786
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Timur,7,2022,20.05,21.09289185572468
+baseline|naive,baseline,naive,Papua,7,2022,26.56,26.86
+baseline|trend_LR,baseline,trend_LR,Papua,7,2022,26.56,26.640000000000004
+baseline|ETS,baseline,ETS,Papua,7,2022,26.56,26.477399992457837
+baseline|ARIMA_011,baseline,ARIMA_011,Papua,7,2022,26.56,26.851334168961376
+baseline|naive,baseline,naive,Papua Barat,7,2022,21.33,21.840000000000003
+baseline|trend_LR,baseline,trend_LR,Papua Barat,7,2022,21.33,21.369999999999997
+baseline|ETS,baseline,ETS,Papua Barat,7,2022,21.33,20.673968425198613
+baseline|ARIMA_011,baseline,ARIMA_011,Papua Barat,7,2022,21.33,22.022499771031327
+baseline|naive,baseline,naive,Riau,7,2022,6.78,7.12
+baseline|trend_LR,baseline,trend_LR,Riau,7,2022,6.78,6.82
+baseline|ETS,baseline,ETS,Riau,7,2022,6.78,6.777053023449986
+baseline|ARIMA_011,baseline,ARIMA_011,Riau,7,2022,6.78,7.271942366230515
+baseline|naive,baseline,naive,Sulawesi Barat,7,2022,11.75,11.29
+baseline|trend_LR,baseline,trend_LR,Sulawesi Barat,7,2022,11.75,10.87
+baseline|ETS,baseline,ETS,Sulawesi Barat,7,2022,11.75,11.257753183805795
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Barat,7,2022,11.75,11.615694141805042
+baseline|naive,baseline,naive,Sulawesi Selatan,7,2022,8.63,8.78
+baseline|trend_LR,baseline,trend_LR,Sulawesi Selatan,7,2022,8.63,8.69
+baseline|ETS,baseline,ETS,Sulawesi Selatan,7,2022,8.63,8.693238031432315
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Selatan,7,2022,8.63,8.728580997637993
+baseline|naive,baseline,naive,Sulawesi Tengah,7,2022,12.33,13.0
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tengah,7,2022,12.33,12.92
+baseline|ETS,baseline,ETS,Sulawesi Tengah,7,2022,12.33,12.575250529012843
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tengah,7,2022,12.33,13.162855763082582
+baseline|naive,baseline,naive,Sulawesi Tenggara,7,2022,11.17,11.66
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tenggara,7,2022,11.17,11.0
+baseline|ETS,baseline,ETS,Sulawesi Tenggara,7,2022,11.17,11.54485854713128
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tenggara,7,2022,11.17,11.804935210317112
+baseline|naive,baseline,naive,Sulawesi Utara,7,2022,7.28,7.77
+baseline|trend_LR,baseline,trend_LR,Sulawesi Utara,7,2022,7.28,7.62
+baseline|ETS,baseline,ETS,Sulawesi Utara,7,2022,7.28,7.889999993807077
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Utara,7,2022,7.28,7.877606124949926
+baseline|naive,baseline,naive,Sumatera Barat,7,2022,5.92,6.63
+baseline|trend_LR,baseline,trend_LR,Sumatera Barat,7,2022,5.92,6.28
+baseline|ETS,baseline,ETS,Sumatera Barat,7,2022,5.92,6.301839496904371
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Barat,7,2022,5.92,6.899316471352093
+baseline|naive,baseline,naive,Sumatera Selatan,7,2022,11.9,12.84
+baseline|trend_LR,baseline,trend_LR,Sumatera Selatan,7,2022,11.9,12.66
+baseline|ETS,baseline,ETS,Sumatera Selatan,7,2022,11.9,12.925951242965613
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Selatan,7,2022,11.9,12.943470508428083
+baseline|naive,baseline,naive,Sumatera Utara,7,2022,8.42,9.01
+baseline|trend_LR,baseline,trend_LR,Sumatera Utara,7,2022,8.42,8.75
+baseline|ETS,baseline,ETS,Sumatera Utara,7,2022,8.42,8.86969388482918
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Utara,7,2022,8.42,9.102847960638988
+baseline|naive,baseline,naive,Aceh,8,2023,14.45,14.64
+baseline|trend_LR,baseline,trend_LR,Aceh,8,2023,14.45,14.64
+baseline|ETS,baseline,ETS,Aceh,8,2023,14.45,14.381355506695712
+baseline|ARIMA_011,baseline,ARIMA_011,Aceh,8,2023,14.45,14.568875270959879
+baseline|naive,baseline,naive,Bali,8,2023,4.25,4.57
+baseline|trend_LR,baseline,trend_LR,Bali,8,2023,4.25,4.1639285714285705
+baseline|ETS,baseline,ETS,Bali,8,2023,4.25,4.530191658007576
+baseline|ARIMA_011,baseline,ARIMA_011,Bali,8,2023,4.25,4.565567642787062
+baseline|naive,baseline,naive,Banten,8,2023,6.17,6.16
+baseline|trend_LR,baseline,trend_LR,Banten,8,2023,6.17,6.227142857142856
+baseline|ETS,baseline,ETS,Banten,8,2023,6.17,6.142956756675123
+baseline|ARIMA_011,baseline,ARIMA_011,Banten,8,2023,6.17,5.6150119407238686
+baseline|naive,baseline,naive,Bengkulu,8,2023,14.04,14.62
+baseline|trend_LR,baseline,trend_LR,Bengkulu,8,2023,14.04,14.62
+baseline|ETS,baseline,ETS,Bengkulu,8,2023,14.04,14.428280943606342
+baseline|ARIMA_011,baseline,ARIMA_011,Bengkulu,8,2023,14.04,14.319021422505493
+baseline|naive,baseline,naive,DI Yogyakarta,8,2023,11.04,11.34
+baseline|trend_LR,baseline,trend_LR,DI Yogyakarta,8,2023,11.04,11.34
+baseline|ETS,baseline,ETS,DI Yogyakarta,8,2023,11.04,11.458595382988909
+baseline|ARIMA_011,baseline,ARIMA_011,DI Yogyakarta,8,2023,11.04,10.888994839259196
+baseline|naive,baseline,naive,DKI Jakarta,8,2023,4.44,4.69
+baseline|trend_LR,baseline,trend_LR,DKI Jakarta,8,2023,4.44,4.715357142857142
+baseline|ETS,baseline,ETS,DKI Jakarta,8,2023,4.44,4.801649749837487
+baseline|ARIMA_011,baseline,ARIMA_011,DKI Jakarta,8,2023,4.44,4.685715230937452
+baseline|naive,baseline,naive,Gorontalo,8,2023,15.15,15.42
+baseline|trend_LR,baseline,trend_LR,Gorontalo,8,2023,15.15,15.22
+baseline|ETS,baseline,ETS,Gorontalo,8,2023,15.15,15.206819993058389
+baseline|ARIMA_011,baseline,ARIMA_011,Gorontalo,8,2023,15.15,15.046262602533822
+baseline|naive,baseline,naive,Jambi,8,2023,7.58,7.62
+baseline|trend_LR,baseline,trend_LR,Jambi,8,2023,7.58,7.58
+baseline|ETS,baseline,ETS,Jambi,8,2023,7.58,7.5263760883053274
+baseline|ARIMA_011,baseline,ARIMA_011,Jambi,8,2023,7.58,7.619125819533722
+baseline|naive,baseline,naive,Jawa Barat,8,2023,7.62,8.06
+baseline|trend_LR,baseline,trend_LR,Jawa Barat,8,2023,7.62,7.375357142857144
+baseline|ETS,baseline,ETS,Jawa Barat,8,2023,7.62,7.951312456730779
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Barat,8,2023,7.62,7.76376182537276
+baseline|naive,baseline,naive,Jawa Tengah,8,2023,10.77,10.93
+baseline|trend_LR,baseline,trend_LR,Jawa Tengah,8,2023,10.77,10.8
+baseline|ETS,baseline,ETS,Jawa Tengah,8,2023,10.77,10.780776868115753
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Tengah,8,2023,10.77,10.513619452802127
+baseline|naive,baseline,naive,Jawa Timur,8,2023,10.35,10.38
+baseline|trend_LR,baseline,trend_LR,Jawa Timur,8,2023,10.35,10.37
+baseline|ETS,baseline,ETS,Jawa Timur,8,2023,10.35,10.526600017336982
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Timur,8,2023,10.35,9.747500363351898
+baseline|naive,baseline,naive,Kalimantan Barat,8,2023,6.71,6.73
+baseline|trend_LR,baseline,trend_LR,Kalimantan Barat,8,2023,6.71,6.73
+baseline|ETS,baseline,ETS,Kalimantan Barat,8,2023,6.71,6.709359403590278
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Barat,8,2023,6.71,6.600253370972224
+baseline|naive,baseline,naive,Kalimantan Selatan,8,2023,4.29,4.49
+baseline|trend_LR,baseline,trend_LR,Kalimantan Selatan,8,2023,4.29,4.42142857142857
+baseline|ETS,baseline,ETS,Kalimantan Selatan,8,2023,4.29,4.475213881270873
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Selatan,8,2023,4.29,4.568873676738633
+baseline|naive,baseline,naive,Kalimantan Tengah,8,2023,5.11,5.28
+baseline|trend_LR,baseline,trend_LR,Kalimantan Tengah,8,2023,5.11,4.82
+baseline|ETS,baseline,ETS,Kalimantan Tengah,8,2023,5.11,5.362413919379608
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Tengah,8,2023,5.11,5.2375722344424664
+baseline|naive,baseline,naive,Kalimantan Timur,8,2023,6.11,6.31
+baseline|trend_LR,baseline,trend_LR,Kalimantan Timur,8,2023,6.11,6.307142857142855
+baseline|ETS,baseline,ETS,Kalimantan Timur,8,2023,6.11,6.305105349984129
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Timur,8,2023,6.11,6.328572560909591
+baseline|naive,baseline,naive,Kalimantan Utara,8,2023,6.45,6.77
+baseline|trend_LR,baseline,trend_LR,Kalimantan Utara,8,2023,6.45,7.201785714285712
+baseline|ETS,baseline,ETS,Kalimantan Utara,8,2023,6.45,7.119475723578083
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Utara,8,2023,6.45,6.911265084637607
+baseline|naive,baseline,naive,Kepulauan Bangka Belitung,8,2023,4.52,4.45
+baseline|trend_LR,baseline,trend_LR,Kepulauan Bangka Belitung,8,2023,4.52,4.45
+baseline|ETS,baseline,ETS,Kepulauan Bangka Belitung,8,2023,4.52,4.402190637753232
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Bangka Belitung,8,2023,4.52,4.553386879511712
+baseline|naive,baseline,naive,Kepulauan Riau,8,2023,5.69,6.24
+baseline|trend_LR,baseline,trend_LR,Kepulauan Riau,8,2023,5.69,6.081428571428572
+baseline|ETS,baseline,ETS,Kepulauan Riau,8,2023,5.69,6.058717842809721
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Riau,8,2023,5.69,6.082505147119436
+baseline|naive,baseline,naive,Lampung,8,2023,11.11,11.57
+baseline|trend_LR,baseline,trend_LR,Lampung,8,2023,11.11,11.57
+baseline|ETS,baseline,ETS,Lampung,8,2023,11.11,11.466138664311796
+baseline|ARIMA_011,baseline,ARIMA_011,Lampung,8,2023,11.11,11.337618367534402
+baseline|naive,baseline,naive,Maluku,8,2023,16.42,15.97
+baseline|trend_LR,baseline,trend_LR,Maluku,8,2023,16.42,16.165
+baseline|ETS,baseline,ETS,Maluku,8,2023,16.42,16.180873105586375
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku,8,2023,16.42,16.07128742074819
+baseline|naive,baseline,naive,Maluku Utara,8,2023,6.46,6.23
+baseline|trend_LR,baseline,trend_LR,Maluku Utara,8,2023,6.46,6.601071428571427
+baseline|ETS,baseline,ETS,Maluku Utara,8,2023,6.46,5.7020000301957126
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku Utara,8,2023,6.46,6.603749720181617
+baseline|naive,baseline,naive,Nusa Tenggara Barat,8,2023,13.85,13.68
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Barat,8,2023,13.85,13.68
+baseline|ETS,baseline,ETS,Nusa Tenggara Barat,8,2023,13.85,13.43938628658015
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Barat,8,2023,13.85,13.60268982286077
+baseline|naive,baseline,naive,Nusa Tenggara Timur,8,2023,19.96,20.05
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Timur,8,2023,19.96,20.05
+baseline|ETS,baseline,ETS,Nusa Tenggara Timur,8,2023,19.96,20.06495854649657
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Timur,8,2023,19.96,19.785113767291673
+baseline|naive,baseline,naive,Papua,8,2023,26.03,26.56
+baseline|trend_LR,baseline,trend_LR,Papua,8,2023,26.03,26.56
+baseline|ETS,baseline,ETS,Papua,8,2023,26.03,26.245355895219856
+baseline|ARIMA_011,baseline,ARIMA_011,Papua,8,2023,26.03,26.611390774631545
+baseline|naive,baseline,naive,Papua Barat,8,2023,20.49,21.33
+baseline|trend_LR,baseline,trend_LR,Papua Barat,8,2023,20.49,21.33
+baseline|ETS,baseline,ETS,Papua Barat,8,2023,20.49,20.66926119801553
+baseline|ARIMA_011,baseline,ARIMA_011,Papua Barat,8,2023,20.49,21.183060188817514
+baseline|naive,baseline,naive,Riau,8,2023,6.68,6.78
+baseline|trend_LR,baseline,trend_LR,Riau,8,2023,6.68,6.78
+baseline|ETS,baseline,ETS,Riau,8,2023,6.68,6.691033318603708
+baseline|ARIMA_011,baseline,ARIMA_011,Riau,8,2023,6.68,6.709555034388085
+baseline|naive,baseline,naive,Sulawesi Barat,8,2023,11.49,11.75
+baseline|trend_LR,baseline,trend_LR,Sulawesi Barat,8,2023,11.49,11.006785714285712
+baseline|ETS,baseline,ETS,Sulawesi Barat,8,2023,11.49,12.118000001633165
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Barat,8,2023,11.49,11.86750043470222
+baseline|naive,baseline,naive,Sulawesi Selatan,8,2023,8.7,8.63
+baseline|trend_LR,baseline,trend_LR,Sulawesi Selatan,8,2023,8.7,8.63
+baseline|ETS,baseline,ETS,Sulawesi Selatan,8,2023,8.7,8.52416877142541
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Selatan,8,2023,8.7,8.543748648620634
+baseline|naive,baseline,naive,Sulawesi Tengah,8,2023,12.41,12.33
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tengah,8,2023,12.41,12.33
+baseline|ETS,baseline,ETS,Sulawesi Tengah,8,2023,12.41,12.150130752431963
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tengah,8,2023,12.41,12.143286107189134
+baseline|naive,baseline,naive,Sulawesi Tenggara,8,2023,11.43,11.17
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tenggara,8,2023,11.43,11.0
+baseline|ETS,baseline,ETS,Sulawesi Tenggara,8,2023,11.43,10.976807911934907
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tenggara,8,2023,11.43,11.140492073726254
+baseline|naive,baseline,naive,Sulawesi Utara,8,2023,7.38,7.28
+baseline|trend_LR,baseline,trend_LR,Sulawesi Utara,8,2023,7.38,7.28
+baseline|ETS,baseline,ETS,Sulawesi Utara,8,2023,7.38,7.366418240471578
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Utara,8,2023,7.38,7.143524303285841
+baseline|naive,baseline,naive,Sumatera Barat,8,2023,5.95,5.92
+baseline|trend_LR,baseline,trend_LR,Sumatera Barat,8,2023,5.95,5.92
+baseline|ETS,baseline,ETS,Sumatera Barat,8,2023,5.95,6.0351297303721525
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Barat,8,2023,5.95,6.64618231968944
+baseline|naive,baseline,naive,Sumatera Selatan,8,2023,11.78,11.9
+baseline|trend_LR,baseline,trend_LR,Sumatera Selatan,8,2023,11.78,11.9
+baseline|ETS,baseline,ETS,Sumatera Selatan,8,2023,11.78,12.159590075404797
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Selatan,8,2023,11.78,11.697852159644224
+baseline|naive,baseline,naive,Sumatera Utara,8,2023,8.15,8.42
+baseline|trend_LR,baseline,trend_LR,Sumatera Utara,8,2023,8.15,8.42
+baseline|ETS,baseline,ETS,Sumatera Utara,8,2023,8.15,8.316241884485988
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Utara,8,2023,8.15,8.277343011209501
+baseline|naive,baseline,naive,Aceh,9,2024,14.23,14.45
+baseline|trend_LR,baseline,trend_LR,Aceh,9,2024,14.23,14.45
+baseline|ETS,baseline,ETS,Aceh,9,2024,14.23,14.165992652330607
+baseline|ARIMA_011,baseline,ARIMA_011,Aceh,9,2024,14.23,14.437777846612793
+baseline|naive,baseline,naive,Bali,9,2024,4.0,4.25
+baseline|trend_LR,baseline,trend_LR,Bali,9,2024,4.0,4.185277777777777
+baseline|ETS,baseline,ETS,Bali,9,2024,4.0,4.214501535035968
+baseline|ARIMA_011,baseline,ARIMA_011,Bali,9,2024,4.0,4.185841322493143
+baseline|naive,baseline,naive,Banten,9,2024,5.84,6.17
+baseline|trend_LR,baseline,trend_LR,Banten,9,2024,5.84,6.31222222222222
+baseline|ETS,baseline,ETS,Banten,9,2024,5.84,6.156717832189699
+baseline|ARIMA_011,baseline,ARIMA_011,Banten,9,2024,5.84,6.435587585267691
+baseline|naive,baseline,naive,Bengkulu,9,2024,13.56,14.04
+baseline|trend_LR,baseline,trend_LR,Bengkulu,9,2024,13.56,14.04
+baseline|ETS,baseline,ETS,Bengkulu,9,2024,13.56,13.80610999925477
+baseline|ARIMA_011,baseline,ARIMA_011,Bengkulu,9,2024,13.56,13.935622722291946
+baseline|naive,baseline,naive,DI Yogyakarta,9,2024,10.83,11.04
+baseline|trend_LR,baseline,trend_LR,DI Yogyakarta,9,2024,10.83,11.04
+baseline|ETS,baseline,ETS,DI Yogyakarta,9,2024,10.83,11.224396553062437
+baseline|ARIMA_011,baseline,ARIMA_011,DI Yogyakarta,9,2024,10.83,11.054010958907899
+baseline|naive,baseline,naive,DKI Jakarta,9,2024,4.3,4.44
+baseline|trend_LR,baseline,trend_LR,DKI Jakarta,9,2024,4.3,4.72
+baseline|ETS,baseline,ETS,DKI Jakarta,9,2024,4.3,4.501816986552357
+baseline|ARIMA_011,baseline,ARIMA_011,DKI Jakarta,9,2024,4.3,4.4097756813448905
+baseline|naive,baseline,naive,Gorontalo,9,2024,14.57,15.15
+baseline|trend_LR,baseline,trend_LR,Gorontalo,9,2024,14.57,15.15
+baseline|ETS,baseline,ETS,Gorontalo,9,2024,14.57,14.957667278677066
+baseline|ARIMA_011,baseline,ARIMA_011,Gorontalo,9,2024,14.57,15.24221540914593
+baseline|naive,baseline,naive,Jambi,9,2024,7.1,7.58
+baseline|trend_LR,baseline,trend_LR,Jambi,9,2024,7.1,7.58
+baseline|ETS,baseline,ETS,Jambi,9,2024,7.1,7.4930416499320875
+baseline|ARIMA_011,baseline,ARIMA_011,Jambi,9,2024,7.1,7.579328876134963
+baseline|naive,baseline,naive,Jawa Barat,9,2024,7.46,7.62
+baseline|trend_LR,baseline,trend_LR,Jawa Barat,9,2024,7.46,7.292777777777773
+baseline|ETS,baseline,ETS,Jawa Barat,9,2024,7.46,7.52873189661394
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Barat,9,2024,7.46,7.492219671393604
+baseline|naive,baseline,naive,Jawa Tengah,9,2024,10.47,10.77
+baseline|trend_LR,baseline,trend_LR,Jawa Tengah,9,2024,10.47,10.77
+baseline|ETS,baseline,ETS,Jawa Tengah,9,2024,10.47,10.66035701268771
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Tengah,9,2024,10.47,10.853300141605953
+baseline|naive,baseline,naive,Jawa Timur,9,2024,9.79,10.35
+baseline|trend_LR,baseline,trend_LR,Jawa Timur,9,2024,9.79,10.35
+baseline|ETS,baseline,ETS,Jawa Timur,9,2024,9.79,10.403856628262227
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Timur,9,2024,9.79,10.885530705738532
+baseline|naive,baseline,naive,Kalimantan Barat,9,2024,6.32,6.71
+baseline|trend_LR,baseline,trend_LR,Kalimantan Barat,9,2024,6.32,6.71
+baseline|ETS,baseline,ETS,Kalimantan Barat,9,2024,6.32,6.534404231276072
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Barat,9,2024,6.32,6.725002748312309
+baseline|naive,baseline,naive,Kalimantan Selatan,9,2024,4.11,4.29
+baseline|trend_LR,baseline,trend_LR,Kalimantan Selatan,9,2024,4.11,4.3077777777777735
+baseline|ETS,baseline,ETS,Kalimantan Selatan,9,2024,4.11,4.404924561069976
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Selatan,9,2024,4.11,4.38239450315267
+baseline|naive,baseline,naive,Kalimantan Tengah,9,2024,5.17,5.11
+baseline|trend_LR,baseline,trend_LR,Kalimantan Tengah,9,2024,5.17,4.840833333333331
+baseline|ETS,baseline,ETS,Kalimantan Tengah,9,2024,5.17,5.066770401145765
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Tengah,9,2024,5.17,5.054357473299012
+baseline|naive,baseline,naive,Kalimantan Timur,9,2024,5.78,6.11
+baseline|trend_LR,baseline,trend_LR,Kalimantan Timur,9,2024,5.78,6.247499999999996
+baseline|ETS,baseline,ETS,Kalimantan Timur,9,2024,5.78,6.246429678939348
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Timur,9,2024,5.78,6.173408478014546
+baseline|naive,baseline,naive,Kalimantan Utara,9,2024,6.32,6.45
+baseline|trend_LR,baseline,trend_LR,Kalimantan Utara,9,2024,6.32,6.958611111111107
+baseline|ETS,baseline,ETS,Kalimantan Utara,9,2024,6.32,6.963588679319964
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Utara,9,2024,6.32,6.754450906194192
+baseline|naive,baseline,naive,Kepulauan Bangka Belitung,9,2024,4.55,4.52
+baseline|trend_LR,baseline,trend_LR,Kepulauan Bangka Belitung,9,2024,4.55,4.45
+baseline|ETS,baseline,ETS,Kepulauan Bangka Belitung,9,2024,4.55,4.393754199029589
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Bangka Belitung,9,2024,4.55,4.528634443907766
+baseline|naive,baseline,naive,Kepulauan Riau,9,2024,5.37,5.69
+baseline|trend_LR,baseline,trend_LR,Kepulauan Riau,9,2024,5.37,5.907222222222219
+baseline|ETS,baseline,ETS,Kepulauan Riau,9,2024,5.37,5.9085569697938505
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Riau,9,2024,5.37,6.038863925013545
+baseline|naive,baseline,naive,Lampung,9,2024,10.69,11.11
+baseline|trend_LR,baseline,trend_LR,Lampung,9,2024,10.69,11.11
+baseline|ETS,baseline,ETS,Lampung,9,2024,10.69,10.87241300693989
+baseline|ARIMA_011,baseline,ARIMA_011,Lampung,9,2024,10.69,11.07925375336657
+baseline|naive,baseline,naive,Maluku,9,2024,16.05,16.42
+baseline|trend_LR,baseline,trend_LR,Maluku,9,2024,16.05,15.97
+baseline|ETS,baseline,ETS,Maluku,9,2024,16.05,15.932865052305914
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku,9,2024,16.05,16.39308113715929
+baseline|naive,baseline,naive,Maluku Utara,9,2024,6.32,6.46
+baseline|trend_LR,baseline,trend_LR,Maluku Utara,9,2024,6.32,6.537777777777774
+baseline|ETS,baseline,ETS,Maluku Utara,9,2024,6.32,6.538860415005733
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku Utara,9,2024,6.32,6.587775785169141
+baseline|naive,baseline,naive,Nusa Tenggara Barat,9,2024,12.91,13.85
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Barat,9,2024,12.91,13.68
+baseline|ETS,baseline,ETS,Nusa Tenggara Barat,9,2024,12.91,13.440644989134201
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Barat,9,2024,12.91,13.882062333755993
+baseline|naive,baseline,naive,Nusa Tenggara Timur,9,2024,19.48,19.96
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Timur,9,2024,19.48,19.96
+baseline|ETS,baseline,ETS,Nusa Tenggara Timur,9,2024,19.48,19.725975023730523
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Timur,9,2024,19.48,19.980036533738744
+baseline|naive,baseline,naive,Papua,9,2024,25.818701094404943,26.03
+baseline|trend_LR,baseline,trend_LR,Papua,9,2024,25.818701094404943,26.03
+baseline|ETS,baseline,ETS,Papua,9,2024,25.818701094404943,25.885825226130887
+baseline|ARIMA_011,baseline,ARIMA_011,Papua,9,2024,25.818701094404943,26.10309700335767
+baseline|naive,baseline,naive,Papua Barat,9,2024,19.80367075961294,20.49
+baseline|trend_LR,baseline,trend_LR,Papua Barat,9,2024,19.80367075961294,20.49
+baseline|ETS,baseline,ETS,Papua Barat,9,2024,19.80367075961294,20.47484899995132
+baseline|ARIMA_011,baseline,ARIMA_011,Papua Barat,9,2024,19.80367075961294,20.311162776108635
+baseline|naive,baseline,naive,Riau,9,2024,6.67,6.68
+baseline|trend_LR,baseline,trend_LR,Riau,9,2024,6.67,6.68
+baseline|ETS,baseline,ETS,Riau,9,2024,6.67,6.6184162914504
+baseline|ARIMA_011,baseline,ARIMA_011,Riau,9,2024,6.67,6.675623002910575
+baseline|naive,baseline,naive,Sulawesi Barat,9,2024,11.21,11.49
+baseline|trend_LR,baseline,trend_LR,Sulawesi Barat,9,2024,11.21,11.122499999999995
+baseline|ETS,baseline,ETS,Sulawesi Barat,9,2024,11.21,11.497331083090309
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Barat,9,2024,11.21,11.154458291086488
+baseline|naive,baseline,naive,Sulawesi Selatan,9,2024,8.06,8.7
+baseline|trend_LR,baseline,trend_LR,Sulawesi Selatan,9,2024,8.06,8.63
+baseline|ETS,baseline,ETS,Sulawesi Selatan,9,2024,8.06,8.64422781782538
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Selatan,9,2024,8.06,8.838850197209238
+baseline|naive,baseline,naive,Sulawesi Tengah,9,2024,11.77,12.41
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tengah,9,2024,11.77,12.33
+baseline|ETS,baseline,ETS,Sulawesi Tengah,9,2024,11.77,11.943545707304443
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tengah,9,2024,11.77,12.436121961520309
+baseline|naive,baseline,naive,Sulawesi Tenggara,9,2024,11.21,11.43
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tenggara,9,2024,11.21,11.0
+baseline|ETS,baseline,ETS,Sulawesi Tenggara,9,2024,11.21,11.024744765706245
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tenggara,9,2024,11.21,11.432274554855168
+baseline|naive,baseline,naive,Sulawesi Utara,9,2024,7.25,7.38
+baseline|trend_LR,baseline,trend_LR,Sulawesi Utara,9,2024,7.25,7.28
+baseline|ETS,baseline,ETS,Sulawesi Utara,9,2024,7.25,7.319163522373753
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Utara,9,2024,7.25,7.391936652357661
+baseline|naive,baseline,naive,Sumatera Barat,9,2024,5.97,5.95
+baseline|trend_LR,baseline,trend_LR,Sumatera Barat,9,2024,5.97,5.92
+baseline|ETS,baseline,ETS,Sumatera Barat,9,2024,5.97,5.877631826044263
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Barat,9,2024,5.97,5.955149264605921
+baseline|naive,baseline,naive,Sumatera Selatan,9,2024,10.97,11.78
+baseline|trend_LR,baseline,trend_LR,Sumatera Selatan,9,2024,10.97,11.78
+baseline|ETS,baseline,ETS,Sumatera Selatan,9,2024,10.97,11.846619290778412
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Selatan,9,2024,10.97,11.787983788648065
+baseline|naive,baseline,naive,Sumatera Utara,9,2024,7.99,8.15
+baseline|trend_LR,baseline,trend_LR,Sumatera Utara,9,2024,7.99,8.15
+baseline|ETS,baseline,ETS,Sumatera Utara,9,2024,7.99,8.061019769800216
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Utara,9,2024,7.99,8.124488036342337
+baseline|naive,baseline,naive,Aceh,10,2025,12.33,14.23
+baseline|trend_LR,baseline,trend_LR,Aceh,10,2025,12.33,14.23
+baseline|ETS,baseline,ETS,Aceh,10,2025,12.33,13.973621165525733
+baseline|ARIMA_011,baseline,ARIMA_011,Aceh,10,2025,12.33,14.20301058042016
+baseline|naive,baseline,naive,Bali,10,2025,3.72,4.0
+baseline|trend_LR,baseline,trend_LR,Bali,10,2025,3.72,4.099999999999997
+baseline|ETS,baseline,ETS,Bali,10,2025,3.72,4.091580857354258
+baseline|ARIMA_011,baseline,ARIMA_011,Bali,10,2025,3.72,3.9515106598687475
+baseline|naive,baseline,naive,Banten,10,2025,5.63,5.84
+baseline|trend_LR,baseline,trend_LR,Banten,10,2025,5.63,6.229999999999996
+baseline|ETS,baseline,ETS,Banten,10,2025,5.63,6.224783873782399
+baseline|ARIMA_011,baseline,ARIMA_011,Banten,10,2025,5.63,5.793784340501667
+baseline|naive,baseline,naive,Bengkulu,10,2025,12.08,13.56
+baseline|trend_LR,baseline,trend_LR,Bengkulu,10,2025,12.08,13.56
+baseline|ETS,baseline,ETS,Bengkulu,10,2025,12.08,13.293394169951256
+baseline|ARIMA_011,baseline,ARIMA_011,Bengkulu,10,2025,12.08,13.387598082405047
+baseline|naive,baseline,naive,DI Yogyakarta,10,2025,10.23,10.83
+baseline|trend_LR,baseline,trend_LR,DI Yogyakarta,10,2025,10.23,10.83
+baseline|ETS,baseline,ETS,DI Yogyakarta,10,2025,10.23,11.030350897935792
+baseline|ARIMA_011,baseline,ARIMA_011,DI Yogyakarta,10,2025,10.23,10.783253408347313
+baseline|naive,baseline,naive,DKI Jakarta,10,2025,4.28,4.3
+baseline|trend_LR,baseline,trend_LR,DKI Jakarta,10,2025,4.28,4.692666666666665
+baseline|ETS,baseline,ETS,DKI Jakarta,10,2025,4.28,4.686755337855207
+baseline|ARIMA_011,baseline,ARIMA_011,DKI Jakarta,10,2025,4.28,4.284451170243487
+baseline|naive,baseline,naive,Gorontalo,10,2025,13.24,14.57
+baseline|trend_LR,baseline,trend_LR,Gorontalo,10,2025,13.24,14.57
+baseline|ETS,baseline,ETS,Gorontalo,10,2025,13.24,14.325250369305705
+baseline|ARIMA_011,baseline,ARIMA_011,Gorontalo,10,2025,13.24,14.120637237919341
+baseline|naive,baseline,naive,Jambi,10,2025,7.19,7.1
+baseline|trend_LR,baseline,trend_LR,Jambi,10,2025,7.19,7.1
+baseline|ETS,baseline,ETS,Jambi,10,2025,7.19,7.36062791061389
+baseline|ARIMA_011,baseline,ARIMA_011,Jambi,10,2025,7.19,7.086008312420095
+baseline|naive,baseline,naive,Jawa Barat,10,2025,7.02,7.46
+baseline|trend_LR,baseline,trend_LR,Jawa Barat,10,2025,7.02,7.184666666666666
+baseline|ETS,baseline,ETS,Jawa Barat,10,2025,7.02,7.411164042158327
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Barat,10,2025,7.02,7.431001912318841
+baseline|naive,baseline,naive,Jawa Tengah,10,2025,9.48,10.47
+baseline|trend_LR,baseline,trend_LR,Jawa Tengah,10,2025,9.48,10.47
+baseline|ETS,baseline,ETS,Jawa Tengah,10,2025,9.48,10.520540228733426
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Tengah,10,2025,9.48,10.342205599795811
+baseline|naive,baseline,naive,Jawa Timur,10,2025,9.5,9.79
+baseline|trend_LR,baseline,trend_LR,Jawa Timur,10,2025,9.5,9.79
+baseline|ETS,baseline,ETS,Jawa Timur,10,2025,9.5,9.989073558281175
+baseline|ARIMA_011,baseline,ARIMA_011,Jawa Timur,10,2025,9.5,9.695417047869194
+baseline|naive,baseline,naive,Kalimantan Barat,10,2025,6.16,6.32
+baseline|trend_LR,baseline,trend_LR,Kalimantan Barat,10,2025,6.16,6.32
+baseline|ETS,baseline,ETS,Kalimantan Barat,10,2025,6.16,6.275390670951515
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Barat,10,2025,6.16,6.26372266875469
+baseline|naive,baseline,naive,Kalimantan Selatan,10,2025,3.84,4.11
+baseline|trend_LR,baseline,trend_LR,Kalimantan Selatan,10,2025,3.84,4.164666666666664
+baseline|ETS,baseline,ETS,Kalimantan Selatan,10,2025,3.84,4.168831278407119
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Selatan,10,2025,3.84,4.143946032233236
+baseline|naive,baseline,naive,Kalimantan Tengah,10,2025,5.19,5.17
+baseline|trend_LR,baseline,trend_LR,Kalimantan Tengah,10,2025,5.19,4.885333333333333
+baseline|ETS,baseline,ETS,Kalimantan Tengah,10,2025,5.19,5.136268414057318
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Tengah,10,2025,5.19,5.241364314505641
+baseline|naive,baseline,naive,Kalimantan Timur,10,2025,5.17,5.78
+baseline|trend_LR,baseline,trend_LR,Kalimantan Timur,10,2025,5.17,6.075333333333331
+baseline|ETS,baseline,ETS,Kalimantan Timur,10,2025,5.17,6.076528528126075
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Timur,10,2025,5.17,5.723339404794866
+baseline|naive,baseline,naive,Kalimantan Utara,10,2025,5.54,6.32
+baseline|trend_LR,baseline,trend_LR,Kalimantan Utara,10,2025,5.54,6.743999999999998
+baseline|ETS,baseline,ETS,Kalimantan Utara,10,2025,5.54,6.825104723465973
+baseline|ARIMA_011,baseline,ARIMA_011,Kalimantan Utara,10,2025,5.54,6.427784812547311
+baseline|naive,baseline,naive,Kepulauan Bangka Belitung,10,2025,5.0,4.55
+baseline|trend_LR,baseline,trend_LR,Kepulauan Bangka Belitung,10,2025,5.0,4.45
+baseline|ETS,baseline,ETS,Kepulauan Bangka Belitung,10,2025,5.0,4.422002013867937
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Bangka Belitung,10,2025,5.0,4.544180391902295
+baseline|naive,baseline,naive,Kepulauan Riau,10,2025,4.44,5.37
+baseline|trend_LR,baseline,trend_LR,Kepulauan Riau,10,2025,4.44,5.665999999999999
+baseline|ETS,baseline,ETS,Kepulauan Riau,10,2025,4.44,5.670224454607666
+baseline|ARIMA_011,baseline,ARIMA_011,Kepulauan Riau,10,2025,4.44,5.334411758783015
+baseline|naive,baseline,naive,Lampung,10,2025,10.0,10.69
+baseline|trend_LR,baseline,trend_LR,Lampung,10,2025,10.0,10.69
+baseline|ETS,baseline,ETS,Lampung,10,2025,10.0,10.410319928118101
+baseline|ARIMA_011,baseline,ARIMA_011,Lampung,10,2025,10.0,10.581878569929398
+baseline|naive,baseline,naive,Maluku,10,2025,15.38,16.05
+baseline|trend_LR,baseline,trend_LR,Maluku,10,2025,15.38,15.97
+baseline|ETS,baseline,ETS,Maluku,10,2025,15.38,15.67810913096508
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku,10,2025,15.38,16.097007395103507
+baseline|naive,baseline,naive,Maluku Utara,10,2025,5.81,6.32
+baseline|trend_LR,baseline,trend_LR,Maluku Utara,10,2025,5.81,6.440666666666662
+baseline|ETS,baseline,ETS,Maluku Utara,10,2025,5.81,6.44280171902591
+baseline|ARIMA_011,baseline,ARIMA_011,Maluku Utara,10,2025,5.81,6.560962114964858
+baseline|naive,baseline,naive,Nusa Tenggara Barat,10,2025,11.78,12.91
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Barat,10,2025,11.78,12.91
+baseline|ETS,baseline,ETS,Nusa Tenggara Barat,10,2025,11.78,13.095783838722168
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Barat,10,2025,11.78,12.817431988762516
+baseline|naive,baseline,naive,Nusa Tenggara Timur,10,2025,18.6,19.48
+baseline|trend_LR,baseline,trend_LR,Nusa Tenggara Timur,10,2025,18.6,19.48
+baseline|ETS,baseline,ETS,Nusa Tenggara Timur,10,2025,18.6,19.2633586171626
+baseline|ARIMA_011,baseline,ARIMA_011,Nusa Tenggara Timur,10,2025,18.6,19.40485969384088
+baseline|naive,baseline,naive,Papua,10,2025,25.465009799668263,25.818701094404943
+baseline|trend_LR,baseline,trend_LR,Papua,10,2025,25.465009799668263,25.818701094404943
+baseline|ETS,baseline,ETS,Papua,10,2025,25.465009799668263,25.58186122277898
+baseline|ARIMA_011,baseline,ARIMA_011,Papua,10,2025,25.465009799668263,25.840679218292674
+baseline|naive,baseline,naive,Papua Barat,10,2025,19.23125035726507,19.80367075961294
+baseline|trend_LR,baseline,trend_LR,Papua Barat,10,2025,19.23125035726507,19.80367075961294
+baseline|ETS,baseline,ETS,Papua Barat,10,2025,19.23125035726507,19.639628674563188
+baseline|ARIMA_011,baseline,ARIMA_011,Papua Barat,10,2025,19.23125035726507,19.657387043690854
+baseline|naive,baseline,naive,Riau,10,2025,6.16,6.67
+baseline|trend_LR,baseline,trend_LR,Riau,10,2025,6.16,6.67
+baseline|ETS,baseline,ETS,Riau,10,2025,6.16,6.575041865149324
+baseline|ARIMA_011,baseline,ARIMA_011,Riau,10,2025,6.16,6.668904829127163
+baseline|naive,baseline,naive,Sulawesi Barat,10,2025,10.41,11.21
+baseline|trend_LR,baseline,trend_LR,Sulawesi Barat,10,2025,10.41,11.090666666666666
+baseline|ETS,baseline,ETS,Sulawesi Barat,10,2025,10.41,11.120298644470829
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Barat,10,2025,10.41,11.259991646064677
+baseline|naive,baseline,naive,Sulawesi Selatan,10,2025,7.6,8.06
+baseline|trend_LR,baseline,trend_LR,Sulawesi Selatan,10,2025,7.6,8.16666666666666
+baseline|ETS,baseline,ETS,Sulawesi Selatan,10,2025,7.6,8.173897067902937
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Selatan,10,2025,7.6,7.987373543074431
+baseline|naive,baseline,naive,Sulawesi Tengah,10,2025,10.92,11.77
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tengah,10,2025,10.92,11.77
+baseline|ETS,baseline,ETS,Sulawesi Tengah,10,2025,10.92,11.570575100711284
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tengah,10,2025,10.92,11.716473256591652
+baseline|naive,baseline,naive,Sulawesi Tenggara,10,2025,10.54,11.21
+baseline|trend_LR,baseline,trend_LR,Sulawesi Tenggara,10,2025,10.54,11.0
+baseline|ETS,baseline,ETS,Sulawesi Tenggara,10,2025,10.54,11.004782076800993
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Tenggara,10,2025,10.54,11.21175858832592
+baseline|naive,baseline,naive,Sulawesi Utara,10,2025,6.71,7.25
+baseline|trend_LR,baseline,trend_LR,Sulawesi Utara,10,2025,6.71,7.25
+baseline|ETS,baseline,ETS,Sulawesi Utara,10,2025,6.71,7.261807633985187
+baseline|ARIMA_011,baseline,ARIMA_011,Sulawesi Utara,10,2025,6.71,7.242268497625718
+baseline|naive,baseline,naive,Sumatera Barat,10,2025,5.35,5.97
+baseline|trend_LR,baseline,trend_LR,Sumatera Barat,10,2025,5.35,5.92
+baseline|ETS,baseline,ETS,Sumatera Barat,10,2025,5.35,5.849033254428408
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Barat,10,2025,5.35,5.968325270040469
+baseline|naive,baseline,naive,Sumatera Selatan,10,2025,10.15,10.97
+baseline|trend_LR,baseline,trend_LR,Sumatera Selatan,10,2025,10.15,11.056666666666661
+baseline|ETS,baseline,ETS,Sumatera Selatan,10,2025,10.15,11.0732329001083
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Selatan,10,2025,10.15,10.870352258508497
+baseline|naive,baseline,naive,Sumatera Utara,10,2025,7.36,7.99
+baseline|trend_LR,baseline,trend_LR,Sumatera Utara,10,2025,7.36,7.99
+baseline|ETS,baseline,ETS,Sumatera Utara,10,2025,7.36,7.867362560334851
+baseline|ARIMA_011,baseline,ARIMA_011,Sumatera Utara,10,2025,7.36,7.9554169724365495

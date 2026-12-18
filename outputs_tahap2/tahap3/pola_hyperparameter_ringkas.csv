@@ -1,0 +1,7 @@
+pola,jumlah,dari
+BiLSTM: layers = 1 (dropout tidak aktif),12,15
+BiLSTM: W = 2 (batas bawah ruang),10,15
+BiLSTM: epochs = 80 (batas atas ruang),10,15
+PatchTST: patch = 1 (urutan lag tidak dikodekan),8,15
+PatchTST: W = 2 (batas bawah ruang),11,15
+PatchTST: epochs = 80 (batas atas ruang),12,15

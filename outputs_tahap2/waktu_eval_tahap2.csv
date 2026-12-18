@@ -1,0 +1,13 @@
+config,dt_s
+bilstm|default,343.7
+bilstm|tpe,2731.7
+bilstm|gwo_levy,982.2
+bilstm|random,1774.8
+patchtst|default,465.2
+patchtst|tpe,2644.5
+patchtst|gwo_levy,4153.3
+patchtst|random,1337.3
+tabpfn|default,1024.3
+tabpfn|tpe,2332.2
+tabpfn|gwo_levy,2644.7
+tabpfn|random,2828.1

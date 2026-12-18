@@ -1,0 +1,9 @@
+config,dt_s
+bilstm|default,211.2
+bilstm|tpe,608.4
+bilstm|gwo_levy,1590.7
+bilstm|random,1801.9
+patchtst|default,358.1
+patchtst|tpe,1177.2
+patchtst|gwo_levy,1045.4
+patchtst|random,549.5

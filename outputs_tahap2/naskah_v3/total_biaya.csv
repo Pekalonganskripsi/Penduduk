@@ -1,0 +1,10 @@
+metrik,nilai
+sel_penyetelan,33.0
+kandidat_total,1650.0
+kandidat_gagal,0.0
+detik_penyetelan_total,27148.2
+detik_evaluasi_total,53934.4
+pelatihan_penyetelan,3300.0
+pelatihan_seleksi_top5,990.0
+pelatihan_evaluasi,2640.0
+pelatihan_total_pipeline,6930.0

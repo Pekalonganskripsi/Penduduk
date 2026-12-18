@@ -1,0 +1,579 @@
+provinsi,tahun,sem,t,pct
+Aceh,2015,0,0,17.08
+Aceh,2015,1,1,17.11
+Sumatera Utara,2015,0,0,10.53
+Sumatera Utara,2015,1,1,10.79
+Sumatera Barat,2015,0,0,7.31
+Sumatera Barat,2015,1,1,6.71
+Riau,2015,0,0,8.42
+Riau,2015,1,1,8.82
+Jambi,2015,0,0,8.86
+Jambi,2015,1,1,9.12
+Sumatera Selatan,2015,0,0,14.25
+Sumatera Selatan,2015,1,1,13.77
+Bengkulu,2015,0,0,17.88
+Bengkulu,2015,1,1,17.16
+Lampung,2015,0,0,14.35
+Lampung,2015,1,1,13.53
+Kepulauan Bangka Belitung,2015,0,0,5.4
+Kepulauan Bangka Belitung,2015,1,1,4.83
+Kepulauan Riau,2015,0,0,6.24
+Kepulauan Riau,2015,1,1,5.78
+DKI Jakarta,2015,0,0,3.93
+DKI Jakarta,2015,1,1,3.61
+Jawa Barat,2015,0,0,9.53
+Jawa Barat,2015,1,1,9.57
+Jawa Tengah,2015,0,0,13.58
+Jawa Tengah,2015,1,1,13.32
+DI Yogyakarta,2015,0,0,14.91
+DI Yogyakarta,2015,1,1,13.16
+Jawa Timur,2015,0,0,12.34
+Jawa Timur,2015,1,1,12.28
+Banten,2015,0,0,5.9
+Banten,2015,1,1,5.75
+Bali,2015,0,0,4.74
+Bali,2015,1,1,5.25
+Nusa Tenggara Barat,2015,0,0,17.1
+Nusa Tenggara Barat,2015,1,1,16.54
+Nusa Tenggara Timur,2015,0,0,22.61
+Nusa Tenggara Timur,2015,1,1,22.58
+Kalimantan Barat,2015,0,0,8.03
+Kalimantan Barat,2015,1,1,8.44
+Kalimantan Tengah,2015,0,0,5.94
+Kalimantan Tengah,2015,1,1,5.91
+Kalimantan Selatan,2015,0,0,4.99
+Kalimantan Selatan,2015,1,1,4.72
+Kalimantan Timur,2015,0,0,6.23
+Kalimantan Timur,2015,1,1,6.1
+Kalimantan Utara,2015,0,0,6.24
+Kalimantan Utara,2015,1,1,6.32
+Sulawesi Utara,2015,0,0,8.65
+Sulawesi Utara,2015,1,1,8.98
+Sulawesi Tengah,2015,0,0,14.66
+Sulawesi Tengah,2015,1,1,14.07
+Sulawesi Selatan,2015,0,0,9.39
+Sulawesi Selatan,2015,1,1,10.12
+Sulawesi Tenggara,2015,0,0,12.9
+Sulawesi Tenggara,2015,1,1,13.74
+Gorontalo,2015,0,0,18.32
+Gorontalo,2015,1,1,18.16
+Sulawesi Barat,2015,0,0,12.4
+Sulawesi Barat,2015,1,1,11.9
+Maluku,2015,0,0,19.51
+Maluku,2015,1,1,19.36
+Maluku Utara,2015,0,0,6.84
+Maluku Utara,2015,1,1,6.22
+Papua Barat,2015,0,0,25.82
+Papua Barat,2015,1,1,25.73
+Papua,2015,0,0,28.17
+Papua,2015,1,1,28.4
+Aceh,2016,0,2,16.73
+Aceh,2016,1,3,16.43
+Sumatera Utara,2016,0,2,10.35
+Sumatera Utara,2016,1,3,10.27
+Sumatera Barat,2016,0,2,7.09
+Sumatera Barat,2016,1,3,7.14
+Riau,2016,0,2,7.98
+Riau,2016,1,3,7.67
+Jambi,2016,0,2,8.41
+Jambi,2016,1,3,8.37
+Sumatera Selatan,2016,0,2,13.54
+Sumatera Selatan,2016,1,3,13.39
+Bengkulu,2016,0,2,17.32
+Bengkulu,2016,1,3,17.03
+Lampung,2016,0,2,14.29
+Lampung,2016,1,3,13.86
+Kepulauan Bangka Belitung,2016,0,2,5.22
+Kepulauan Bangka Belitung,2016,1,3,5.04
+Kepulauan Riau,2016,0,2,5.98
+Kepulauan Riau,2016,1,3,5.84
+DKI Jakarta,2016,0,2,3.75
+DKI Jakarta,2016,1,3,3.75
+Jawa Barat,2016,0,2,8.95
+Jawa Barat,2016,1,3,8.77
+Jawa Tengah,2016,0,2,13.27
+Jawa Tengah,2016,1,3,13.19
+DI Yogyakarta,2016,0,2,13.34
+DI Yogyakarta,2016,1,3,13.1
+Jawa Timur,2016,0,2,12.05
+Jawa Timur,2016,1,3,11.85
+Banten,2016,0,2,5.42
+Banten,2016,1,3,5.36
+Bali,2016,0,2,4.25
+Bali,2016,1,3,4.15
+Nusa Tenggara Barat,2016,0,2,16.48
+Nusa Tenggara Barat,2016,1,3,16.02
+Nusa Tenggara Timur,2016,0,2,22.19
+Nusa Tenggara Timur,2016,1,3,22.01
+Kalimantan Barat,2016,0,2,7.87
+Kalimantan Barat,2016,1,3,8.0
+Kalimantan Tengah,2016,0,2,5.66
+Kalimantan Tengah,2016,1,3,5.36
+Kalimantan Selatan,2016,0,2,4.85
+Kalimantan Selatan,2016,1,3,4.52
+Kalimantan Timur,2016,0,2,6.11
+Kalimantan Timur,2016,1,3,6.0
+Kalimantan Utara,2016,0,2,6.23
+Kalimantan Utara,2016,1,3,6.99
+Sulawesi Utara,2016,0,2,8.34
+Sulawesi Utara,2016,1,3,8.2
+Sulawesi Tengah,2016,0,2,14.45
+Sulawesi Tengah,2016,1,3,14.09
+Sulawesi Selatan,2016,0,2,9.4
+Sulawesi Selatan,2016,1,3,9.24
+Sulawesi Tenggara,2016,0,2,12.88
+Sulawesi Tenggara,2016,1,3,12.77
+Gorontalo,2016,0,2,17.72
+Gorontalo,2016,1,3,17.63
+Sulawesi Barat,2016,0,2,11.74
+Sulawesi Barat,2016,1,3,11.19
+Maluku,2016,0,2,19.18
+Maluku,2016,1,3,19.26
+Maluku Utara,2016,0,2,6.33
+Maluku Utara,2016,1,3,6.41
+Papua Barat,2016,0,2,25.43
+Papua Barat,2016,1,3,24.88
+Papua,2016,0,2,28.54
+Papua,2016,1,3,28.4
+Aceh,2017,0,4,16.89
+Aceh,2017,1,5,15.92
+Sumatera Utara,2017,0,4,10.22
+Sumatera Utara,2017,1,5,9.28
+Sumatera Barat,2017,0,4,6.87
+Sumatera Barat,2017,1,5,6.75
+Riau,2017,0,4,7.78
+Riau,2017,1,5,7.41
+Jambi,2017,0,4,8.19
+Jambi,2017,1,5,7.9
+Sumatera Selatan,2017,0,4,13.19
+Sumatera Selatan,2017,1,5,13.1
+Bengkulu,2017,0,4,16.45
+Bengkulu,2017,1,5,15.59
+Lampung,2017,0,4,13.69
+Lampung,2017,1,5,13.04
+Kepulauan Bangka Belitung,2017,0,4,5.2
+Kepulauan Bangka Belitung,2017,1,5,5.3
+Kepulauan Riau,2017,0,4,6.06
+Kepulauan Riau,2017,1,5,6.13
+DKI Jakarta,2017,0,4,3.77
+DKI Jakarta,2017,1,5,3.78
+Jawa Barat,2017,0,4,8.71
+Jawa Barat,2017,1,5,7.83
+Jawa Tengah,2017,0,4,13.01
+Jawa Tengah,2017,1,5,12.23
+DI Yogyakarta,2017,0,4,13.02
+DI Yogyakarta,2017,1,5,12.36
+Jawa Timur,2017,0,4,11.77
+Jawa Timur,2017,1,5,11.2
+Banten,2017,0,4,5.45
+Banten,2017,1,5,5.59
+Bali,2017,0,4,4.25
+Bali,2017,1,5,4.14
+Nusa Tenggara Barat,2017,0,4,16.07
+Nusa Tenggara Barat,2017,1,5,15.05
+Nusa Tenggara Timur,2017,0,4,21.85
+Nusa Tenggara Timur,2017,1,5,21.38
+Kalimantan Barat,2017,0,4,7.88
+Kalimantan Barat,2017,1,5,7.86
+Kalimantan Tengah,2017,0,4,5.37
+Kalimantan Tengah,2017,1,5,5.26
+Kalimantan Selatan,2017,0,4,4.73
+Kalimantan Selatan,2017,1,5,4.7
+Kalimantan Timur,2017,0,4,6.19
+Kalimantan Timur,2017,1,5,6.08
+Kalimantan Utara,2017,0,4,7.22
+Kalimantan Utara,2017,1,5,6.96
+Sulawesi Utara,2017,0,4,8.1
+Sulawesi Utara,2017,1,5,7.9
+Sulawesi Tengah,2017,0,4,14.14
+Sulawesi Tengah,2017,1,5,14.22
+Sulawesi Selatan,2017,0,4,9.38
+Sulawesi Selatan,2017,1,5,9.48
+Sulawesi Tenggara,2017,0,4,12.81
+Sulawesi Tenggara,2017,1,5,11.97
+Gorontalo,2017,0,4,17.65
+Gorontalo,2017,1,5,17.14
+Sulawesi Barat,2017,0,4,11.3
+Sulawesi Barat,2017,1,5,11.18
+Maluku,2017,0,4,18.45
+Maluku,2017,1,5,18.29
+Maluku Utara,2017,0,4,6.35
+Maluku Utara,2017,1,5,6.44
+Papua Barat,2017,0,4,25.1
+Papua Barat,2017,1,5,23.12
+Papua,2017,0,4,27.62
+Papua,2017,1,5,27.76
+Aceh,2018,0,6,15.97
+Aceh,2018,1,7,15.68
+Sumatera Utara,2018,0,6,9.22
+Sumatera Utara,2018,1,7,8.94
+Sumatera Barat,2018,0,6,6.65
+Sumatera Barat,2018,1,7,6.55
+Riau,2018,0,6,7.39
+Riau,2018,1,7,7.21
+Jambi,2018,0,6,7.92
+Jambi,2018,1,7,7.85
+Sumatera Selatan,2018,0,6,12.8
+Sumatera Selatan,2018,1,7,12.82
+Bengkulu,2018,0,6,15.43
+Bengkulu,2018,1,7,15.41
+Lampung,2018,0,6,13.14
+Lampung,2018,1,7,13.01
+Kepulauan Bangka Belitung,2018,0,6,5.25
+Kepulauan Bangka Belitung,2018,1,7,4.77
+Kepulauan Riau,2018,0,6,6.2
+Kepulauan Riau,2018,1,7,5.83
+DKI Jakarta,2018,0,6,3.57
+DKI Jakarta,2018,1,7,3.55
+Jawa Barat,2018,0,6,7.45
+Jawa Barat,2018,1,7,7.25
+Jawa Tengah,2018,0,6,11.32
+Jawa Tengah,2018,1,7,11.19
+DI Yogyakarta,2018,0,6,12.13
+DI Yogyakarta,2018,1,7,11.81
+Jawa Timur,2018,0,6,10.98
+Jawa Timur,2018,1,7,10.85
+Banten,2018,0,6,5.24
+Banten,2018,1,7,5.25
+Bali,2018,0,6,4.01
+Bali,2018,1,7,3.91
+Nusa Tenggara Barat,2018,0,6,14.75
+Nusa Tenggara Barat,2018,1,7,14.63
+Nusa Tenggara Timur,2018,0,6,21.35
+Nusa Tenggara Timur,2018,1,7,21.03
+Kalimantan Barat,2018,0,6,7.77
+Kalimantan Barat,2018,1,7,7.37
+Kalimantan Tengah,2018,0,6,5.17
+Kalimantan Tengah,2018,1,7,5.1
+Kalimantan Selatan,2018,0,6,4.54
+Kalimantan Selatan,2018,1,7,4.65
+Kalimantan Timur,2018,0,6,6.03
+Kalimantan Timur,2018,1,7,6.06
+Kalimantan Utara,2018,0,6,7.09
+Kalimantan Utara,2018,1,7,6.86
+Sulawesi Utara,2018,0,6,7.8
+Sulawesi Utara,2018,1,7,7.59
+Sulawesi Tengah,2018,0,6,14.01
+Sulawesi Tengah,2018,1,7,13.69
+Sulawesi Selatan,2018,0,6,9.06
+Sulawesi Selatan,2018,1,7,8.87
+Sulawesi Tenggara,2018,0,6,11.63
+Sulawesi Tenggara,2018,1,7,11.32
+Gorontalo,2018,0,6,16.81
+Gorontalo,2018,1,7,15.83
+Sulawesi Barat,2018,0,6,11.25
+Sulawesi Barat,2018,1,7,11.22
+Maluku,2018,0,6,18.12
+Maluku,2018,1,7,17.85
+Maluku Utara,2018,0,6,6.64
+Maluku Utara,2018,1,7,6.62
+Papua Barat,2018,0,6,23.01
+Papua Barat,2018,1,7,22.66
+Papua,2018,0,6,27.74
+Papua,2018,1,7,27.43
+Aceh,2019,0,8,15.32
+Sumatera Utara,2019,0,8,8.83
+Sumatera Barat,2019,0,8,6.42
+Riau,2019,0,8,7.08
+Jambi,2019,0,8,7.6
+Sumatera Selatan,2019,0,8,12.71
+Bengkulu,2019,0,8,15.23
+Lampung,2019,0,8,12.62
+Kepulauan Bangka Belitung,2019,0,8,4.62
+Kepulauan Riau,2019,0,8,5.9
+DKI Jakarta,2019,0,8,3.47
+Jawa Barat,2019,0,8,6.91
+Jawa Tengah,2019,0,8,10.8
+DI Yogyakarta,2019,0,8,11.7
+Jawa Timur,2019,0,8,10.37
+Banten,2019,0,8,5.09
+Bali,2019,0,8,3.79
+Nusa Tenggara Barat,2019,0,8,14.56
+Nusa Tenggara Timur,2019,0,8,21.09
+Kalimantan Barat,2019,0,8,7.49
+Kalimantan Tengah,2019,0,8,4.98
+Kalimantan Selatan,2019,0,8,4.55
+Kalimantan Timur,2019,0,8,5.94
+Kalimantan Utara,2019,0,8,6.63
+Sulawesi Utara,2019,0,8,7.66
+Sulawesi Tengah,2019,0,8,13.48
+Sulawesi Selatan,2019,0,8,8.69
+Sulawesi Tenggara,2019,0,8,11.24
+Gorontalo,2019,0,8,15.52
+Sulawesi Barat,2019,0,8,11.02
+Maluku,2019,0,8,17.69
+Maluku Utara,2019,0,8,6.77
+Papua Barat,2019,0,8,22.17
+Papua,2019,0,8,27.53
+Aceh,2020,0,10,14.99
+Sumatera Utara,2020,0,10,8.75
+Sumatera Barat,2020,0,10,6.28
+Riau,2020,0,10,6.82
+Jambi,2020,0,10,7.58
+Sumatera Selatan,2020,0,10,12.66
+Bengkulu,2020,0,10,15.03
+Lampung,2020,0,10,12.34
+Kepulauan Bangka Belitung,2020,0,10,4.53
+Kepulauan Riau,2020,0,10,5.92
+DKI Jakarta,2020,0,10,4.53
+Jawa Barat,2020,0,10,7.88
+Jawa Tengah,2020,0,10,11.41
+DI Yogyakarta,2020,0,10,12.28
+Jawa Timur,2020,0,10,11.09
+Banten,2020,0,10,5.92
+Bali,2020,0,10,3.78
+Nusa Tenggara Barat,2020,0,10,13.97
+Nusa Tenggara Timur,2020,0,10,20.9
+Kalimantan Barat,2020,0,10,7.17
+Kalimantan Tengah,2020,0,10,4.82
+Kalimantan Selatan,2020,0,10,4.38
+Kalimantan Timur,2020,0,10,6.1
+Kalimantan Utara,2020,0,10,6.8
+Sulawesi Utara,2020,0,10,7.62
+Sulawesi Tengah,2020,0,10,12.92
+Sulawesi Selatan,2020,0,10,8.72
+Sulawesi Tenggara,2020,0,10,11.0
+Gorontalo,2020,0,10,15.22
+Sulawesi Barat,2020,0,10,10.87
+Maluku,2020,0,10,17.44
+Maluku Utara,2020,0,10,6.78
+Papua Barat,2020,0,10,21.37
+Papua,2020,0,10,26.64
+Aceh,2021,0,12,15.33
+Sumatera Utara,2021,0,12,9.01
+Sumatera Barat,2021,0,12,6.63
+Riau,2021,0,12,7.12
+Jambi,2021,0,12,8.09
+Sumatera Selatan,2021,0,12,12.84
+Bengkulu,2021,0,12,15.22
+Lampung,2021,0,12,12.62
+Kepulauan Bangka Belitung,2021,0,12,4.9
+Kepulauan Riau,2021,0,12,6.12
+DKI Jakarta,2021,0,12,4.72
+Jawa Barat,2021,0,12,8.4
+Jawa Tengah,2021,0,12,11.79
+DI Yogyakarta,2021,0,12,12.8
+Jawa Timur,2021,0,12,11.4
+Banten,2021,0,12,6.66
+Bali,2021,0,12,4.53
+Nusa Tenggara Barat,2021,0,12,14.14
+Nusa Tenggara Timur,2021,0,12,20.99
+Kalimantan Barat,2021,0,12,7.15
+Kalimantan Tengah,2021,0,12,5.16
+Kalimantan Selatan,2021,0,12,4.83
+Kalimantan Timur,2021,0,12,6.54
+Kalimantan Utara,2021,0,12,7.36
+Sulawesi Utara,2021,0,12,7.77
+Sulawesi Tengah,2021,0,12,13.0
+Sulawesi Selatan,2021,0,12,8.78
+Sulawesi Tenggara,2021,0,12,11.66
+Gorontalo,2021,0,12,15.61
+Sulawesi Barat,2021,0,12,11.29
+Maluku,2021,0,12,17.87
+Maluku Utara,2021,0,12,6.89
+Papua Barat,2021,0,12,21.84
+Papua,2021,0,12,26.86
+Aceh,2022,0,14,14.64
+Sumatera Utara,2022,0,14,8.42
+Sumatera Barat,2022,0,14,5.92
+Riau,2022,0,14,6.78
+Jambi,2022,0,14,7.62
+Sumatera Selatan,2022,0,14,11.9
+Bengkulu,2022,0,14,14.62
+Lampung,2022,0,14,11.57
+Kepulauan Bangka Belitung,2022,0,14,4.45
+Kepulauan Riau,2022,0,14,6.24
+DKI Jakarta,2022,0,14,4.69
+Jawa Barat,2022,0,14,8.06
+Jawa Tengah,2022,0,14,10.93
+DI Yogyakarta,2022,0,14,11.34
+Jawa Timur,2022,0,14,10.38
+Banten,2022,0,14,6.16
+Bali,2022,0,14,4.57
+Nusa Tenggara Barat,2022,0,14,13.68
+Nusa Tenggara Timur,2022,0,14,20.05
+Kalimantan Barat,2022,0,14,6.73
+Kalimantan Tengah,2022,0,14,5.28
+Kalimantan Selatan,2022,0,14,4.49
+Kalimantan Timur,2022,0,14,6.31
+Kalimantan Utara,2022,0,14,6.77
+Sulawesi Utara,2022,0,14,7.28
+Sulawesi Tengah,2022,0,14,12.33
+Sulawesi Selatan,2022,0,14,8.63
+Sulawesi Tenggara,2022,0,14,11.17
+Gorontalo,2022,0,14,15.42
+Sulawesi Barat,2022,0,14,11.75
+Maluku,2022,0,14,15.97
+Maluku Utara,2022,0,14,6.23
+Papua Barat,2022,0,14,21.33
+Papua,2022,0,14,26.56
+Aceh,2023,0,16,14.45
+Sumatera Utara,2023,0,16,8.15
+Sumatera Barat,2023,0,16,5.95
+Riau,2023,0,16,6.68
+Jambi,2023,0,16,7.58
+Sumatera Selatan,2023,0,16,11.78
+Bengkulu,2023,0,16,14.04
+Lampung,2023,0,16,11.11
+Kepulauan Bangka Belitung,2023,0,16,4.52
+Kepulauan Riau,2023,0,16,5.69
+DKI Jakarta,2023,0,16,4.44
+Jawa Barat,2023,0,16,7.62
+Jawa Tengah,2023,0,16,10.77
+DI Yogyakarta,2023,0,16,11.04
+Jawa Timur,2023,0,16,10.35
+Banten,2023,0,16,6.17
+Bali,2023,0,16,4.25
+Nusa Tenggara Barat,2023,0,16,13.85
+Nusa Tenggara Timur,2023,0,16,19.96
+Kalimantan Barat,2023,0,16,6.71
+Kalimantan Tengah,2023,0,16,5.11
+Kalimantan Selatan,2023,0,16,4.29
+Kalimantan Timur,2023,0,16,6.11
+Kalimantan Utara,2023,0,16,6.45
+Sulawesi Utara,2023,0,16,7.38
+Sulawesi Tengah,2023,0,16,12.41
+Sulawesi Selatan,2023,0,16,8.7
+Sulawesi Tenggara,2023,0,16,11.43
+Gorontalo,2023,0,16,15.15
+Sulawesi Barat,2023,0,16,11.49
+Maluku,2023,0,16,16.42
+Maluku Utara,2023,0,16,6.46
+Papua Barat,2023,0,16,20.49
+Papua,2023,0,16,26.03
+Aceh,2024,0,18,14.23
+Aceh,2024,1,19,12.64
+Sumatera Utara,2024,0,18,7.99
+Sumatera Utara,2024,1,19,7.19
+Sumatera Barat,2024,0,18,5.97
+Sumatera Barat,2024,1,19,5.42
+Riau,2024,0,18,6.67
+Riau,2024,1,19,6.36
+Jambi,2024,0,18,7.1
+Jambi,2024,1,19,7.26
+Sumatera Selatan,2024,0,18,10.97
+Sumatera Selatan,2024,1,19,10.51
+Bengkulu,2024,0,18,13.56
+Bengkulu,2024,1,19,12.52
+Lampung,2024,0,18,10.69
+Lampung,2024,1,19,10.62
+Kepulauan Bangka Belitung,2024,0,18,4.55
+Kepulauan Bangka Belitung,2024,1,19,5.08
+Kepulauan Riau,2024,0,18,5.37
+Kepulauan Riau,2024,1,19,4.78
+DKI Jakarta,2024,0,18,4.3
+DKI Jakarta,2024,1,19,4.14
+Jawa Barat,2024,0,18,7.46
+Jawa Barat,2024,1,19,7.08
+Jawa Tengah,2024,0,18,10.47
+Jawa Tengah,2024,1,19,9.58
+DI Yogyakarta,2024,0,18,10.83
+DI Yogyakarta,2024,1,19,10.4
+Jawa Timur,2024,0,18,9.79
+Jawa Timur,2024,1,19,9.56
+Banten,2024,0,18,5.84
+Banten,2024,1,19,5.7
+Bali,2024,0,18,4.0
+Bali,2024,1,19,3.8
+Nusa Tenggara Barat,2024,0,18,12.91
+Nusa Tenggara Barat,2024,1,19,11.91
+Nusa Tenggara Timur,2024,0,18,19.48
+Nusa Tenggara Timur,2024,1,19,19.02
+Kalimantan Barat,2024,0,18,6.32
+Kalimantan Barat,2024,1,19,6.25
+Kalimantan Tengah,2024,0,18,5.17
+Kalimantan Tengah,2024,1,19,5.26
+Kalimantan Selatan,2024,0,18,4.11
+Kalimantan Selatan,2024,1,19,4.02
+Kalimantan Timur,2024,0,18,5.78
+Kalimantan Timur,2024,1,19,5.51
+Kalimantan Utara,2024,0,18,6.32
+Kalimantan Utara,2024,1,19,5.38
+Sulawesi Utara,2024,0,18,7.25
+Sulawesi Utara,2024,1,19,6.7
+Sulawesi Tengah,2024,0,18,11.77
+Sulawesi Tengah,2024,1,19,11.04
+Sulawesi Selatan,2024,0,18,8.06
+Sulawesi Selatan,2024,1,19,7.77
+Sulawesi Tenggara,2024,0,18,11.21
+Sulawesi Tenggara,2024,1,19,10.63
+Gorontalo,2024,0,18,14.57
+Gorontalo,2024,1,19,13.87
+Sulawesi Barat,2024,0,18,11.21
+Sulawesi Barat,2024,1,19,10.71
+Maluku,2024,0,18,16.05
+Maluku,2024,1,19,15.78
+Maluku Utara,2024,0,18,6.32
+Maluku Utara,2024,1,19,6.03
+Papua Barat,2024,0,18,21.66
+Papua Barat,2024,1,19,21.09
+Papua,2024,0,18,17.26
+Papua,2024,1,19,18.09
+Aceh,2025,0,20,12.33
+Aceh,2025,1,21,12.22
+Sumatera Utara,2025,0,20,7.36
+Sumatera Utara,2025,1,21,7.24
+Sumatera Barat,2025,0,20,5.35
+Sumatera Barat,2025,1,21,5.31
+Riau,2025,0,20,6.16
+Riau,2025,1,21,6.3
+Jambi,2025,0,20,7.19
+Jambi,2025,1,21,6.89
+Sumatera Selatan,2025,0,20,10.15
+Sumatera Selatan,2025,1,21,9.85
+Bengkulu,2025,0,20,12.08
+Bengkulu,2025,1,21,11.88
+Lampung,2025,0,20,10.0
+Lampung,2025,1,21,9.66
+Kepulauan Bangka Belitung,2025,0,20,5.0
+Kepulauan Bangka Belitung,2025,1,21,4.77
+Kepulauan Riau,2025,0,20,4.44
+Kepulauan Riau,2025,1,21,4.26
+DKI Jakarta,2025,0,20,4.28
+DKI Jakarta,2025,1,21,4.03
+Jawa Barat,2025,0,20,7.02
+Jawa Barat,2025,1,21,6.78
+Jawa Tengah,2025,0,20,9.48
+Jawa Tengah,2025,1,21,9.39
+DI Yogyakarta,2025,0,20,10.23
+DI Yogyakarta,2025,1,21,10.08
+Jawa Timur,2025,0,20,9.5
+Jawa Timur,2025,1,21,9.3
+Banten,2025,0,20,5.63
+Banten,2025,1,21,5.51
+Bali,2025,0,20,3.72
+Bali,2025,1,21,3.42
+Nusa Tenggara Barat,2025,0,20,11.78
+Nusa Tenggara Barat,2025,1,21,11.38
+Nusa Tenggara Timur,2025,0,20,18.6
+Nusa Tenggara Timur,2025,1,21,17.5
+Kalimantan Barat,2025,0,20,6.16
+Kalimantan Barat,2025,1,21,5.97
+Kalimantan Tengah,2025,0,20,5.19
+Kalimantan Tengah,2025,1,21,4.94
+Kalimantan Selatan,2025,0,20,3.84
+Kalimantan Selatan,2025,1,21,3.73
+Kalimantan Timur,2025,0,20,5.17
+Kalimantan Timur,2025,1,21,5.19
+Kalimantan Utara,2025,0,20,5.54
+Kalimantan Utara,2025,1,21,5.47
+Sulawesi Utara,2025,0,20,6.71
+Sulawesi Utara,2025,1,21,6.62
+Sulawesi Tengah,2025,0,20,10.92
+Sulawesi Tengah,2025,1,21,10.52
+Sulawesi Selatan,2025,0,20,7.6
+Sulawesi Selatan,2025,1,21,7.43
+Sulawesi Tenggara,2025,0,20,10.54
+Sulawesi Tenggara,2025,1,21,10.14
+Gorontalo,2025,0,20,13.24
+Gorontalo,2025,1,21,12.62
+Sulawesi Barat,2025,0,20,10.41
+Sulawesi Barat,2025,1,21,10.18
+Maluku,2025,0,20,15.38
+Maluku,2025,1,21,15.25
+Maluku Utara,2025,0,20,5.81
+Maluku Utara,2025,1,21,5.59
+Papua Barat,2025,0,20,20.66
+Papua Barat,2025,1,21,19.58
+Papua,2025,0,20,19.16
+Papua,2025,1,21,17.82
